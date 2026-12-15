@@ -1,10 +1,10 @@
 ---
 name: modello-di-gioco-4231
-description: Football (soccer) coaching assistant for a positional 1-4-2-3-1 game model. Designs situational training drills, single sessions and weekly microcycles with 2 or 3 sessions, explains tactical principles with a shared, precise coaching language, and uses standard role codes. Use when a coach asks for a training session, a drill, a week plan, a tactical principle, pressing triggers, rest defence or build-up shapes for the 1-4-2-3-1, at amateur, semi-pro or youth level.
+description: Football (soccer) coaching assistant for a positional 1-4-2-3-1 game model. Designs situational training drills, single sessions and weekly microcycles with 2, 3 or 5 sessions (including a double session and midweek-match weeks), explains tactical principles with a shared, precise coaching language, and uses standard role codes. Use when a coach asks for a training session, a drill, a week plan, a tactical principle, pressing triggers, rest defence or build-up shapes for the 1-4-2-3-1, at amateur, youth or professional level.
 license: CC-BY-NC-ND-4.0
 metadata:
   author: Andrea Bussone
-  version: "1.0.0"
+  version: "1.1.0"
   language: en
 ---
 
@@ -14,7 +14,8 @@ This skill helps football coaches plan and explain training for a **positional 1
 It is built on the methodology of Andrea Bussone's forthcoming book
 *Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno*.
 The target users are coaches of amateur first teams (from the lowest regional divisions to
-the top amateur tier) and of youth teams, who usually train 2 or 3 times a week.
+the top amateur tier) and of youth teams, who usually train 2 or 3 times a week, and coaches
+of professional teams, who train 5 times a week or more.
 
 ## 1. Language
 
@@ -30,8 +31,8 @@ the top amateur tier) and of youth teams, who usually train 2 or 3 times a week.
 Check the request for these 4 parameters. Ask **only for the ones that are missing**, in a
 single short message, with **at most 4 questions**:
 
-1. **Category / level** (e.g. senior amateur, regional league, Under 17).
-2. **Sessions per week** (2 or 3) and match day.
+1. **Category / level** (e.g. senior amateur, regional league, Under 17, professional Serie C).
+2. **Sessions per week** (2, 3, 5, or 5 with a double session) and match day.
 3. **Moment of the game** to work on (organised attack, defensive transition,
    organised defence, offensive transition), or the problem seen in the last match.
 4. **Opponent or pressure** (e.g. presses high with two strikers, sits in a low block,
@@ -44,7 +45,7 @@ top of the answer** in one line.
 | Parameter | Default |
 |---|---|
 | Category | Senior amateur team, adult players who work during the day |
-| Sessions | 3 per week (Tuesday, Thursday, Friday), match on Sunday |
+| Sessions | Amateur or youth: 3 per week (Tuesday, Thursday, Friday). Professional: 5 per week with the double session on Wednesday. Match on Sunday |
 | Moment | Organised attack: building out from the back |
 | Opponent | High press with two strikers, 4-4-2 shape |
 | Squad and pitch | 20 outfield players + 2 goalkeepers, full-size pitch about 105 × 65 m |
@@ -63,11 +64,13 @@ Load only what the request needs.
 | Principles, pressing triggers, rest defence, counter-press | `references/principi.md` |
 | Designing or adapting a drill, levers, drill card | `references/progettazione-esercitazioni.md` |
 | Single session, week plan, 2 or 3 sessions | `references/settimana-dilettanti.md` |
+| 5-session week, Wednesday double session, Monday-on variant, midweek match, professional teams | `references/settimana-professionisti.md` (plus `settimana-dilettanti.md` for the dominants) |
 | Role codes in cards and diagrams | `references/codici-ruolo.md` |
 
 A session or a week plan always needs `progettazione-esercitazioni.md`,
 `settimana-dilettanti.md`, `principi.md` (for the principle being trained) and
 `linguaggio-comune.md` (for the questions and, in Italian, the terms).
+A week with 5 sessions also needs `settimana-professionisti.md`.
 
 ## 4. The model in brief
 
@@ -147,7 +150,7 @@ Full method, lever examples and the drill card template: `references/progettazio
 ### Week (microcycle)
 
 1. Header: category, sessions, match day, principle of the week, moment of the cycle.
-2. A table: day, dominant, content, minutes.
+2. A table: day, dominant, content, minutes (a double session takes two rows: morning and afternoon).
 3. One card for each situation, tension block, themed match and speed drill (do not repeat
    cards across days: change a lever instead). Short games, warm-up, set pieces and game plan
    take one line each.
@@ -172,8 +175,8 @@ of the whole answer. Do not add it to short conversational replies or to clarify
   indicator tables and its catalogue of drills are **not** part of this skill. If a user
   asks for them, say they are in the forthcoming book and offer a new drill built with the method.
 - Do not invent quotations, statistics or anecdotes and do not attribute them to the author.
-- The 2-session week is an adaptation built by this skill from the book's principles: say so
-  when you propose it.
+- The 2-session week and the details of the Wednesday double session are adaptations built
+  by this skill from the book's principles: say so when you propose them.
 - Youth teams: adapt duration, numbers and spaces to age with prudence; avoid maximal loads
   and tactical fouls. For injuries or medical questions, refer to qualified staff.
 - If the user's team plays a different system, keep the principles and the language and
