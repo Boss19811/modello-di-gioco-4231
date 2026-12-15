@@ -15,7 +15,8 @@ Cursor) into a training assistant built around a **positional 1-4-2-3-1 game mod
 
 It is made for coaches of amateur first teams, from the lowest regional divisions
 (Italian Terza Categoria) up to Serie D, and for youth coaches: people who usually have
-**two or three sessions a week**, little time and real players with jobs.
+**two or three sessions a week**, little time and real players with jobs. It also serves
+**professional teams** (Serie C, B, A) that train **five times a week with a double session**.
 
 The methodology comes from the forthcoming book by UEFA A coach Andrea Bussone,
 *Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno*.
@@ -24,8 +25,9 @@ The methodology comes from the forthcoming book by UEFA A coach Andrea Bussone,
 
 - **Designs situational drills**: "situation first, then questions", with the six levers
   (space, number of players, goals and mini-goals, scoring rules, time, restart of play).
-- **Builds single sessions and weekly microcycles** with 3 sessions (Tuesday, Thursday,
-  Friday) or 2 sessions, organised by dominant: tension, duration, speed.
+- **Builds single sessions and weekly microcycles** with 2 or 3 sessions (amateurs) or
+  5 sessions with the Wednesday double session (professionals), plus the Monday-on-the-pitch
+  variant and the week with a midweek match, organised by dominant: tension, duration, speed.
 - **Explains the model**: 2+4 / 3+2 build-up, 2-3-5 / 2-2-6 attack, 4-4-2 / 4-5-1 defence,
   the 1-3-5-2 alternative, the 10 key principles, complementary pairs, pressing triggers and
   how to count the rest defence.
@@ -50,6 +52,7 @@ modello-di-gioco-4231/
 │     ├─ principi.md
 │     ├─ progettazione-esercitazioni.md
 │     ├─ settimana-dilettanti.md
+│     ├─ settimana-professionisti.md
 │     └─ codici-ruolo.md
 ├─ docs/it/                        Italian version of SKILL.md and references (reading only)
 └─ examples/                       Outputs generated with the skill
@@ -113,6 +116,18 @@ The Italian version of this prompt was used for
 [`examples/02-settimana-3-sedute-it.md`](examples/02-settimana-3-sedute-it.md): the skill
 answers in the language of the prompt.
 
+**3. A professional week: 5 sessions with the Wednesday double**
+
+```text
+I coach a Serie C team with a 1-4-2-3-1. We train five times a week, with a double session
+on Wednesday, and play on Sunday. Last Sunday we pressed almost always without waiting for
+the trigger and they beat our first line of pressure many times. Our next opponent builds
+up with three centre-backs and two holding midfielders. Plan my week.
+```
+
+The Italian version of this prompt was used for
+[`examples/03-settimana-professionisti-it.md`](examples/03-settimana-professionisti-it.md).
+
 ### What is not in the skill
 
 The skill summarises the method in new words. The book's field stories, case studies,
@@ -139,7 +154,9 @@ Una **Agent Skill** gratuita e aperta che trasforma il tuo agente di intelligenz
 
 È pensata per chi allena prime squadre dilettanti, **dalla Terza Categoria alla Serie D**, e
 per chi lavora nel **settore giovanile**: allenatori che di solito hanno **due o tre sedute a
-settimana**, poco tempo e giocatori che vengono al campo dopo il lavoro.
+settimana**, poco tempo e giocatori che vengono al campo dopo il lavoro. Serve anche alle
+**squadre professionistiche** (Serie C, B, A) che si allenano **cinque volte a settimana con la
+doppia**.
 
 La metodologia è tratta dal libro in uscita dell'allenatore UEFA A Andrea Bussone,
 *Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno*.
@@ -148,8 +165,9 @@ La metodologia è tratta dal libro in uscita dell'allenatore UEFA A Andrea Busso
 
 - **Progetta esercitazioni situazionali**: «prima la situazione, poi le domande», con le sei
   leve (spazio, numero di giocatori, porte e porticine, regole del punto, tempo, ripresa del gioco).
-- **Costruisce sedute e microcicli** a 3 sedute (martedì, giovedì, venerdì) o a 2 sedute,
-  organizzati per dominante: tensione, durata, velocità.
+- **Costruisce sedute e microcicli** a 2 o 3 sedute (dilettanti) o a 5 sedute con la doppia
+  del mercoledì (professionisti), più la variante con il lunedì in campo e la settimana con la
+  partita infrasettimanale, organizzati per dominante: tensione, durata, velocità.
 - **Spiega il modello**: 2+4 / 3+2 in costruzione, 2-3-5 / 2-2-6 in attacco, 4-4-2 / 4-5-1 in
   difesa, l'alternativa 1-3-5-2, i 10 principi chiave, le coppie complementari, i segnali di
   pressione e il conteggio della preventiva.
@@ -215,6 +233,17 @@ veloce che resta alto. Preparami la settimana tipo a 3 allenamenti.
 ```
 
 Risultato: [`examples/02-settimana-3-sedute-it.md`](examples/02-settimana-3-sedute-it.md)
+
+**3. Una settimana da professionisti: 5 sedute con la doppia del mercoledì**
+
+```text
+Alleno una squadra di Serie C con l'1-4-2-3-1. Ci alleniamo cinque volte a settimana, con la
+doppia il mercoledì, e giochiamo la domenica. Domenica scorsa abbiamo pressato quasi sempre
+senza aspettare il segnale e ci hanno superato la prima linea di pressione molte volte. Il
+prossimo avversario costruisce con tre centrali e due mediani. Preparami la settimana.
+```
+
+Risultato: [`examples/03-settimana-professionisti-it.md`](examples/03-settimana-professionisti-it.md)
 
 ### Cosa non c'è nella skill
 
