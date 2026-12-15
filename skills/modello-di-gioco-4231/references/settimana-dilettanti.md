@@ -12,6 +12,8 @@
 
 Notation: **G** is match day. G+2 is two days after the match, G-1 the day before.
 All plans assume a match on Sunday; shift the days if the match is on another day.
+For 5 sessions a week, the Wednesday double session and professional teams, see
+`settimana-professionisti.md`.
 
 ## The three dominants
 
