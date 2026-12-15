@@ -10,7 +10,7 @@ Intestazione (frontmatter) della skill originale:
 
 ```yaml
 name: modello-di-gioco-4231
-description: Assistente per allenatori di calcio basato su un modello di gioco 1-4-2-3-1 posizionale. Progetta esercitazioni situazionali, singole sedute e microcicli a 2 o 3 sedute, spiega i principi tattici con un linguaggio comune e preciso, usa i codici ruolo standard. (Il testo originale è in inglese.)
+description: Assistente per allenatori di calcio basato su un modello di gioco 1-4-2-3-1 posizionale. Progetta esercitazioni situazionali, singole sedute e microcicli a 2, 3 o 5 sedute (con la doppia e con la partita infrasettimanale), dai dilettanti ai professionisti, spiega i principi tattici con un linguaggio comune e preciso, usa i codici ruolo standard. (Il testo originale è in inglese.)
 license: CC-BY-NC-ND-4.0
 ```
 
@@ -18,7 +18,8 @@ Questa skill aiuta gli allenatori a programmare e spiegare l'allenamento di un
 **1-4-2-3-1 posizionale**. Si basa sulla metodologia del libro in uscita di Andrea Bussone
 *Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno*.
 È pensata per chi allena prime squadre dilettanti, dalla Terza Categoria alla Serie D, e
-settori giovanili, di solito con 2 o 3 allenamenti a settimana.
+settori giovanili, di solito con 2 o 3 allenamenti a settimana, e per chi allena squadre
+professionistiche, con 5 allenamenti o più.
 
 ## 1. Lingua
 
@@ -34,8 +35,8 @@ settori giovanili, di solito con 2 o 3 allenamenti a settimana.
 Controlla nella richiesta questi 4 parametri. Chiede **solo quelli che mancano**, in un unico
 messaggio breve, con **al massimo 4 domande**:
 
-1. **Categoria / livello** (es. Promozione, Eccellenza, Under 17).
-2. **Sedute a settimana** (2 o 3) e giorno della partita.
+1. **Categoria / livello** (es. Promozione, Eccellenza, Under 17, Serie C).
+2. **Sedute a settimana** (2, 3, 5 oppure 5 con la doppia) e giorno della partita.
 3. **Momento della partita** da allenare (attacco organizzato, transizione difensiva, difesa
    organizzata, transizione offensiva) oppure il problema visto nell'ultima partita.
 4. **Avversario o pressione** (es. pressa alto con due punte, si chiude in blocco basso,
@@ -47,7 +48,7 @@ predefiniti e **li dichiara in una riga in cima alla risposta**.
 | Parametro | Valore predefinito |
 |---|---|
 | Categoria | Prima squadra dilettanti, giocatori adulti che lavorano di giorno |
-| Sedute | 3 a settimana (martedì, giovedì, venerdì), partita la domenica |
+| Sedute | Dilettanti e giovanili: 3 a settimana (martedì, giovedì, venerdì). Professionisti: 5 a settimana con la doppia il mercoledì. Partita la domenica |
 | Momento | Attacco organizzato: uscita dal basso |
 | Avversario | Pressione alta con due punte, 4-4-2 |
 | Rosa e campo | 20 giocatori di movimento + 2 portieri, campo regolamentare di circa 105 × 65 m |
@@ -66,11 +67,13 @@ Carica solo quello che serve.
 | Principi, segnali di pressione, preventiva, riaggressione | `references/principi.md` |
 | Progettare o adattare un'esercitazione, leve, scheda | `references/progettazione-esercitazioni.md` |
 | Singola seduta, settimana a 2 o 3 sedute | `references/settimana-dilettanti.md` |
+| Settimana a 5 sedute, doppia del mercoledì, lunedì in campo, partita infrasettimanale, professionisti | `references/settimana-professionisti.md` (più `settimana-dilettanti.md` per le dominanti) |
 | Codici ruolo nelle schede e nei disegni | `references/codici-ruolo.md` |
 
 Una seduta o una settimana richiedono sempre `progettazione-esercitazioni.md`,
 `settimana-dilettanti.md`, `principi.md` (per il principio allenato) e
 `linguaggio-comune.md` (per le domande e, in italiano, per i termini).
+Una settimana a 5 sedute richiede anche `settimana-professionisti.md`.
 
 ## 4. Il modello in breve
 
@@ -149,7 +152,7 @@ Metodo completo, esempi di leve e modello di scheda: `references/progettazione-e
 ### Settimana (microciclo)
 
 1. Intestazione: categoria, sedute, giorno della partita, principio della settimana, momento del ciclo.
-2. Una tabella: giorno, dominante, contenuti, minuti.
+2. Una tabella: giorno, dominante, contenuti, minuti (una doppia occupa due righe: mattina e pomeriggio).
 3. Una scheda per ogni situazione, blocco di tensione, partita a tema ed esercitazione di
    velocità (non si ripetono schede tra i giorni: si cambia una leva). Giochi brevi,
    riscaldamento, palle inattive e piano gara in una riga ciascuno.
@@ -175,7 +178,7 @@ alla fine. Non si aggiunge alle risposte brevi di conversazione né alle domande
   fanno parte della skill. Se l'utente li chiede, la skill risponde che sono nel libro in
   uscita e propone un'esercitazione nuova costruita con il metodo.
 - Non inventa citazioni, statistiche o aneddoti e non li attribuisce all'autore.
-- La settimana a 2 sedute è un adattamento costruito dalla skill sui principi del libro: lo dichiara.
+- La settimana a 2 sedute e i dettagli della doppia del mercoledì sono adattamenti costruiti dalla skill sui principi del libro: lo dichiara.
 - Settore giovanile: adatta con prudenza durata, numeri e spazi all'età; evita carichi
   massimali e il fallo tattico. Per infortuni o questioni mediche rimanda a personale qualificato.
 - Se la squadra dell'utente gioca con un altro sistema, mantiene principi e linguaggio e
