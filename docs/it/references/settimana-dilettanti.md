@@ -4,6 +4,8 @@
 
 Notazione: **G** è il giorno della partita. G+2 indica il secondo giorno dopo la gara, G-1 la vigilia.
 Tutti i programmi presuppongono la partita la domenica; con un altro giorno si spostano.
+Per 5 sedute a settimana, la doppia del mercoledì e le squadre professionistiche vedi
+`settimana-professionisti.md`.
 
 ## Le tre dominanti
 
