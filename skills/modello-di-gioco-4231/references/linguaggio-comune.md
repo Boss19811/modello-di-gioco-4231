@@ -116,5 +116,6 @@ line rule.
 | Consolidate / accelerate | Consolidare / accelerare | Keep the ball to reorganise / change pace when a signal appears |
 | Team intention | Intenzione di squadra | The space the team wants to exploit or close |
 | Individual intention | Intenzione individuale | Each player's contribution to it |
+| Organised attack / defensive transition / organised defence / offensive transition | Attacco organizzato / transizione difensiva / difesa organizzata / transizione offensiva | The four moments of the game |
 | Dominant | Dominante | The main physical demand of a session: tension, duration or speed |
 | Lever | Leva | One element of a drill changed to provoke a behaviour |

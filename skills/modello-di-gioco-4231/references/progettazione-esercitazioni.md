@@ -47,7 +47,8 @@ Notes:
   even as activation: without a target, players pass to keep the ball, not to advance it.
 - **Match spaces**: the drill happens in the zone of the pitch where the situation happens in
   the match, so it carries the same information (distances, angles, lanes).
-- **Everyone active**: players rotating out have a task on the pitch or at the side.
+- **Everyone active**: players rotating out have a task on the pitch or at the side. In speed
+  drills the wait is the recovery: give a light task (serving balls, counting, passive opponent).
 - **Scanning rewarded** in situations with receptions between the lines.
 - **Readable bibs**: avoid red against green (about 1 man in 12 has colour-vision
   deficiency); prefer combinations like yellow and blue.
@@ -99,7 +100,7 @@ Count all players on the pitch, goalkeepers included.
 | Levers | Easier → one lever; harder → one lever |
 | Questions for the breaks | One or two |
 | What to observe | 3-4 yes/no questions |
-| Day, series, duration, rest | E.g. Thursday (G+4), 4 × 8′, 2′ rest |
+| Series and rest | E.g. 4 × 8′, 2′ rest (Thursday, G+4) |
 
 ## Writing style
 

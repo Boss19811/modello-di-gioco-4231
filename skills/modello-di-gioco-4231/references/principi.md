@@ -22,7 +22,8 @@
 The moments are linked. How we attack prepares how we defend after losing the ball;
 how we defend decides where we win it back, and so how we counter. In training, play never
 stops when the ball changes hands. Set pieces are part of the model and always end in a
-transition.
+transition: on our set pieces, count the rest defence as in open play (their players left
+high, plus one).
 
 ## Three levels of principles
 
@@ -98,6 +99,7 @@ ball for the second ball and rest defence. Preferred solution: cut-back from the
 | Three strikers | 4+2: both full-backs |
 
 Rule: in the back row **one more than their strikers**, in front the two holding midfielders.
+Every player kept back is one fewer in attack: with 4+2, four players attack in their half.
 A fast wide player of theirs kept level with their midfielders, ready to run, **counts as a
 striker**. Each rest defender already stands between goal and his attacker, close enough to
 anticipate. The GK stays off his line.
@@ -125,7 +127,7 @@ and press in a curve, closing the inside pass and pushing play outside.
 1. A back pass to their goalkeeper.
 2. A reception with the back to our goal.
 3. A pass to their full-back near the touchline, when our winger is close enough to arrive
-   during the control.
+   during the control (against a back three: to their wide centre-back or wing-back, same condition).
 4. A poor first touch.
 
 The trigger alone is not enough: go only if the team is compact and team-mates are close

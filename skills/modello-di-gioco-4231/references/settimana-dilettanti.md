@@ -128,7 +128,7 @@ the second session. Typical days: Tuesday + Thursday, or Wednesday + Friday.
 | Session | Dominant | Minutes | Content |
 |---|---|---|---|
 | 1 (G+2 or G+3) | Tension + correction | 75-85′ | Short video, FIFA 11+, short games with long rests, simple situation on the match error, short tension block (under 80 m² per player) |
-| 2 (G-3 or G-2) | Duration + speed | 80-90′ | FIFA 11+, situation of the week in medium-large spaces (e.g. 3 × 8′ with short rests), short speed block (actions over 15-20 m, full recovery), set pieces 15′, game plan 10′ |
+| 2 (G-3 or G-2) | Duration + speed | 85-95′ | FIFA 11+, situation of the week in medium-large spaces (e.g. 3 × 8′ with short rests), short speed block (actions over 15-20 m, full recovery), set pieces 15′, game plan 10′ |
 
 Rules:
 - One principle of the week, trained in both sessions at different scales (small group on
@@ -160,6 +160,8 @@ crosses the next one: approached in small spaces (tension), consolidated in larg
 - Ask the age group. Shorten sessions and reduce numbers and spaces to the age, keeping
   goals, direction and the four moments.
 - Avoid maximal loads and tension blocks that are too long; prefer play-based formats.
+- Load rules: "played > 60′" becomes "played more than about two-thirds of the match";
+  players who played little get extra play-based minutes, not maximal actions.
 - Do not teach the tactical foul.
 - For growth, injuries or return to play, refer to qualified staff.
 - The book's stage-by-stage youth progression is not part of this skill.

@@ -1,6 +1,7 @@
 # Role codes
 
-Use these codes in drill cards, session plans and diagrams. When replying in English, use the
+Use these codes in session headers, explanations, observations and diagrams, not in the
+"Space and players" or "Rules and scoring" fields of a drill card. When replying in English, use the
 English codes; in Italian, the Italian ones.
 
 ## Our team (1-4-2-3-1)
