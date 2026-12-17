@@ -14,7 +14,8 @@
 I momenti sono legati. Come attacchiamo prepara come difendiamo dopo la palla persa; come
 difendiamo decide dove recuperiamo palla, e quindi come ripartiamo. In allenamento il gioco
 non si ferma mai al cambio di possesso. Le palle inattive fanno parte del modello e finiscono
-sempre in una transizione.
+sempre in una transizione: sui nostri calci piazzati la preventiva si conta come su azione (i loro
+rimasti alti, più uno).
 
 ## Tre livelli di principi
 
@@ -86,7 +87,8 @@ primo palo, secondo palo, dischetto e limite, mentre almeno quattro compagni res
 | Due punte | 3+2: anche un terzino, di solito il lontano |
 | Tre punte | 4+2: tutti e due i terzini |
 
-Regola: nella fila arretrata servono **le loro punte più uno**, con i due mediani davanti. Se un loro esterno rapido non rientra e aspetta all'altezza del centrocampo per scattare, **va contato come una punta**.
+Regola: nella fila arretrata servono **le loro punte più uno**, con i due mediani davanti.
+Ogni giocatore che resta dietro è uno in meno in attacco: con il 4+2 nella loro metà attaccano in quattro. Se un loro esterno rapido non rientra e aspetta all'altezza del centrocampo per scattare, **va contato come una punta**.
 Chi è nella preventiva sta già tra la porta e il suo attaccante, abbastanza vicino da
 anticiparlo. Il portiere sta fuori dai pali.
 
@@ -110,7 +112,7 @@ curva, chiudendo il passaggio interno e spingendo il gioco verso l'esterno.
 **Segnali di pressione**:
 1. Passaggio all'indietro al loro portiere.
 2. Ricezione di spalle alla nostra porta.
-3. Palla al loro terzino vicino alla linea laterale, se la nostra ala può raggiungerlo durante lo stop.
+3. Palla al loro terzino vicino alla linea laterale, se la nostra ala può raggiungerlo durante lo stop (contro una difesa a tre: al loro centrale esterno o al quinto, con la stessa condizione).
 4. Stop difettoso.
 
 Un segnale non basta da solo: serve anche una squadra corta, con i compagni in grado di coprire chi esce. Se manca questa condizione, il blocco resta com'è fino al segnale seguente.

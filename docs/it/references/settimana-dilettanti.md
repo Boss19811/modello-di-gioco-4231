@@ -118,7 +118,7 @@ nella seconda. Giorni tipici: martedì + giovedì, oppure mercoledì + venerdì.
 | Seduta | Dominante | Minuti | Contenuti |
 |---|---|---|---|
 | 1 (G+2 o G+3) | Tensione + correzione | 75-85′ | Video breve, FIFA 11+, giochi brevi con recuperi lunghi, situazione semplice sull'errore della partita, breve blocco di tensione (sotto gli 80 m² a giocatore) |
-| 2 (G-3 o G-2) | Durata + velocità | 80-90′ | FIFA 11+, situazione della settimana in spazi medio-ampi (es. 3 × 8′ con recuperi brevi), breve blocco di velocità (azioni su 15-20 m, recupero completo), palle inattive 15′, piano gara 10′ |
+| 2 (G-3 o G-2) | Durata + velocità | 85-95′ | FIFA 11+, situazione della settimana in spazi medio-ampi (es. 3 × 8′ con recuperi brevi), breve blocco di velocità (azioni su 15-20 m, recupero completo), palle inattive 15′, piano gara 10′ |
 
 Regole:
 - Un principio della settimana, allenato in tutte e due le sedute a scale diverse (piccolo
@@ -152,6 +152,8 @@ dettagliati di ogni settimana sono nel libro.
 - Si chiede la categoria d'età. Sedute più corte, numeri e spazi adattati all'età, sempre con
   porte, direzione e i quattro momenti.
 - Niente carichi massimali né blocchi di tensione troppo lunghi; meglio forme giocate.
+- Regole di carico: «più di 60′» diventa «più di circa due terzi della partita»; chi ha
+  giocato poco riceve minuti in più di gioco, non azioni massimali.
 - Il fallo tattico non si insegna.
 - Per crescita, infortuni o rientro in campo si rimanda a personale qualificato.
 - La progressione per tappe d'età del libro non fa parte della skill.

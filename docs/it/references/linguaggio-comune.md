@@ -108,5 +108,6 @@ Si chiarisce l'obiettivo e si lascia ai giocatori la scelta della soluzione, sem
 | Consolidare / accelerare | Consolidate / accelerate | Tenere palla per riorganizzarsi / cambiare ritmo quando arriva un segnale |
 | Intenzione di squadra | Team intention | Lo spazio che la squadra vuole sfruttare o chiudere |
 | Intenzione individuale | Individual intention | Il contributo di ciascuno |
+| Attacco organizzato / transizione difensiva / difesa organizzata / transizione offensiva | Organised attack / defensive transition / organised defence / offensive transition | I quattro momenti della partita |
 | Dominante | Dominant | La richiesta fisica principale di una seduta: tensione, durata o velocità |
 | Leva | Lever | L'elemento dell'esercitazione che si cambia per provocare un comportamento |

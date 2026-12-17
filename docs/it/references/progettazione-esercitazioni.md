@@ -36,7 +36,9 @@ Note:
   per farla avanzare.
 - **Spazi della partita**: l'esercitazione si svolge nella zona del campo in cui la situazione
   avviene in partita, così contiene le stesse informazioni (distanze, angoli, linee).
-- **Tutti attivi**: chi esce a rotazione ha un compito in campo o a lato.
+- **Tutti attivi**: chi esce a rotazione ha un compito in campo o a lato. Negli esercizi di
+  velocità l'attesa è il recupero: si dà un compito leggero (servire palloni, contare, fare da
+  avversario passivo).
 - **Si premia chi guarda prima di ricevere** nelle situazioni con ricezioni tra le linee.
 - **Casacche leggibili**: evitare rosso contro verde (circa un uomo su dodici distingue male i
   colori); meglio combinazioni come giallo e blu.
@@ -82,7 +84,7 @@ Si contano tutti i giocatori in campo, portieri compresi.
 | Leve | Più facile → una leva; più difficile → una leva |
 | Domande nelle pause | Una o due |
 | Cosa osservare | 3-4 domande sì/no |
-| Giorno, serie, durata, recupero | Es. giovedì (G+4), 4 × 8′, 2′ di recupero |
+| Serie e recupero | Es. 4 × 8′, 2′ di recupero (giovedì, G+4) |
 
 ## Stile di scrittura
 
