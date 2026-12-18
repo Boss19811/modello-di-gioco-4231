@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30.0 -58.0 830.0 900.0" width="830" height="900" font-family="Helvetica, Arial, sans-serif">
+<defs>
+<marker id="head-pass" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker>
+<marker id="head-run" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker>
+<marker id="head-dribble" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker>
+<marker id="head-shot" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ff3b3b"/></marker>
+</defs>
+<rect x="-30.0" y="-58.0" width="830.0" height="900.0" fill="#123b24"/>
+<rect x="0.0" y="0.0" width="1110.0" height="740.0" fill="#2f7d45"/>
+<rect x="30.0" y="30.0" width="75.0" height="680.0" fill="#ffffff" opacity="0.035"/>
+<rect x="180.0" y="30.0" width="75.0" height="680.0" fill="#ffffff" opacity="0.035"/>
+<rect x="330.0" y="30.0" width="75.0" height="680.0" fill="#ffffff" opacity="0.035"/>
+<rect x="480.0" y="30.0" width="75.0" height="680.0" fill="#ffffff" opacity="0.035"/>
+<rect x="630.0" y="30.0" width="75.0" height="680.0" fill="#ffffff" opacity="0.035"/>
+<rect x="780.0" y="30.0" width="75.0" height="680.0" fill="#ffffff" opacity="0.035"/>
+<rect x="930.0" y="30.0" width="75.0" height="680.0" fill="#ffffff" opacity="0.035"/>
+<rect x="30.0" y="30.0" width="1050.0" height="680.0" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+<line x1="555.0" y1="30.0" x2="555.0" y2="710.0" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+<circle cx="555.0" cy="370.0" r="91.5" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+<circle cx="555.0" cy="370.0" r="3" fill="#ffffff"/>
+<rect x="30.0" y="168.4" width="165.0" height="403.2" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+<rect x="30.0" y="278.4" width="55.0" height="183.2" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+<circle cx="140.0" cy="370.0" r="3" fill="#ffffff"/>
+<path d="M 195.0 296.8751068376849 A 91.5 91.5 0 0 1 195.0 443.1248931623151" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+<rect x="10.0" y="333.40000000000003" width="20.0" height="73.2" fill="#ffffff" fill-opacity="0.25" stroke="#ffffff" stroke-width="2"/>
+<rect x="915.0" y="168.4" width="165.0" height="403.2" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+<rect x="1025.0" y="278.4" width="55.0" height="183.2" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+<circle cx="970.0" cy="370.0" r="3" fill="#ffffff"/>
+<path d="M 915.0 296.8751068376849 A 91.5 91.5 0 0 0 915.0 443.1248931623151" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+<rect x="1080.0" y="333.40000000000003" width="20.0" height="73.2" fill="#ffffff" fill-opacity="0.25" stroke="#ffffff" stroke-width="2"/>
+<rect x="30.0" y="30.0" width="700.0" height="680.0" fill="#ffffff" fill-opacity="0.06" stroke="#ffe14d" stroke-width="2.5" stroke-dasharray="10 7"/>
+<text x="36.0" y="48.0" fill="#ffe14d" font-size="15" font-weight="600">70 × 68 m</text>
+<line x1="730.0" y1="30.0" x2="730.0" y2="710.0" stroke="#ffe14d" stroke-width="2.5" />
+<text x="724.0" y="48.0" text-anchor="end" fill="#ffe14d" font-size="14" font-weight="600">Linea di meta</text>
+<g id="arrows">
+<g class="arrow">
+<path d="M 220.0 320.0 L 120.0 340.0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#head-run)"/>
+</g>
+<g class="arrow">
+<path d="M 60.0 370.0 L 141.0 262.0" fill="none" stroke="#ffffff" stroke-width="2.2"  stroke-linecap="round" marker-end="url(#head-pass)"/>
+<circle cx="100.5" cy="316.0" r="9" fill="#1b1b1b"/><text x="100.5" y="320.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">1</text>
+</g>
+<g class="arrow">
+<path d="M 300.0 300.0 L 270.0 220.0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#head-run)"/>
+</g>
+<g class="arrow">
+<path d="M 150.0 250.0 L 256.0 224.0" fill="none" stroke="#ffffff" stroke-width="2.2"  stroke-linecap="round" marker-end="url(#head-pass)"/>
+<circle cx="203.0" cy="237.0" r="9" fill="#1b1b1b"/><text x="203.0" y="241.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">2</text>
+</g>
+<g class="arrow">
+<path d="M 470.0 370.0 L 440.0 270.0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="8 6" stroke-linecap="round" marker-end="url(#head-run)"/>
+</g>
+<g class="arrow">
+<path d="M 270.0 220.0 L 426.0 266.0" fill="none" stroke="#ffffff" stroke-width="2.2"  stroke-linecap="round" marker-end="url(#head-pass)"/>
+<circle cx="348.0" cy="243.0" r="9" fill="#1b1b1b"/><text x="348.0" y="247.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">3</text>
+</g>
+</g>
+<g class="pl">
+<circle cx="60.0" cy="370.0" r="14.5" fill="#2e2e2e" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="150.0" cy="250.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="150.0" cy="490.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="230.0" cy="120.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="230.0" cy="620.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="300.0" cy="300.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="300.0" cy="440.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="470.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="610.0" cy="80.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="610.0" cy="660.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="660.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="220.0" cy="320.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="220.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="340.0" cy="160.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="390.0" cy="310.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="390.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="340.0" cy="580.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="560.0" cy="140.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="590.0" cy="300.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="590.0" cy="440.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="560.0" cy="600.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+<g class="pl">
+<circle cx="10.0" cy="470.0" r="14.5" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
+<text x="10.0" y="474.68" text-anchor="middle" fill="#1b1b1b" font-size="13" font-weight="700">S</text>
+</g>
+<g id="balls">
+<circle cx="71.0" cy="359.0" r="6.5" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.5"/>
+</g>
+<text x="-14.0" y="-32.0" fill="#ffffff" font-size="20" font-weight="700">Fuori dalla pressione a due</text>
+<text x="-14.0" y="-11.0" fill="#cfe8d6" font-size="14">Attacco organizzato · P + 10 contro 10 · 70 × 68 m · 4 × 8′, 2′ rec.</text>
+<circle cx="-6.0" cy="760.0" r="8" fill="#1f5fbf" stroke="#ffffff" stroke-width="1.5"/>
+<text x="16.0" y="765.0" fill="#ffffff" font-size="14">Chi costruisce (10)</text>
+<circle cx="182.5" cy="760.0" r="8" fill="#f2c200" stroke="#ffffff" stroke-width="1.5"/>
+<text x="204.5" y="765.0" fill="#ffffff" font-size="14">Chi pressa (10)</text>
+<circle cx="341.0" cy="760.0" r="8" fill="#2e2e2e" stroke="#ffffff" stroke-width="1.5"/>
+<text x="363.0" y="765.0" fill="#ffffff" font-size="14">Portiere</text>
+<circle cx="447.0" cy="760.0" r="8" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
+<text x="469.0" y="765.0" fill="#ffffff" font-size="14">Portiere a riposo: serve i palloni</text>
+<line x1="-14.0" y1="784.0" x2="10.0" y2="784.0" stroke="#ffffff" stroke-width="2.4"  marker-end="url(#head-pass)"/>
+<text x="16.0" y="789.0" fill="#ffffff" font-size="14">Passaggio (in ordine)</text>
+<line x1="189.5" y1="784.0" x2="213.5" y2="784.0" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#head-run)"/>
+<text x="219.5" y="789.0" fill="#ffffff" font-size="14">Movimento</text>
+<text x="-14.0" y="814.0" fill="#cfe8d6" font-size="11.5" font-style="italic">Metodologia tratta dal libro in uscita &quot;Il modello di gioco. Costruire, allenare e verificare l&#x27;1-4-2-3-1 nel calcio moderno&quot; di</text>
+<text x="-14.0" y="830.0" fill="#cfe8d6" font-size="11.5" font-style="italic">Andrea Bussone.</text>
+</svg>

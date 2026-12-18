@@ -1,0 +1,292 @@
+{
+ "kind": "drill",
+ "title": "Fuori dalla pressione a due",
+ "subtitle": "Attacco organizzato · P + 10 contro 10 · 70 × 68 m · 4 × 8′, 2′ rec.",
+ "view": [
+  -3,
+  0,
+  74,
+  68
+ ],
+ "areas": [
+  {
+   "rect": [
+    0,
+    0,
+    70,
+    68
+   ],
+   "label": "70 × 68 m",
+   "style": "dashed"
+  }
+ ],
+ "lines": [
+  {
+   "from": [
+    70,
+    0
+   ],
+   "to": [
+    70,
+    68
+   ],
+   "label": "Linea di meta",
+   "style": "solid"
+  }
+ ],
+ "players": [
+  {
+   "team": "GK",
+   "at": [
+    3,
+    34
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    12,
+    22
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    12,
+    46
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    20,
+    9
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    20,
+    59
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    27,
+    27
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    27,
+    41
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    44,
+    34
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    58,
+    5
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    58,
+    63
+   ]
+  },
+  {
+   "team": "A",
+   "at": [
+    63,
+    34
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    19,
+    29
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    19,
+    40
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    31,
+    13
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    36,
+    28
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    36,
+    40
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    31,
+    55
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    53,
+    11
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    56,
+    27
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    56,
+    41
+   ]
+  },
+  {
+   "team": "B",
+   "at": [
+    53,
+    57
+   ]
+  },
+  {
+   "team": "S",
+   "at": [
+    -2,
+    44
+   ],
+   "label": "S"
+  }
+ ],
+ "balls": [
+  [
+   3,
+   34
+  ]
+ ],
+ "arrows": [
+  {
+   "type": "run",
+   "from": [
+    19,
+    29
+   ],
+   "to": [
+    9,
+    31
+   ],
+   "step": 1
+  },
+  {
+   "type": "pass",
+   "from": [
+    3,
+    34
+   ],
+   "to": [
+    11.1,
+    23.2
+   ],
+   "label": "1"
+  },
+  {
+   "type": "run",
+   "from": [
+    27,
+    27
+   ],
+   "to": [
+    24,
+    19
+   ],
+   "step": 2
+  },
+  {
+   "type": "pass",
+   "from": [
+    12,
+    22
+   ],
+   "to": [
+    22.6,
+    19.4
+   ],
+   "label": "2"
+  },
+  {
+   "type": "run",
+   "from": [
+    44,
+    34
+   ],
+   "to": [
+    41,
+    24
+   ],
+   "step": 3
+  },
+  {
+   "type": "pass",
+   "from": [
+    24,
+    19
+   ],
+   "to": [
+    39.6,
+    23.6
+   ],
+   "label": "3"
+  }
+ ],
+ "legend": {
+  "A": "Chi costruisce (10)",
+  "B": "Chi pressa (10)",
+  "GK": "Portiere",
+  "S": "Portiere a riposo: serve i palloni",
+  "arrows": {
+   "pass": "Passaggio (in ordine)",
+   "run": "Movimento"
+  }
+ },
+ "credit": "Metodologia tratta dal libro in uscita \"Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno\" di Andrea Bussone.",
+ "lang": "it",
+ "expect": {
+  "A": 10,
+  "B": 10,
+  "GK": 1,
+  "S": 1
+ }
+}

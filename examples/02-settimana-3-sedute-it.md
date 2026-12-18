@@ -17,7 +17,7 @@ dal secondo prompt pronto del README. L'output è riportato così come l'ha scri
 **Principio della settimana:** *La preventiva si prepara mentre attacchiamo* (principio 6), con il conteggio deciso in settimana sul prossimo avversario.
 **Momento del ciclo:** transizione difensiva. Lo scegliamo per i due gol presi su palla persa nella loro metà campo e per l'avversario, non per il calendario.
 
-Ipotesi: giocatori che lavorano di giorno, rosa di 20 giocatori di movimento + 2 portieri, campo 105 × 65 m.
+Ipotesi: giocatori che lavorano di giorno, rosa di 20 giocatori di movimento + 2 portieri, campo 105 × 68 m.
 
 **Il conteggio per domenica.** Il loro esterno veloce che resta alto, all'altezza dei loro centrocampisti e pronto a partire, conta come una punta: davanti hanno quindi 3 attaccanti. Dietro la linea della palla teniamo **4+2**: DCD, DCS, TD e TS, più MD e MS davanti a loro. Nella loro metà campo attaccano in 4 (AS, TQ, PC, AD): avremo meno uomini in area e più equilibrio. Se il loro esterno rientra sotto la linea dei loro centrocampisti, non conta più come punta: si torna a **3+2** e il terzino lontano si alza.
 
@@ -51,7 +51,7 @@ Prima di iniziare, ogni giocatore dà il suo valore sulla scala dello sforzo per
 ### Preventiva pronta al fischio
 **Momento e intenzione di squadra:** transizione difensiva: chiudere il centro davanti alla nostra linea difensiva appena perdiamo palla nella loro metà campo.
 **Principio allenato:** la preventiva si prepara mentre attacchiamo (4+2 contro 3 attaccanti alti).
-**Spazio e giocatori:** 70 × 65 m, dai 35 m dalla loro porta fino alla nostra porta; P + 10 v 4, allenatore con palloni.
+**Spazio e giocatori:** 70 × 68 m, dai 35 m dalla loro porta fino alla nostra porta; P + 10 v 4, allenatore con palloni.
 **Regole e punteggio:** Attacchiamo 2 porte piccole (3 m) sulla linea di fondo del campo; i 4 avversari possono solo intercettare, senza contrasti. Al fischio, in un momento sempre diverso, l'allenatore dà un pallone nuovo a uno dei 4, che attaccano la nostra porta: il loro gol vale 2. Se recuperiamo palla, attacchiamo subito le porte piccole: 1 punto.
 **Leve:** più facile → i loro attaccanti alti scendono da 3 a 2 (preventiva 3+2) | più difficile → l'allenatore serve direttamente in profondità verso l'esterno veloce (ripresa del gioco).
 **Domande nelle pause:** «Quanti eravamo dietro la palla?» / «Chi doveva chiudere il centro?»
@@ -82,7 +82,7 @@ Intensità media e sforzi lunghi, niente sprint massimali. Non andare oltre 85�
 ### Attaccare nella loro metà con la preventiva 4+2
 **Momento e intenzione di squadra:** attacco organizzato → transizione difensiva: attaccare nella loro metà campo tenendo chiuso il centro davanti alla nostra linea difensiva.
 **Principio allenato:** la preventiva si prepara mentre attacchiamo (scala di squadra).
-**Spazio e giocatori:** campo intero 105 × 65 m, P + 10 v 9 + P (circa 325 m² a giocatore).
+**Spazio e giocatori:** campo intero 105 × 68 m, P + 10 v 9 + P (circa 340 m² a giocatore).
 **Regole e punteggio:** Ogni azione parte da un pallone dell'allenatore a noi nella loro metà campo. Loro difendono con un blocco di 6 e tengono 3 giocatori alti (2 punte + 1 esterno) che non rientrano sotto la metà campo. Il nostro gol vale 1, o 2 se arriva entro 8″ da un recupero nella loro metà. Il loro gol in ripartenza vale 2.
 **Leve:** più facile → i loro giocatori alti scendono da 3 a 2 (preventiva 3+2) | più difficile → il loro blocco sale da 6 a 7 (P + 10 v 10 + P): perdiamo più palloni.
 **Domande nelle pause:** «Quanti eravamo dietro la palla quando l'abbiamo persa?» / «Chi doveva chiudere il centro?»
@@ -92,7 +92,7 @@ Intensità media e sforzi lunghi, niente sprint massimali. Non andare oltre 85�
 ### Partita a tema: il loro piano
 **Momento e intenzione di squadra:** tutti i momenti; al centro la transizione difensiva dopo la palla persa nella loro metà campo.
 **Principio allenato:** la preventiva si prepara mentre attacchiamo, in partita.
-**Spazio e giocatori:** campo intero 105 × 65 m, P + 10 v 10 + P.
+**Spazio e giocatori:** campo intero 105 × 68 m, P + 10 v 10 + P.
 **Regole e punteggio:** Partita vera con il fuorigioco. Gli avversari riproducono il prossimo avversario: 2 punte e un esterno che resta alto e non rientra. Se perdiamo palla nella loro metà e loro non arrivano al tiro entro 10″, prendiamo 1 punto. Il loro gol entro 10″ dal recupero vale 2.
 **Leve:** più facile → il loro esterno parte in linea con i loro centrocampisti (ripresa del gioco) | più difficile → dobbiamo tirare entro 15″ da quando superiamo la metà campo (tempo).
 **Domande nelle pause:** «Quale spazio volevano usare?» / «Quanti eravamo dietro la palla?»

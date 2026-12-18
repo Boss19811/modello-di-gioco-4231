@@ -1,0 +1,277 @@
+{
+ "kind": "principle",
+ "title": "Costruzione 2+4 contro due punte",
+ "subtitle": "Attacco organizzato · P + DCS + DCD contro 2 punte = 3 contro 2 · il portiere è l'uomo in più",
+ "view": [
+  0,
+  0,
+  72,
+  68
+ ],
+ "areas": [
+  {
+   "rect": [
+    0,
+    14,
+    23,
+    54
+   ],
+   "label": "3 contro 2",
+   "color": "#ffe14d",
+   "style": "dashed"
+  }
+ ],
+ "players": [
+  {
+   "team": "GK",
+   "at": [
+    3,
+    34
+   ],
+   "label": "P"
+  },
+  {
+   "team": "A",
+   "at": [
+    12,
+    22
+   ],
+   "label": "DCS"
+  },
+  {
+   "team": "A",
+   "at": [
+    12,
+    46
+   ],
+   "label": "DCD"
+  },
+  {
+   "team": "A",
+   "at": [
+    20,
+    9
+   ],
+   "label": "TS"
+  },
+  {
+   "team": "A",
+   "at": [
+    20,
+    59
+   ],
+   "label": "TD"
+  },
+  {
+   "team": "A",
+   "at": [
+    27,
+    27
+   ],
+   "label": "MS"
+  },
+  {
+   "team": "A",
+   "at": [
+    27,
+    41
+   ],
+   "label": "MD"
+  },
+  {
+   "team": "A",
+   "at": [
+    44,
+    34
+   ],
+   "label": "TQ"
+  },
+  {
+   "team": "A",
+   "at": [
+    58,
+    5
+   ],
+   "label": "AS"
+  },
+  {
+   "team": "A",
+   "at": [
+    58,
+    63
+   ],
+   "label": "AD"
+  },
+  {
+   "team": "A",
+   "at": [
+    63,
+    34
+   ],
+   "label": "PC"
+  },
+  {
+   "team": "B",
+   "at": [
+    19,
+    29
+   ],
+   "label": "A"
+  },
+  {
+   "team": "B",
+   "at": [
+    19,
+    40
+   ],
+   "label": "A"
+  },
+  {
+   "team": "B",
+   "at": [
+    31,
+    13
+   ],
+   "label": "E"
+  },
+  {
+   "team": "B",
+   "at": [
+    36,
+    28
+   ],
+   "label": "C"
+  },
+  {
+   "team": "B",
+   "at": [
+    36,
+    40
+   ],
+   "label": "C"
+  },
+  {
+   "team": "B",
+   "at": [
+    31,
+    55
+   ],
+   "label": "E"
+  },
+  {
+   "team": "B",
+   "at": [
+    53,
+    11
+   ],
+   "label": "T"
+  },
+  {
+   "team": "B",
+   "at": [
+    56,
+    27
+   ],
+   "label": "D"
+  },
+  {
+   "team": "B",
+   "at": [
+    56,
+    41
+   ],
+   "label": "D"
+  },
+  {
+   "team": "B",
+   "at": [
+    53,
+    57
+   ],
+   "label": "T"
+  }
+ ],
+ "balls": [
+  [
+   3,
+   34
+  ]
+ ],
+ "arrows": [
+  {
+   "type": "run",
+   "from": [
+    19,
+    29
+   ],
+   "to": [
+    7.5,
+    32
+   ],
+   "via": [
+    12,
+    28
+   ],
+   "step": 1
+  },
+  {
+   "type": "pass",
+   "from": [
+    3,
+    34
+   ],
+   "to": [
+    11.1,
+    44.8
+   ],
+   "label": "1"
+  },
+  {
+   "type": "pass",
+   "from": [
+    12,
+    46
+   ],
+   "to": [
+    25.6,
+    41.5
+   ],
+   "label": "2"
+  },
+  {
+   "type": "pass",
+   "from": [
+    27,
+    41
+   ],
+   "to": [
+    42.6,
+    34.6
+   ],
+   "label": "3"
+  },
+  {
+   "type": "run",
+   "from": [
+    27,
+    27
+   ],
+   "to": [
+    22,
+    32
+   ],
+   "step": 2
+  }
+ ],
+ "legend": {
+  "A": "Noi: 1-4-2-3-1 in costruzione 2+4",
+  "B": "Avversario: 4-4-2, pressing alto con due punte",
+  "GK": "Portiere",
+  "arrows": {
+   "pass": "Passaggio",
+   "run": "Corsa"
+  }
+ },
+ "credit": "Metodologia tratta dal libro in uscita \"Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno\" di Andrea Bussone.",
+ "lang": "it"
+}
