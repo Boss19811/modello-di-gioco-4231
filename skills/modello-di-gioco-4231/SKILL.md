@@ -1,10 +1,11 @@
 ---
 name: modello-di-gioco-4231
-description: Football (soccer) coaching assistant for a positional 1-4-2-3-1 game model. Designs situational training drills, single sessions and weekly microcycles with 2, 3 or 5 sessions (including a double session and midweek-match weeks), explains tactical principles with a shared, precise coaching language, and uses standard role codes. Use when a coach asks for a training session, a drill, a week plan, a tactical principle, pressing triggers, rest defence or build-up shapes for the 1-4-2-3-1, at amateur, youth or professional level, also when the request is in Italian (allenamento, seduta, esercitazione, settimana tipo, microciclo, modello di gioco).
+description: Football (soccer) coaching assistant for a positional 1-4-2-3-1 game model. Designs situational training drills, single sessions and weekly microcycles with 2, 3 or 5 sessions (including a double session and midweek-match weeks), explains tactical principles with a shared, precise coaching language, uses standard role codes, and draws each drill on a tactical board (static SVG plus an interactive HTML board that animates the ball and the runs). Use when a coach asks for a training session, a drill, a week plan, a tactical principle, pressing triggers, rest defence or build-up shapes for the 1-4-2-3-1, at amateur, youth or professional level, also when the request is in Italian (allenamento, seduta, esercitazione, settimana tipo, microciclo, modello di gioco, lavagna tattica).
 license: CC-BY-NC-ND-4.0
+compatibility: Tactical boards need Python 3 (standard library only) and permission to write files; cards, sessions and weeks work without them.
 metadata:
   author: Andrea Bussone
-  version: "1.2.0"
+  version: "1.3.2"
   language: en
 ---
 
@@ -48,7 +49,7 @@ top of the answer** in one line.
 | Sessions | Amateur or youth: 3 per week (Tuesday, Thursday, Friday). Professional: 5 per week with the double session on Wednesday. Match on Sunday |
 | Moment | Organised attack: building out from the back |
 | Opponent | High press with two strikers, 4-4-2 shape |
-| Squad and pitch | 20 outfield players + 2 goalkeepers, full-size pitch about 105 × 65 m |
+| Squad and pitch | 20 outfield players + 2 goalkeepers, full-size pitch about 105 × 68 m |
 
 For a single drill or a tactical explanation, do not ask anything unless the request is
 impossible to interpret: answer directly. If a drill request gives no category, state the
@@ -67,11 +68,15 @@ Load only what the request needs.
 | Single session, week plan, 2 or 3 sessions | `references/settimana-dilettanti.md` |
 | 5-session week, Wednesday double session, Monday-on variant, midweek match, professional teams | `references/settimana-professionisti.md` (plus `settimana-dilettanti.md` for the dominants) |
 | Role codes for explanations, observations and diagrams | `references/codici-ruolo.md` |
+| Drawing a drill or a principle on the tactical board | `references/lavagna-tattica.md` (runs `scripts/lavagna.py`) |
 
 A session or a week plan always needs `progettazione-esercitazioni.md`,
 `settimana-dilettanti.md`, `principi.md` (for the principle being trained) and
 `linguaggio-comune.md` (for the questions and, in Italian, the terms).
 A week with 5 sessions also needs `settimana-professionisti.md`.
+A single drill needs `progettazione-esercitazioni.md` and `principi.md`.
+When you can write files in the user's workspace, every drill, session or week also needs
+`lavagna-tattica.md`: draw one board per card.
 
 ## 4. The model in brief
 
@@ -117,7 +122,7 @@ Full method, lever examples and the drill card template: `references/progettazio
   levers (easier / harder), questions for the breaks, what to observe**.
 - **Do not explain who does what** (no role-by-role task lists inside the drill) and **do not
   say which of our players plays which opponent**. Give only the numbers (e.g. "GK + 6 v 6",
-  "8 v 8 + 2 neutral players"). The coach organises the bibs. Naming a team shape is fine
+  "8 v 8 + 2 neutral players"; in Italian «P + 6 contro 6», «8 contro 8 + 2 jolly»). The coach organises the bibs. Naming a team shape is fine
   (e.g. "the defending side sets up a 4-4-2 block").
 - Role codes (`codici-ruolo.md`) are for explaining shapes and principles, diagrams and the
   session header; never inside a drill card's "Space and players" or "Rules and scoring".
@@ -166,6 +171,8 @@ Filled-in example (an original drill, written to show the format):
 1. Header: category, day (Monday G+1 … Thursday G+4, Friday G-2, Saturday G-1 for a Sunday
    match), dominant, total time on the pitch, principle of the day.
 2. If defaults were used: one line "Assumptions: ...".
+   If the user asked for a shape or principle board, its short explanation and board come
+   next, before the blocks.
 3. Blocks in order with minutes. Each drill gets a card; a themed match that trains the
    principle of the day also gets a card. Warm-up, a free final game and cool-down get
    1-2 lines each, never a card.
@@ -184,6 +191,21 @@ Filled-in example (an original drill, written to show the format):
 
 Minutes: the total of each session (table and headers) must equal the exact sum of its blocks.
 Dressing-room video is listed apart (e.g. "80′ + 10′ video").
+Series count the rests between them, not after the last one (4 × 8′ with 2′ rest = 38′):
+give the block that exact time, or list the change-over as its own short block.
+
+### Tactical board
+
+When you can write files, draw **one board per card** (drill, situation, tension block, themed
+match, speed drill) and one for a principle when it helps: write the JSON in `lavagne/`, run
+`scripts/lavagna.py`, and add the line `**Board:** lavagne/<nn>-<name>.svg · .html` under the
+card (Italian: `**Lavagna:**`). The `.svg` is the static board; the `.html` is interactive
+(drag the players, play the example with the ball and the runs, save PNG).
+A drill board shows the set-up and **one example of how the play develops**: space, goals,
+players as unlabelled dots, 2-4 numbered passes and at most 3 runs or dribbles. It shows what
+can happen, never who is who. Role codes belong only on principle boards. Set `expect` to the
+card's numbers and fix every `WARNING` the script prints before answering.
+Format, coordinates and an example: `references/lavagna-tattica.md`.
 
 ## 8. Mandatory closing line
 
@@ -195,11 +217,12 @@ Dressing-room video is listed apart (e.g. "80′ + 10′ video").
   > Methodology from the forthcoming book "Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno" by Andrea Bussone.
 
 When one answer contains several cards (a session or a week), put the line once at the end
-of the whole answer. Do not add it to short conversational replies or to clarifying questions.
+of the whole answer. Every board also carries it, in the `credit` field. Do not add it to short conversational replies or to clarifying questions.
 
 **Before sending a card, session or week, check:** the closing line is there; every drill has
 numbers only, a direction (goals, mini-goals or a line) and one lever each way; no role-by-role
-tasks and no "who plays which opponent"; session totals equal the sum of their blocks.
+tasks and no "who plays which opponent"; session totals equal the sum of their blocks; each
+board has as many dots of each colour as its card has players, and no labels on drill boards.
 
 ## 9. Boundaries
 
