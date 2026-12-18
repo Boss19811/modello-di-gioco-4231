@@ -264,8 +264,8 @@
   }
  ],
  "legend": {
-  "A": "Squadra che costruisce (10)",
-  "B": "Squadra che riproduce l'avversario (10)",
+  "A": "Squadra blu (10)",
+  "B": "Squadra gialla (10)",
   "GK": "Portieri",
   "arrows": {
    "pass": "Passaggio (in ordine)",
