@@ -10,8 +10,9 @@ Intestazione (frontmatter) della skill originale:
 
 ```yaml
 name: modello-di-gioco-4231
-description: Assistente per allenatori di calcio basato su un modello di gioco 1-4-2-3-1 posizionale. Progetta esercitazioni situazionali, singole sedute e microcicli a 2, 3 o 5 sedute (con la doppia e con la partita infrasettimanale), dai dilettanti ai professionisti, spiega i principi tattici con un linguaggio comune e preciso, usa i codici ruolo standard; si attiva anche con richieste in italiano (allenamento, seduta, esercitazione, settimana tipo, microciclo, modello di gioco). (Il testo originale è in inglese.)
+description: Assistente per allenatori di calcio basato su un modello di gioco 1-4-2-3-1 posizionale. Progetta esercitazioni situazionali, singole sedute e microcicli a 2, 3 o 5 sedute (con la doppia e con la partita infrasettimanale), dai dilettanti ai professionisti, spiega i principi tattici con un linguaggio comune e preciso, usa i codici ruolo standard e disegna ogni esercitazione su una lavagna tattica (SVG statico più una lavagna HTML interattiva che anima palla e movimenti); si attiva anche con richieste in italiano (allenamento, seduta, esercitazione, settimana tipo, microciclo, modello di gioco, lavagna tattica). (Il testo originale è in inglese.)
 license: CC-BY-NC-ND-4.0
+compatibility: Le lavagne tattiche richiedono Python 3 (solo libreria standard) e il permesso di scrivere file; schede, sedute e settimane funzionano anche senza. (Testo originale in inglese.)
 ```
 
 Questa skill aiuta gli allenatori a programmare e spiegare l'allenamento di un
@@ -51,7 +52,7 @@ predefiniti e **li dichiara in una riga in cima alla risposta**.
 | Sedute | Dilettanti e giovanili: 3 a settimana (martedì, giovedì, venerdì). Professionisti: 5 a settimana con la doppia il mercoledì. Partita la domenica |
 | Momento | Attacco organizzato: uscita dal basso |
 | Avversario | Pressione alta con due punte, 4-4-2 |
-| Rosa e campo | 20 giocatori di movimento + 2 portieri, campo regolamentare di circa 105 × 65 m |
+| Rosa e campo | 20 giocatori di movimento + 2 portieri, campo regolamentare di circa 105 × 68 m |
 
 Per una singola esercitazione o una spiegazione tattica non chiede nulla, salvo che la
 richiesta sia impossibile da interpretare: risponde subito. Se chi chiede un'esercitazione non
@@ -71,11 +72,15 @@ Carica solo quello che serve.
 | Singola seduta, settimana a 2 o 3 sedute | `references/settimana-dilettanti.md` |
 | Settimana a 5 sedute, doppia del mercoledì, lunedì in campo, partita infrasettimanale, professionisti | `references/settimana-professionisti.md` (più `settimana-dilettanti.md` per le dominanti) |
 | Codici ruolo per spiegazioni, osservazioni e disegni | `references/codici-ruolo.md` |
+| Disegnare un'esercitazione o un principio sulla lavagna tattica | `references/lavagna-tattica.md` (usa `scripts/lavagna.py`) |
 
 Una seduta o una settimana richiedono sempre `progettazione-esercitazioni.md`,
 `settimana-dilettanti.md`, `principi.md` (per il principio allenato) e
 `linguaggio-comune.md` (per le domande e, in italiano, per i termini).
 Una settimana a 5 sedute richiede anche `settimana-professionisti.md`.
+Una singola esercitazione richiede `progettazione-esercitazioni.md` e `principi.md`.
+Se l'agente può scrivere file nella cartella dell'utente, ogni esercitazione, seduta o
+settimana richiede anche `lavagna-tattica.md`: una lavagna per ogni scheda.
 
 ## 4. Il modello in breve
 
@@ -167,6 +172,8 @@ Esempio compilato (un'esercitazione originale, scritta per mostrare il formato):
 1. Intestazione: categoria, giorno (lunedì G+1 … giovedì G+4, venerdì G-2, sabato G-1 con
    partita la domenica), dominante, minuti in campo, principio del giorno.
 2. Se si sono usati i valori predefiniti: una riga «Ipotesi: ...».
+   Se l'utente ha chiesto la lavagna di una disposizione o di un principio, la breve
+   spiegazione e la lavagna vengono subito dopo, prima dei blocchi.
 3. I blocchi in ordine con i minuti. Ogni esercitazione ha la sua scheda; anche la partita a
    tema che allena il principio del giorno ha una scheda. Riscaldamento, partita finale
    libera e defaticamento in 1-2 righe ciascuno, mai una scheda.
@@ -183,7 +190,25 @@ Esempio compilato (un'esercitazione originale, scritta per mostrare il formato):
 5. Una riga su cosa verificare alla partita successiva, poi la riga finale obbligatoria (sezione 8).
 
 Minuti: il totale di ogni seduta (in tabella e nelle intestazioni) deve essere la somma esatta dei suoi blocchi.
+Le serie contano i recuperi tra una serie e l'altra, non quello dopo l'ultima (4 × 8′ con
+2′ di recupero = 38′): il blocco prende quel tempo esatto, oppure il cambio di campo diventa
+un breve blocco a sé.
 Il video in spogliatoio si indica a parte (es. «80′ + 10′ video»).
+
+### Lavagna tattica
+
+Se l'agente può scrivere file, disegna **una lavagna per ogni scheda** (esercitazione,
+situazione, blocco di tensione, partita a tema, esercitazione di velocità) e una per un
+principio quando aiuta: scrive il JSON in `lavagne/`, lancia `scripts/lavagna.py` e aggiunge
+sotto la scheda la riga `**Lavagna:** lavagne/<nn>-<nome>.svg · .html`. Il `.svg` è la lavagna
+statica; l'`.html` è interattiva (giocatori trascinabili, esempio animato con palla e
+movimenti, salvataggio in PNG).
+La lavagna di un'esercitazione mostra la disposizione e **un esempio di sviluppo del gioco**:
+spazio, porte, giocatori come pallini senza sigle, 2-4 passaggi numerati e al massimo 3
+movimenti o conduzioni. Mostra cosa può succedere, mai chi è chi. I codici ruolo solo sulle
+lavagne dei principi. Si mette `expect` con i numeri della scheda e si corregge ogni
+`WARNING` dello script prima di rispondere.
+Formato, coordinate ed esempio: `references/lavagna-tattica.md`.
 
 ## 8. Riga finale obbligatoria
 
@@ -195,12 +220,13 @@ Il video in spogliatoio si indica a parte (es. «80′ + 10′ video»).
   > Methodology from the forthcoming book "Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno" by Andrea Bussone.
 
 Se una risposta contiene più schede (una seduta o una settimana), la riga va una volta sola
-alla fine. Non si aggiunge alle risposte brevi di conversazione né alle domande di chiarimento.
+alla fine. La porta anche ogni lavagna, nel campo `credit`. Non si aggiunge alle risposte brevi di conversazione né alle domande di chiarimento.
 
 **Prima di inviare una scheda, una seduta o una settimana, controlla:** c'è la riga finale;
 ogni esercitazione ha solo i numeri, una direzione (porte, porticine o linea) e una leva per
 ciascun verso; niente compiti ruolo per ruolo e nessun «chi interpreta quale avversario»; i
-totali delle sedute sono la somma dei loro blocchi.
+totali delle sedute sono la somma dei loro blocchi; ogni lavagna ha tanti pallini di ciascun
+colore quanti giocatori ha la sua scheda, e nessuna sigla sulle lavagne delle esercitazioni.
 
 ## 9. Limiti
 
