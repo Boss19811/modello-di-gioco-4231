@@ -79,7 +79,9 @@ lavagna di un'esercitazione mostra:
 
 - lo spazio con le misure, porte, porticine, linee e cinesini;
 - i giocatori come **pallini senza sigle**, un colore per squadra, nei numeri della scheda;
-  le sole sigle ammesse sono `S` (allenatore o servitore) e `N` (jolly);
+  le sole sigle ammesse sono `S` (allenatore o servitore) e `N` (jolly). Nella legenda ogni
+  squadra si chiama con il suo colore o con quello che fa nell'esercitazione («Squadra blu»,
+  «Attacco (7)»), mai come l'avversario o come la squadra che riproduce l'avversario;
 - **un esempio di sviluppo del gioco**: da 2 a 4 passaggi numerati in ordine (0 per la
   ripresa dell'allenatore o del servitore, poi 1, 2, 3...; se riparte il portiere, si parte
   da 1), più al massimo 3 movimenti o conduzioni che rendono possibili quei passaggi (il
