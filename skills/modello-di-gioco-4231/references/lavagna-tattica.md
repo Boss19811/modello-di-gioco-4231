@@ -75,7 +75,9 @@ opponent"**. The board shows what can happen, never who is who. A drill board sh
 
 - the space with its size, goals, mini-goals, lines and cones;
 - the players as **unlabelled dots**, one colour per side, with numbers matching the card;
-  `S` for the coach or server and `N` for neutral players are the only labels;
+  `S` for the coach or server and `N` for neutral players are the only labels. In the legend,
+  name each side by its colour or by what it does in the drill ("Blue team", "Attack (7)"),
+  never as the opponent or as the side that copies the opponent;
 - **one example of how the play develops**: 2 to 4 passes numbered in order (0 for the
   restart by the coach or server, then 1, 2, 3...; when the goalkeeper restarts, start from 1),
   plus at most 3 runs or dribbles that make those passes possible (the dot that moves into
