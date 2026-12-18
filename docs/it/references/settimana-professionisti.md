@@ -6,6 +6,15 @@ Notazione: **G** è il giorno della gara (domenica); G+2 è il secondo giorno do
 Dominanti (tensione, durata, velocità), metri quadri a giocatore e regole generali sono in
 `settimana-dilettanti.md` e `progettazione-esercitazioni.md` e valgono anche qui.
 
+## Indice
+- Per chi è
+- La settimana tipo a 5 sedute
+- La doppia del mercoledì
+- Variante: lunedì in campo, martedì libero
+- La settimana con la partita infrasettimanale
+- Il carico: come controllarlo
+- Da 5 a 3 sedute: cosa si taglia
+
 ## Per chi è
 
 Squadre professionistiche (Serie C, B, A) e ogni club che si allena almeno cinque volte a

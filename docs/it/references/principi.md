@@ -2,6 +2,16 @@
 
 > Versione italiana da leggere di `skills/modello-di-gioco-4231/references/principi.md`.
 
+## Indice
+- I quattro momenti
+- Tre livelli di principi
+- I 10 principi chiave
+- Attacco organizzato: costruzione e sviluppo
+- Transizione difensiva: preventiva e riaggressione
+- Difesa organizzata: blocco, segnali, linea
+- Transizione offensiva: l'ordine delle scelte
+- Insegnare a strati
+
 ## I quattro momenti
 
 | Momento | Definizione |

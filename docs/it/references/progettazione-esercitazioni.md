@@ -2,6 +2,17 @@
 
 > Versione italiana da leggere di `skills/modello-di-gioco-4231/references/progettazione-esercitazioni.md`.
 
+## Indice
+- Prima la situazione, poi le domande
+- Le sei leve
+- Le regole di ogni esercitazione
+- Sovraccarico, non comodità
+- Dal problema all'esercitazione (procedura)
+- Spazio per giocatore
+- Modello di scheda
+- Stile di scrittura
+- Controllo di qualità
+
 ## Prima la situazione, poi le domande
 
 Il comportamento cercato lo devono far emergere le situazioni di gioco, non le parole dell'allenatore. La correzione ha due passaggi:

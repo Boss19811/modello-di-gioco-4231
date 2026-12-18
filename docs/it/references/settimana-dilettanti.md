@@ -7,6 +7,16 @@ Tutti i programmi presuppongono la partita la domenica; con un altro giorno si s
 Per 5 sedute a settimana, la doppia del mercoledì e le squadre professionistiche vedi
 `settimana-professionisti.md`.
 
+## Indice
+- Le tre dominanti
+- La settimana a 3 sedute (dal metodo del libro)
+- Martedì, giovedì, venerdì nel dettaglio
+- Gestione del carico
+- Errori tipici, trasformati in regole
+- La settimana a 2 sedute (adattamento della skill)
+- Il ciclo di quattro settimane (l'idea)
+- Settore giovanile
+
 ## Le tre dominanti
 
 Ogni seduta allena tutto il modello, ma con una **dominante** diversa: cambiano spazio,

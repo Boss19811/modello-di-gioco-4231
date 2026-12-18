@@ -2,6 +2,16 @@
 
 > Versione italiana da leggere di `skills/modello-di-gioco-4231/references/sistema-4231.md`.
 
+## Indice
+- Come si leggono le forme
+- Perché l'1-4-2-3-1
+- Le forme per momento
+- I compiti dei ruoli
+- Le coppie complementari
+- Il rombo tra i reparti
+- Adattare il modello alla rosa e al campo
+- Il sistema alternativo: 1-3-5-2
+
 ## Come si leggono le forme
 
 - Il **trattino** separa le file, dalla più arretrata alla più avanzata: in un 2-3-5 ci sono due giocatori in fondo, tre al centro e cinque davanti. Nel nome del sistema si conta il portiere: 1-4-2-3-1.
