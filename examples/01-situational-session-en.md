@@ -17,7 +17,7 @@ from the first ready-made prompt of the README. The output is reproduced as the 
 **Principle of the day:** whoever plays between the lines scans before receiving and receives half-turned (key principle 3). If the receiver is marked or facing his own goal, the third player is the way forward.
 **Team intention:** use the space behind their midfield line, with a team-mate receiving there facing forward, before choosing the flank. A cross from deep is the last option, not the first.
 
-Assumptions: 20 outfield players + 2 goalkeepers, full-size pitch about 105 × 68 m, adult players who work during the day.
+Assumptions: 20 outfield players + 2 goalkeepers, full-size pitch about 105 × 65 m, adult players who work during the day.
 
 ---
 
@@ -29,7 +29,7 @@ Full programme, as on Tuesday.
 ### Beat the mid block from the inside
 **Moment and team intention:** organised attack against a set 4-4-2 mid block: use the space behind their midfield line, then their back line.
 **Principle trained:** whoever plays between the lines scans before receiving and receives half-turned.
-**Space and players:** 70 × 68 m, from their goal line to about 17 m inside our half, with a regulation goal on each end line. GK + 10 v 10 + GK (about 215 m² per player).
+**Space and players:** 70 × 65 m, from their goal line to about 17 m inside our half, with a regulation goal on each end line. GK + 10 v 10 + GK (about 205 m² per player).
 **Rules and scoring:** Every action starts from our GK, and the defending side sets up a 4-4-2 mid block with its front line on the halfway line. Our goal = 1 point, or 3 points if a team-mate received facing forward behind their midfield line during the action. On a turnover the block attacks the opposite goal at once, and play stops only for a goal or the ball going out. The block scores 2 points for a goal within 10″ of winning the ball.
 **Levers:** easier → one of their midfielders becomes a neutral playing with whoever has the ball (10 v 9 + 1) | harder → their side may drop one striker into the midfield line (4-5-1) when the ball is in their half.
 **Questions for the breaks:** "What did you see before the ball arrived?" / "Who was free when their midfielder stepped out?"
@@ -41,7 +41,7 @@ Full programme, as on Tuesday.
 ### Sunday rehearsal against the 4-4-2
 **Moment and team intention:** whole model, with organised attack against the next opponent's mid block at the centre.
 **Principle trained:** whoever plays between the lines scans before receiving and receives half-turned.
-**Space and players:** full pitch 105 × 68 m, GK + 10 v 10 + GK (about 325 m² per player).
+**Space and players:** full pitch 105 × 65 m, GK + 10 v 10 + GK (about 310 m² per player).
 **Rules and scoring:** Normal match. One side reproduces the next opponent's way of playing, with a 4-4-2 mid block when it defends. Our goal counts double if a team-mate received facing forward behind their midfield line during the action. Their goals count 1.
 **Levers:** easier → every restart for our side is from our GK, also after throw-ins and corners | harder → the double goal counts only if the shot comes within 10″ of the reception facing forward.
 **Questions for the breaks:** "Which space did we want to use?" / "What changed when they closed the inside?"
