@@ -49,7 +49,8 @@ Note:
   avviene in partita, così contiene le stesse informazioni (distanze, angoli, linee).
 - **Tutti attivi**: chi esce a rotazione ha un compito in campo o a lato. Negli esercizi di
   velocità l'attesa è il recupero: si dà un compito leggero (servire palloni, contare, fare da
-  avversario passivo).
+  avversario passivo). Nelle esercitazioni con le porticine i portieri lavorano con il
+  preparatore o, se non c'è, fanno da jolly o servono i palloni.
 - **Si premia chi guarda prima di ricevere** nelle situazioni con ricezioni tra le linee.
 - **Casacche leggibili**: evitare rosso contro verde (circa un uomo su dodici distingue male i
   colori); meglio combinazioni come giallo e blu.
@@ -103,7 +104,7 @@ Si contano tutti i giocatori in campo, portieri compresi.
 - **Non si spiega chi fa cosa** e **non si dice quale nostro giocatore interpreta quale
   avversario**: numeri, spazio, regole, leve, domande, osservazioni.
 - Niente parole vaghe (vedi `linguaggio-comune.md`).
-- Solo esercitazioni nuove, costruite con questo metodo; mai presentate come tratte dal libro.
+- Solo esercitazioni originali, costruite con questo metodo; mai presentate come tratte dal libro.
 
 ## Controllo di qualità
 

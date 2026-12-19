@@ -10,8 +10,12 @@ autonomi:
 - `.svg`: la lavagna statica. Si apre in qualsiasi browser, in VS Code e Cursor, e su GitHub.
 - `.html`: la lavagna interattiva, per il tablet o lo schermo dello spogliatoio. L'allenatore
   può trascinare i giocatori, guardare l'esempio animato (la palla segue i passaggi e i
-  pallini fanno i loro movimenti), nascondere le frecce, rimettere
-  le posizioni di partenza e salvare la lavagna in PNG o SVG. Non serve la connessione.
+  pallini fanno i loro movimenti), mostrarlo un passo alla volta per spiegarlo, nascondere le
+  frecce, rimettere le posizioni di partenza, stampare e salvare la lavagna in PNG o SVG. Non
+  serve la connessione.
+
+Per una seduta o una settimana lo script scrive anche `lavagne/index.html`: tutte le lavagne
+della risposta in una sola pagina, in ordine, pronte da stampare e portare al campo.
 
 ## Quando disegnare
 
@@ -29,14 +33,21 @@ autonomi:
 1. Un file JSON per lavagna nella cartella `lavagne/` (da creare), con nome
    `<nn>-<nome-breve>.json` (es. `lavagne/01-cambia-in-due.json`). Va bene anche un elenco
    JSON di più lavagne in un solo file: produce file numerati.
-2. Dalla cartella di lavoro:
-   `python3 <cartella-skill>/scripts/lavagna.py lavagne/01-cambia-in-due.json`
-   (su Windows `py -3` o `python`). `.svg` e `.html` vengono scritti accanto al JSON.
+2. Dalla cartella di lavoro, una volta sola per tutte le lavagne della risposta:
+   `python3 <cartella-skill>/scripts/lavagna.py "lavagne/*.json" --sheet="<titolo della seduta o settimana>"`
+   (su Windows `py -3` o `python`; le virgolette lasciano il modello allo script, che lo
+   espande da solo). `.svg` e `.html` di ogni lavagna vengono scritti accanto al suo JSON e
+   `--sheet` aggiunge `lavagne/index.html`. Per una singola esercitazione si indica il suo file,
+   senza `--sheet`.
 3. Sotto ogni scheda, una riga con i percorsi:
    `**Lavagna:** lavagne/01-cambia-in-due.svg · lavagne/01-cambia-in-due.html (interattiva)`.
+   Con il foglio, una riga prima della riga finale: `**Lavagne da stampare:** lavagne/index.html`.
 4. Se Python non c'è, restano i file JSON e si dà all'utente il comando in una riga.
 5. Se lo script segnala un errore o un `WARNING`, si corregge il JSON e si rilancia finché
    scrive `checks: OK, no warnings` (vedi «Controlli» sotto).
+6. Quando l'utente chiede di cambiare una lavagna (spostare un giocatore, aggiungere un
+   movimento, cambiare lo spazio), si modifica il suo JSON e si rilancia lo script. Mai
+   modificare a mano l'SVG o l'HTML.
 
 ## Coordinate
 
@@ -45,7 +56,7 @@ quando l'allenatore dà le misure del suo campo). `x = 0` è la nostra linea di 
 **attacchiamo da sinistra a destra**; `y = 0` è la linea laterale in alto, `y = 68` quella in
 basso. Dischetto del centrocampo `[52.5, 34]`, loro rigore `[94, 34]`, loro porta `[105, 34]`. Con un `pitch` [L, W] diverso: dischetto del
 centrocampo `[L/2, W/2]`, loro rigore `[L-11, W/2]`, loro porta `[L, W/2]`.
-Fino a 3 m fuori dalle linee si disegna ancora: utile per un servitore sulla laterale.
+Fino a 2,5 m fuori dalle linee si disegna ancora: utile per un servitore sulla laterale.
 
 Per un'esercitazione in uno spazio ridotto, lo spazio si colloca dove si trova sul campo vero
 (regola 5 del metodo: spazi della partita) e si disegna come zona.
@@ -119,7 +130,17 @@ sicurezza. Per ogni problema scrive una riga `WARNING` (su stderr):
 - una freccia che finisce sotto un pallino, con la punta nascosta (va fermata circa 1,5 m prima);
 - un movimento o una conduzione senza pallini entro 4 m dal punto di partenza (non
   sposterebbe nessuno);
-- un numero di pallini per squadra diverso da `expect`.
+- un numero di pallini per squadra diverso da `expect`;
+- un titolo o un sottotitolo troppo lungo per la larghezza della lavagna.
+
+Accorgimenti che evitano quasi tutti gli avvisi: le scritte di zone e linee stanno
+nell'angolo in alto a sinistra della zona o all'inizio della linea, quindi i pallini vanno
+tenuti a circa 3 m da lì; il numero di una freccia sta a metà, quindi un passaggio molto corto
+lo mette su un pallino (allungarlo o curvarlo con `via`); nelle viste a metà campo o
+personalizzate il sottotitolo va tenuto corto (circa 55 caratteri a metà campo).
+Quando un'esercitazione si svolge su due o più campi uguali, se ne disegna uno, `expect` ha i
+numeri di un campo e la scritta della zona dice «× 2». Un movimento con `"step": 0` parte con il
+passaggio di ripresa «0».
 
 Si corregge ogni avviso e si rilancia. `--check` fa solo i controlli; `--strict` esce con
 codice 2 se ci sono avvisi. Poi si controlla ciò che lo script non vede:

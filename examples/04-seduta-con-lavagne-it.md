@@ -5,7 +5,9 @@ lavagne sono state aggiornate con la versione 1.3.1, che aggiunge i movimenti de
 all'esempio animato. L'output è riportato così come l'ha scritto l'agente; solo i percorsi
 delle lavagne sono stati resi cliccabili. Le lavagne sono in [`lavagne/`](lavagne/): i file
 `.svg` si vedono anche su GitHub, i file `.html` vanno scaricati e aperti nel browser
-(giocatori trascinabili, esempio animato con palla e movimenti, salvataggio in PNG).
+(giocatori trascinabili, esempio animato con palla e movimenti o un passo alla volta, stampa,
+salvataggio in PNG). [`lavagne/index.html`](lavagne/index.html) raccoglie le tre lavagne in una
+pagina da stampare (aggiunta con la versione 1.4.0).
 
 Prompt:
 

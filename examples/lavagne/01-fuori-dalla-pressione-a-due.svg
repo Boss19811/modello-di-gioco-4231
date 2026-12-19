@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30.0 -58.0 830.0 900.0" width="830" height="900" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30.0 -58.0 830.0 900.0" width="830" height="900" font-family="Helvetica, Arial, sans-serif" role="img">
+<title>Fuori dalla pressione a due</title>
+<desc>Attacco organizzato · P + 10 contro 10 · 70 × 68 m · 4 × 8′, 2′ rec.</desc>
 <defs>
 <marker id="head-pass" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker>
 <marker id="head-run" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#ffffff"/></marker>
@@ -125,6 +127,8 @@
 <g id="balls">
 <circle cx="71.0" cy="359.0" r="6.5" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.5"/>
 </g>
+<rect x="-30.0" y="-58.0" width="830.0" height="58" fill="#123b24"/>
+<rect x="-30.0" y="740.0" width="830.0" height="102" fill="#123b24"/>
 <text x="-14.0" y="-32.0" fill="#ffffff" font-size="20" font-weight="700">Fuori dalla pressione a due</text>
 <text x="-14.0" y="-11.0" fill="#cfe8d6" font-size="14">Attacco organizzato · P + 10 contro 10 · 70 × 68 m · 4 × 8′, 2′ rec.</text>
 <circle cx="-6.0" cy="760.0" r="8" fill="#1f5fbf" stroke="#ffffff" stroke-width="1.5"/>

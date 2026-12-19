@@ -2,6 +2,11 @@
 
 # Modello di gioco 1-4-2-3-1 – Agent Skill for football coaches
 
+![A tactical board drawn by the skill: one example of how the drill develops, with the ball moving along the numbered passes and the players making their runs](docs/media/lavagna-animata-en.gif)
+
+*Ask your AI agent for a session: it writes the drill cards and draws each one on an
+animated tactical board.*
+
 **[English](#english) · [Italiano](#italiano)**
 
 ---
@@ -37,6 +42,17 @@ The methodology comes from the forthcoming book by UEFA A coach Andrea Bussone,
   game, opponent or pressure). Say "proceed" and it uses sensible defaults and states them.
 - **Replies in your language** (English or Italian) and ends every card with a reference to
   the book.
+- **Draws every drill on a tactical board**: a static SVG and an interactive HTML board for
+  the tablet or the dressing-room screen: drag the players, press play to watch one example of
+  how the drill develops (the ball moves along the numbered passes and the players make their
+  runs) or go one step at a time while you explain it, print it or save it as PNG. For a
+  session or a week you also get one printable page with all the boards. Players are
+  unlabelled dots: the board shows what can happen, never who is who. Role codes appear only
+  on the boards that explain a shape or a principle.
+
+| | |
+|---|---|
+| ![Drill board](examples/lavagne/01-fuori-dalla-pressione-a-due.svg) | ![Principle board](examples/lavagne/03-costruzione-2-4-contro-due-punte.svg) |
 
 ### Repository structure
 
@@ -46,6 +62,7 @@ modello-di-gioco-4231/
 ├─ LICENSE                         CC BY-NC-ND 4.0, official legal code
 ├─ skills/modello-di-gioco-4231/   ← the skill to install
 │  ├─ SKILL.md
+│  ├─ scripts/lavagna.py           tactical board generator (Python 3, no extra packages)
 │  └─ references/
 │     ├─ sistema-4231.md
 │     ├─ linguaggio-comune.md
@@ -53,9 +70,14 @@ modello-di-gioco-4231/
 │     ├─ progettazione-esercitazioni.md
 │     ├─ settimana-dilettanti.md
 │     ├─ settimana-professionisti.md
-│     └─ codici-ruolo.md
+│     ├─ codici-ruolo.md
+│     └─ lavagna-tattica.md
 ├─ docs/it/                        Italian version of SKILL.md and references (reading only)
-└─ examples/                       Outputs generated with the skill
+├─ docs/media/                     Animated boards shown in this README
+├─ examples/                       Outputs generated with the skill
+│  └─ lavagne/                     Boards of example 4 (.json, .svg, .html, index.html)
+├─ tools/check_repo.py             Maintenance checks (see below)
+└─ .github/workflows/check.yml     Runs the checks on GitHub at every push
 ```
 
 ### Installation
@@ -84,6 +106,10 @@ Notes:
   than one tool in the same project, a single copy in `.claude/skills/` is enough.
 - Restart the agent (or open a new chat) after copying. In Claude Code you can also call the
   skill directly with `/modello-di-gioco-4231`.
+- **Tactical boards need Python 3** (already on macOS and most Linux systems; on Windows,
+  install it from python.org) and an agent that can write files in your project. Boards are
+  saved in a `lavagne/` folder. Without Python, the skill still writes the cards and saves the
+  board descriptions, with the command to draw them later.
 - Paths checked on the official documentation in December 2026:
   [Claude Code](https://code.claude.com/docs/en/skills),
   [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills),
@@ -128,6 +154,28 @@ up with three centre-backs and two holding midfielders. Plan my week.
 The Italian version of this prompt was used for
 [`examples/03-settimana-professionisti-it.md`](examples/03-settimana-professionisti-it.md).
 
+**4. A session with tactical boards**
+
+```text
+I coach an Eccellenza team with a 1-4-2-3-1. We train on Tuesday, Thursday and Friday and
+play on Sunday. Against teams that press high with two strikers we struggle to build out from
+the back. Prepare my Thursday session with the tactical boards of the drills, and a board
+that shows how we set up in the build-up.
+```
+
+The Italian version of this prompt was used for
+[`examples/04-seduta-con-lavagne-it.md`](examples/04-seduta-con-lavagne-it.md); its boards are in
+[`examples/lavagne/`](examples/lavagne/).
+
+### Maintenance checks
+
+`python3 tools/check_repo.py` checks three things: the skill's frontmatter; that the Italian
+copy in `docs/it/` has the same files and the same structure (headings, table rows, code
+blocks) as the English skill, so a change made on one side only is caught; and that every
+example board renders with no warnings. GitHub runs it at every push (the *Actions* tab).
+The board script also checks each board by itself and prints a warning when dots overlap,
+cover a number or a label, or do not match the card.
+
 ### What is not in the skill
 
 The skill summarises the method in new words. The book's field stories, case studies,
@@ -147,6 +195,11 @@ and drills the skill generates for your team are yours to use in training.
 <a id="italiano"></a>
 
 ## Italiano
+
+![Una lavagna tattica disegnata dalla skill: un esempio di sviluppo dell'esercitazione, con la palla che segue i passaggi numerati e i giocatori che fanno i loro movimenti](docs/media/lavagna-animata-it.gif)
+
+*Chiedi una seduta al tuo agente di intelligenza artificiale: scrive le schede delle
+esercitazioni e disegna ciascuna su una lavagna tattica animata.*
 
 Una **Agent Skill** gratuita e aperta che trasforma il tuo agente di intelligenza artificiale
 (Claude Code, GitHub Copilot, Cursor) in un assistente per l'allenamento costruito su un
@@ -176,6 +229,14 @@ La metodologia è tratta dal libro in uscita dell'allenatore UEFA A Andrea Busso
 - **Fa al massimo 4 domande** prima di programmare (categoria, sedute a settimana, momento
   della partita, avversario o pressione). Se scrivi «procedi», usa valori predefiniti e li dichiara.
 - **Risponde nella tua lingua** e chiude ogni scheda con il riferimento al libro.
+- **Disegna ogni esercitazione su una lavagna tattica**: un SVG statico e una lavagna HTML
+  interattiva per il tablet o lo schermo dello spogliatoio: giocatori trascinabili, un tasto
+  per vedere un esempio di sviluppo dell'esercitazione (la palla segue i passaggi numerati e i
+  giocatori fanno i loro movimenti) oppure un passo alla volta mentre lo spieghi, stampa e
+  salvataggio in PNG. Per una seduta o una settimana c'è anche una pagina unica da stampare con
+  tutte le lavagne. I giocatori sono pallini senza sigle: la lavagna mostra cosa può succedere,
+  mai chi è chi. I codici ruolo compaiono solo sulle lavagne che spiegano una disposizione o un
+  principio.
 
 La versione italiana della skill e dei file di riferimento, da leggere, è in
 [`docs/it/`](docs/it/SKILL.md).
@@ -206,6 +267,10 @@ Note:
   progetto usi più strumenti, basta una copia in `.claude/skills/`.
 - Dopo la copia riavvia l'agente (o apri una nuova chat). In Claude Code puoi anche
   richiamare la skill con `/modello-di-gioco-4231`.
+- **Per le lavagne tattiche serve Python 3** (già presente su macOS e quasi tutti i Linux; su
+  Windows si installa da python.org) e un agente che possa scrivere file nel progetto. Le
+  lavagne vengono salvate nella cartella `lavagne/`. Senza Python la skill scrive comunque le
+  schede e salva la descrizione delle lavagne, con il comando per disegnarle dopo.
 - Percorsi verificati sulla documentazione ufficiale a dicembre 2026. Gli strumenti cambiano
   spesso: se un percorso non funziona, controlla la documentazione aggiornata.
 
@@ -244,6 +309,27 @@ prossimo avversario costruisce con tre centrali e due mediani. Preparami la sett
 ```
 
 Risultato: [`examples/03-settimana-professionisti-it.md`](examples/03-settimana-professionisti-it.md)
+
+**4. Una seduta con le lavagne tattiche**
+
+```text
+Alleno una squadra di Eccellenza con l'1-4-2-3-1. Ci alleniamo martedì, giovedì e venerdì e
+giochiamo la domenica. Contro le squadre che pressano alto con due punte facciamo fatica a
+uscire dal basso. Preparami la seduta del giovedì con le lavagne tattiche delle esercitazioni,
+e una lavagna che mostri come ci disponiamo in costruzione.
+```
+
+Risultato: [`examples/04-seduta-con-lavagne-it.md`](examples/04-seduta-con-lavagne-it.md), con le
+lavagne in [`examples/lavagne/`](examples/lavagne/).
+
+### Controlli di manutenzione
+
+`python3 tools/check_repo.py` controlla tre cose: l'intestazione della skill; che la copia
+italiana in `docs/it/` abbia gli stessi file e la stessa struttura (titoli, righe delle
+tabelle, blocchi di codice) della skill inglese, così una modifica fatta da una parte sola
+viene segnalata; e che ogni lavagna di esempio si generi senza avvisi. GitHub lo esegue a ogni
+push (scheda *Actions*). Anche lo script delle lavagne controlla da solo ogni lavagna e avvisa
+se i pallini si sovrappongono, coprono un numero o una scritta, o non corrispondono alla scheda.
 
 ### Cosa non c'è nella skill
 

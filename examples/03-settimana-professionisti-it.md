@@ -15,7 +15,7 @@ dal terzo prompt pronto del README. L'output è riportato così come l'ha scritt
 
 **Categoria:** Serie C (professionisti) · **Sedute:** 5, con la doppia il mercoledì · **Partita:** domenica · **Principio della settimana:** il pressing forte parte su un segnale, non sempre, e solo con la squadra corta · **Momento del ciclo:** difesa organizzata (scelto dall'errore di domenica: il ciclo previsto slitta di una settimana).
 
-Presupposti: rosa di 20 giocatori di movimento + 2 portieri, campo di circa 105 × 65 m.
+Presupposti: rosa di 20 giocatori di movimento + 2 portieri, campo di circa 105 × 68 m.
 
 **Il problema.** Domenica la prima linea è uscita senza segnale e senza compagni abbastanza vicini da coprire chi usciva. L'errore nasce prima dell'esecuzione: in *comunicare* (mancava un'intenzione di squadra condivisa) e in *decidere come* (il tempo dell'uscita). In settimana non lo spieghiamo fermando il gioco: lo provochiamo con le leve e lo riprendiamo con le domande nelle pause.
 
@@ -65,7 +65,7 @@ La divisione della doppia (palestra al mattino, tensione in campo al pomeriggio)
 ### 3. Prima linea sul segnale contro il 3+2 (giovedì, situazione della settimana)
 **Momento e intenzione di squadra:** difesa organizzata: restare nel blocco 4-4-2 medio-alto finché non arriva un segnale, poi uscire tutti insieme e recuperare nella loro metà.
 **Principio allenato:** il pressing forte parte su un segnale, non sempre (macro-principio: tutta la squadra).
-**Spazio e giocatori:** 70 × 65 m dalla loro linea di fondo, porta grande con P; P + 9 c 10 (circa 230 m² a giocatore).
+**Spazio e giocatori:** 70 × 68 m dalla loro linea di fondo, porta grande con P; P + 9 c 10 (circa 240 m² a giocatore).
 **Regole e punteggio:** Ogni azione parte dal P di chi costruisce, che si dispone a 3+2 con esterni e punte. Chi costruisce prende 1 punto se un compagno riceve fronte alla porta alle spalle della nostra prima linea (l'azione continua) e 2 punti se supera la linea di fondo opposta con la palla al piede. Chi difende segna nella porta grande, e il gol vale doppio se arriva entro 10″ da un recupero nella loro metà. Dopo ogni gol o punto si riparte dal P.
 **Leve:** più facile → P + 8 c 10 (un C in meno) | più difficile → P + 10 c 10 (un centrocampista in più).
 **Domande per le pause:** «Quale spazio volevamo chiudere?» / «Quanti erano vicini quando siamo usciti?»
@@ -75,7 +75,7 @@ La divisione della doppia (palestra al mattino, tensione in campo al pomeriggio)
 ### 4. Loro costruiscono a tre (giovedì, partita a tema)
 **Momento e intenzione di squadra:** tutti e quattro i momenti; in difesa organizzata si esce solo su un segnale, e dopo il recupero la prima scelta è la profondità.
 **Principio allenato:** il pressing forte parte su un segnale, non sempre.
-**Spazio e giocatori:** campo intero, 105 × 65 m; P + 10 c 10 + P (circa 310 m² a giocatore).
+**Spazio e giocatori:** campo intero, 105 × 68 m; P + 10 c 10 + P (circa 325 m² a giocatore).
 **Regole e punteggio:** Una squadra riproduce il prossimo avversario: costruzione a 3+2 dal portiere su ogni rimessa dal fondo e dopo ogni gol. Il nostro gol vale doppio se arriva entro 10″ da un recupero nella loro metà. Il loro gol vale doppio se nasce da un passaggio che supera la nostra prima linea.
 **Leve:** più facile → ogni pallone uscito riparte dal loro P | più difficile → il loro P può giocare anche lungo.
 **Domande per le pause:** «Che segnale abbiamo aspettato?» / «Chi doveva chiudere il centro?»
