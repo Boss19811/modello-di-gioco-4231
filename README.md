@@ -15,6 +15,8 @@ animated tactical board.*
 ([how](#install-claude-ai)) · Claude Code, Copilot, Cursor, Codex, Gemini CLI and more:
 `npx skills add Boss19811/modello-di-gioco-4231` · [70-second demo video](docs/media/demo.mp4)
 
+https://github.com/user-attachments/assets/94f901b7-689b-418f-a5c9-ba0b8edc0f50
+
 **[English](#english) · [Italiano](#italiano)**
 
 ---
