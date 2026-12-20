@@ -1,0 +1,43 @@
+name: Release
+
+# Push a tag such as v1.6.0 (after updating SKILL.md, plugin.json and CHANGELOG.md):
+#   git tag v1.6.0 && git push origin v1.6.0
+# The job runs the checks, builds the skill-only zip for claude.ai and publishes a release
+# with the CHANGELOG entry as notes. It uses only the gh CLI already on GitHub's runners.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Repository checks
+        run: python3 tools/check_repo.py
+      - name: Tag matches the skill version
+        run: |
+          v=$(sed -n 's/^  version: "\(.*\)"$/\1/p' skills/modello-di-gioco-4231/SKILL.md)
+          test "v$v" = "$GITHUB_REF_NAME" || { echo "Tag $GITHUB_REF_NAME but SKILL.md says $v"; exit 1; }
+      - name: Build the skill-only zip
+        run: |
+          cd skills
+          zip -r -X "../modello-di-gioco-4231-skill.zip" modello-di-gioco-4231 -x "*/__pycache__/*"
+      - name: Release notes from CHANGELOG.md
+        run: |
+          v="${GITHUB_REF_NAME#v}"
+          awk -v v="$v" '$0 ~ "^## \\[" v "\\]" {f=1; next} /^## \[/ {f=0} f' CHANGELOG.md > notes.md
+          printf '\n**claude.ai**: download `modello-di-gioco-4231-skill.zip` below and upload it (see the README).\n' >> notes.md
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" modello-di-gioco-4231-skill.zip \
+            --title "$GITHUB_REF_NAME" --notes-file notes.md

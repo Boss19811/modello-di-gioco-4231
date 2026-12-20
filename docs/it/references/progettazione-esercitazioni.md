@@ -92,8 +92,10 @@ Si contano tutti i giocatori in campo, portieri compresi.
 | Momento e intenzione di squadra | Es. attacco organizzato: sfruttare lo spazio dietro la loro linea d'attacco |
 | Principio allenato | Un principio del modello |
 | Spazio e giocatori | Lunghezza × larghezza in metri, zona del campo; solo numeri (es. P + 7 contro 6 + P) |
+| Materiale | Palloni, porte e porticine con la misura, coni, fratini per squadra (es. 12 palloni, 2 porticine da 3 m, fratini 7 + 6) |
 | Regole e punteggio | Partenza, come segna ciascuna squadra, cosa succede alla palla persa |
 | Leve | Più facile → una leva; più difficile → una leva |
+| Con 2 in meno / 2 in più | Stessa zona, direzione e punteggio: un giocatore in meno o in più per parte (o un jolly), lunghezza cambiata per tenere lo spazio a giocatore; oppure i giocatori in più entrano a rotazione |
 | Domande nelle pause | Una o due |
 | Cosa osservare | 3-4 domande sì/no |
 | Serie e recupero | Es. 4 × 8′, 2′ di recupero (giovedì, G+4) |
@@ -117,4 +119,5 @@ Prima di consegnare un'esercitazione:
 - [ ] Una leva per il più facile e una per il più difficile?
 - [ ] Una o due domande, con il linguaggio comune?
 - [ ] Nessuno resta fermo?
+- [ ] C'è il materiale, e una variante con 2 giocatori in meno e 2 in più?
 - [ ] Niente compiti ruolo per ruolo e nessuna assegnazione di chi interpreta l'avversario?

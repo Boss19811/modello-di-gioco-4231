@@ -1,0 +1,43 @@
+name: Coach feedback / Parere di un allenatore
+description: A session, drill or week from the skill that worked or did not / Una seduta, un'esercitazione o una settimana della skill che ha funzionato o no
+labels: ["feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you! Please do not write players' names, health data or contacts, above all of minors.
+        Grazie! Non scrivere nomi, dati sanitari o contatti dei giocatori, soprattutto dei minori.
+  - type: input
+    id: level
+    attributes:
+      label: Category and sessions per week / Categoria e sedute a settimana
+      placeholder: "Promozione, 3 sessions (Tue, Thu, Fri)"
+    validations:
+      required: true
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Tool / Strumento
+      options: ["claude.ai", "Claude Code", "GitHub Copilot", "Cursor", "Codex", "Gemini CLI", "Other / Altro"]
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: What you asked / Cosa hai chiesto
+      description: Paste your prompt / Incolla la richiesta
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened on the pitch / Cosa è successo in campo
+      description: What worked, what did not, what you changed / Cosa ha funzionato, cosa no, cosa hai cambiato
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Skill version / Versione della skill
+      description: The "version" line in SKILL.md / La riga "version" in SKILL.md
+      placeholder: "1.6.0"

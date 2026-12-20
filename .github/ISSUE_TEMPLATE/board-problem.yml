@@ -1,0 +1,28 @@
+name: Board problem / Problema della lavagna
+description: A tactical board that looks wrong or a button that does not work / Una lavagna disegnata male o un pulsante che non funziona
+labels: ["board"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong / Che cosa non va
+      description: Overlapping dots, wrong arrows, a button, touch dragging, printing… / Pallini sovrapposti, frecce sbagliate, un pulsante, trascinamento touch, stampa…
+    validations:
+      required: true
+  - type: textarea
+    id: json
+    attributes:
+      label: The board's .json / Il .json della lavagna
+      description: Paste the content of lavagne/<name>.json / Incolla il contenuto di lavagne/<nome>.json
+      render: json
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser / Dispositivo e browser
+      placeholder: "iPad, Safari 19"
+  - type: textarea
+    id: output
+    attributes:
+      label: Script output / Messaggi dello script
+      description: Any WARNING or error printed by lavagna.py / Eventuali WARNING o errori di lavagna.py
+      render: text

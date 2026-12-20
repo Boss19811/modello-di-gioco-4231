@@ -11,13 +11,18 @@
            font-size: 14px; cursor: pointer; }
   button:hover { background: #2a72e0; }
   .hint { font-size: 13px; opacity: .8; padding: 0 12px 8px; }
+  .bibs { padding-top: 0; font-size: 14px; }
+  .bibs select { font-size: 14px; padding: 5px; border-radius: 6px; margin-left: 4px; }
+  #cb-warn, #same-warn { color: #ffd166; font-size: 13px; }
   #board { padding: 0 12px 12px; }
   #board svg { width: 100%; max-width: 1200px; height: auto; display: block; user-select: none; }
-  @media print { .bar, .hint { display: none; } body { background: #fff; } #board { padding: 0; } }
+  #board .pl { touch-action: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  @media print { .bar, .hint, .bibs { display: none; } body { background: #fff; } #board { padding: 0; } }
 </style>
 </head>
 <body>
-<div class="bar"><button id="b-play">▶ Guarda l&#x27;esempio</button><button id="b-step">⏭ Un passo</button><button id="b-reset">↺ Posizioni iniziali</button><button id="b-arrows">Frecce sì/no</button><button id="b-png">⬇ Salva PNG</button><button id="b-svg">⬇ Salva SVG</button><button id="b-print">🖨 Stampa</button></div>
+<div class="bar"><button id="b-play">▶ Guarda l&#x27;esempio</button><button id="b-step">⏭ Un passo</button><button id="b-undo">↶ Annulla</button><button id="b-reset">↺ Posizioni iniziali</button><button id="b-arrows">Frecce sì/no</button><button id="b-png">⬇ Salva PNG</button><button id="b-svg">⬇ Salva SVG</button><button id="b-print">🖨 Stampa</button></div>
+<div class="bar bibs"><span>Fratini:</span><label><span class="selname" data-team="A">Chi costruisce (10)</span> <select data-team="A"><option value="">colore della lavagna</option><option value="red">Rosso</option><option value="blue">Blu</option><option value="yellow">Giallo fluo</option><option value="green">Verde</option><option value="white">Bianco</option><option value="orange">Arancio</option><option value="black">Nero</option></select></label><label><span class="selname" data-team="B">Chi pressa (10)</span> <select data-team="B"><option value="">colore della lavagna</option><option value="red">Rosso</option><option value="blue">Blu</option><option value="yellow">Giallo fluo</option><option value="green">Verde</option><option value="white">Bianco</option><option value="orange">Arancio</option><option value="black">Nero</option></select></label><span id="cb-warn" style="display:none">Rosso contro verde: circa 1 uomo su 12 non distingue bene questi colori. Meglio giallo e blu.</span><span id="same-warn" style="display:none">Due squadre con lo stesso colore.</span></div>
 <div class="hint">Trascina i giocatori per spostarli. «Guarda l&#x27;esempio» anima palla e movimenti; «Un passo» mostra un passaggio alla volta, per spiegarlo alla squadra.</div>
 <div id="board">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-30.0 -58.0 830.0 900.0" width="830" height="900" font-family="Helvetica, Arial, sans-serif" role="img">
@@ -79,72 +84,94 @@
 <circle cx="348.0" cy="243.0" r="9" fill="#1b1b1b"/><text x="348.0" y="247.5" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">3</text>
 </g>
 </g>
-<g class="pl">
-<circle cx="60.0" cy="370.0" r="14.5" fill="#2e2e2e" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="GK">
+<circle class="hit" cx="60.0" cy="370.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="60.0" cy="370.0" r="14.5" fill="#2e2e2e" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="150.0" cy="250.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="150.0" cy="250.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="150.0" cy="250.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="150.0" cy="490.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="150.0" cy="490.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="150.0" cy="490.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="230.0" cy="120.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="230.0" cy="120.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="230.0" cy="120.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="230.0" cy="620.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="230.0" cy="620.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="230.0" cy="620.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="300.0" cy="300.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="300.0" cy="300.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="300.0" cy="300.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="300.0" cy="440.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="300.0" cy="440.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="300.0" cy="440.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="470.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="470.0" cy="370.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="470.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="610.0" cy="80.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="610.0" cy="80.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="610.0" cy="80.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="610.0" cy="660.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="610.0" cy="660.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="610.0" cy="660.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="660.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="660.0" cy="370.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="660.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="220.0" cy="320.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="220.0" cy="320.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="220.0" cy="320.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="220.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="220.0" cy="430.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="220.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="340.0" cy="160.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="340.0" cy="160.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="340.0" cy="160.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="390.0" cy="310.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="390.0" cy="310.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="390.0" cy="310.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="390.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="390.0" cy="430.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="390.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="340.0" cy="580.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="340.0" cy="580.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="340.0" cy="580.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="560.0" cy="140.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="560.0" cy="140.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="560.0" cy="140.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="590.0" cy="300.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="590.0" cy="300.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="590.0" cy="300.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="590.0" cy="440.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="590.0" cy="440.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="590.0" cy="440.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="560.0" cy="600.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="560.0" cy="600.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="560.0" cy="600.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="10.0" cy="470.0" r="14.5" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
-<text x="10.0" y="474.68" text-anchor="middle" fill="#1b1b1b" font-size="13" font-weight="700">S</text>
+<g class="pl" data-team="S">
+<circle class="hit" cx="10.0" cy="470.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="10.0" cy="470.0" r="14.5" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
+<text class="lab" x="10.0" y="474.68" text-anchor="middle" fill="#1b1b1b" font-size="13" font-weight="700">S</text>
 </g>
 <g id="balls">
 <circle cx="71.0" cy="359.0" r="6.5" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.5"/>
@@ -153,14 +180,14 @@
 <rect x="-30.0" y="740.0" width="830.0" height="102" fill="#123b24"/>
 <text x="-14.0" y="-32.0" fill="#ffffff" font-size="20" font-weight="700">Fuori dalla pressione a due</text>
 <text x="-14.0" y="-11.0" fill="#cfe8d6" font-size="14">Attacco organizzato · P + 10 contro 10 · 70 × 68 m · 4 × 8′, 2′ rec.</text>
-<circle cx="-6.0" cy="760.0" r="8" fill="#1f5fbf" stroke="#ffffff" stroke-width="1.5"/>
-<text x="16.0" y="765.0" fill="#ffffff" font-size="14">Chi costruisce (10)</text>
-<circle cx="182.5" cy="760.0" r="8" fill="#f2c200" stroke="#ffffff" stroke-width="1.5"/>
-<text x="204.5" y="765.0" fill="#ffffff" font-size="14">Chi pressa (10)</text>
-<circle cx="341.0" cy="760.0" r="8" fill="#2e2e2e" stroke="#ffffff" stroke-width="1.5"/>
-<text x="363.0" y="765.0" fill="#ffffff" font-size="14">Portiere</text>
-<circle cx="447.0" cy="760.0" r="8" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
-<text x="469.0" y="765.0" fill="#ffffff" font-size="14">Portiere a riposo: serve i palloni</text>
+<circle class="key" data-team="A" cx="-6.0" cy="760.0" r="8" fill="#1f5fbf" stroke="#ffffff" stroke-width="1.5"/>
+<text class="keytxt" data-team="A" x="16.0" y="765.0" fill="#ffffff" font-size="14">Chi costruisce (10)</text>
+<circle class="key" data-team="B" cx="182.5" cy="760.0" r="8" fill="#f2c200" stroke="#ffffff" stroke-width="1.5"/>
+<text class="keytxt" data-team="B" x="204.5" y="765.0" fill="#ffffff" font-size="14">Chi pressa (10)</text>
+<circle class="key" data-team="GK" cx="341.0" cy="760.0" r="8" fill="#2e2e2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="keytxt" data-team="GK" x="363.0" y="765.0" fill="#ffffff" font-size="14">Portiere</text>
+<circle class="key" data-team="S" cx="447.0" cy="760.0" r="8" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
+<text class="keytxt" data-team="S" x="469.0" y="765.0" fill="#ffffff" font-size="14">Portiere a riposo: serve i palloni</text>
 <line x1="-14.0" y1="784.0" x2="10.0" y2="784.0" stroke="#ffffff" stroke-width="2.4"  marker-end="url(#head-pass)"/>
 <text x="16.0" y="789.0" fill="#ffffff" font-size="14">Passaggio (in ordine)</text>
 <line x1="189.5" y1="784.0" x2="213.5" y2="784.0" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#head-run)"/>
@@ -169,7 +196,7 @@
 <text x="-14.0" y="830.0" fill="#cfe8d6" font-size="11.5" font-style="italic">Andrea Bussone.</text>
 </svg>
 </div>
-<script type="application/json" id="board-data">{"steps": [[{"type": "run", "index": 0, "pts": [[220.0, 320.0], [120.0, 340.0]], "player": 11, "origin": [220.0, 320.0], "start": [220.0, 320.0]}, {"type": "pass", "index": 1, "pts": [[60.0, 370.0], [141.0, 262.0]], "player": -1}], [{"type": "run", "index": 2, "pts": [[300.0, 300.0], [270.0, 220.0]], "player": 5, "origin": [300.0, 300.0], "start": [300.0, 300.0]}, {"type": "pass", "index": 3, "pts": [[150.0, 250.0], [256.0, 224.0]], "player": -1}], [{"type": "run", "index": 4, "pts": [[470.0, 370.0], [440.0, 270.0]], "player": 7, "origin": [470.0, 370.0], "start": [470.0, 370.0]}, {"type": "pass", "index": 5, "pts": [[270.0, 220.0], [426.0, 266.0]], "player": -1}]], "name": "01-fuori-dalla-pressione-a-due"}</script>
+<script type="application/json" id="board-data">{"steps": [[{"type": "run", "index": 0, "pts": [[220.0, 320.0], [120.0, 340.0]], "player": 11, "origin": [220.0, 320.0], "start": [220.0, 320.0]}, {"type": "pass", "index": 1, "pts": [[60.0, 370.0], [141.0, 262.0]], "player": -1}], [{"type": "run", "index": 2, "pts": [[300.0, 300.0], [270.0, 220.0]], "player": 5, "origin": [300.0, 300.0], "start": [300.0, 300.0]}, {"type": "pass", "index": 3, "pts": [[150.0, 250.0], [256.0, 224.0]], "player": -1}], [{"type": "run", "index": 4, "pts": [[470.0, 370.0], [440.0, 270.0]], "player": 7, "origin": [470.0, 370.0], "start": [470.0, 370.0]}, {"type": "pass", "index": 5, "pts": [[270.0, 220.0], [426.0, 266.0]], "player": -1}]], "name": "01-fuori-dalla-pressione-a-due", "bibs": {"red": ["#d62828", "#ffffff", "#ffffff"], "blue": ["#1f5fbf", "#ffffff", "#ffffff"], "yellow": ["#e4ff1a", "#1b1b1b", "#1b1b1b"], "green": ["#1e9e3a", "#ffffff", "#ffffff"], "white": ["#ffffff", "#1b1b1b", "#1b1b1b"], "orange": ["#ff7a00", "#ffffff", "#ffffff"], "black": ["#1b1b1b", "#ffffff", "#ffffff"]}, "teams": {"red": "Squadra rossa", "blue": "Squadra blu", "yellow": "Squadra gialla", "green": "Squadra verde", "white": "Squadra bianca", "orange": "Squadra arancio", "black": "Squadra nera"}, "known": ["Squadra rossa", "Squadra blu", "Squadra gialla", "Squadra verde", "Squadra bianca", "Squadra arancio", "Squadra nera", "Red team", "Blue team", "Yellow team", "Green team", "White team", "Orange team", "Black team"]}</script>
 <script>
 (function () {
   var svg = document.querySelector('#board svg');
@@ -180,19 +207,102 @@
     return p.matrixTransform(svg.getScreenCTM().inverse());
   }
   var players = Array.prototype.slice.call(svg.querySelectorAll('.pl'));
+  var history = [];                       // manual moves, for "Undo"
+  function setPos(g, dx, dy) {
+    g.dx = dx; g.dy = dy;
+    if (dx || dy) g.setAttribute('transform', 'translate(' + dx + ',' + dy + ')');
+    else g.removeAttribute('transform');
+  }
+  function grab(g, x, y) {
+    var p = pt({ clientX: x, clientY: y });
+    g.sx = p.x - g.dx; g.sy = p.y - g.dy; g.ox = g.dx; g.oy = g.dy; g.drag = true;
+    g.style.cursor = 'grabbing';
+  }
+  function move(g, x, y) {
+    if (!g.drag) return;
+    var p = pt({ clientX: x, clientY: y });
+    setPos(g, p.x - g.sx, p.y - g.sy);
+  }
+  function drop(g) {
+    if (!g.drag) return;
+    g.drag = false; g.style.cursor = 'grab';
+    if (g.dx !== g.ox || g.dy !== g.oy) history.push({ g: g, dx: g.ox, dy: g.oy });
+  }
   players.forEach(function (g) {
     g.dx = 0; g.dy = 0; g.style.cursor = 'grab';
-    g.addEventListener('pointerdown', function (e) {
-      var p = pt(e); g.sx = p.x - g.dx; g.sy = p.y - g.dy; g.drag = true;
-      g.setPointerCapture(e.pointerId); g.style.cursor = 'grabbing'; e.preventDefault();
+    if (window.PointerEvent) {
+      // Pointer Events cover finger, mouse and pen on current tablets and phones
+      g.addEventListener('pointerdown', function (e) {
+        if (busy) return;
+        grab(g, e.clientX, e.clientY); g.setPointerCapture(e.pointerId); e.preventDefault();
+      });
+      g.addEventListener('pointermove', function (e) { move(g, e.clientX, e.clientY); });
+      g.addEventListener('pointerup', function () { drop(g); });
+      g.addEventListener('pointercancel', function () { drop(g); });
+      // stop the page from scrolling or zooming while a finger drags a player
+      g.addEventListener('touchstart', function (e) { e.preventDefault(); }, { passive: false });
+    } else {
+      // older browsers without Pointer Events: touch events, then mouse
+      g.addEventListener('touchstart', function (e) {
+        if (busy) return;
+        var t = e.touches[0]; grab(g, t.clientX, t.clientY); e.preventDefault();
+      }, { passive: false });
+      g.addEventListener('touchmove', function (e) {
+        var t = e.touches[0]; move(g, t.clientX, t.clientY); e.preventDefault();
+      }, { passive: false });
+      g.addEventListener('touchend', function () { drop(g); });
+      g.addEventListener('touchcancel', function () { drop(g); });
+      g.addEventListener('mousedown', function (e) {
+        if (busy) return;
+        grab(g, e.clientX, e.clientY); e.preventDefault();
+        function mm(ev) { move(g, ev.clientX, ev.clientY); }
+        function mu() { drop(g); document.removeEventListener('mousemove', mm);
+                        document.removeEventListener('mouseup', mu); }
+        document.addEventListener('mousemove', mm); document.addEventListener('mouseup', mu);
+      });
+    }
+  });
+  function undo() {
+    if (busy) return;
+    var h = history.pop();
+    if (h) setPos(h.g, h.dx, h.dy);
+  }
+  // bib colours
+  var BIBS = DATA.bibs;
+  function paint(team, key) {
+    var c = BIBS[key];
+    svg.querySelectorAll('.pl[data-team="' + team + '"]').forEach(function (g) {
+      var d = g.querySelector('.dot'), l = g.querySelector('.lab');
+      if (c) { d.setAttribute('fill', c[0]); d.setAttribute('stroke', c[1]); if (l) l.setAttribute('fill', c[2]); }
+      else { d.setAttribute('fill', d.dataset.f); d.setAttribute('stroke', d.dataset.s); if (l) l.setAttribute('fill', l.dataset.f); }
     });
-    g.addEventListener('pointermove', function (e) {
-      if (!g.drag) return;
-      var p = pt(e); g.dx = p.x - g.sx; g.dy = p.y - g.sy;
-      g.setAttribute('transform', 'translate(' + g.dx + ',' + g.dy + ')');
+    svg.querySelectorAll('.key[data-team="' + team + '"]').forEach(function (k) {
+      k.setAttribute('fill', c ? c[0] : k.dataset.f);
     });
-    function stop() { g.drag = false; g.style.cursor = 'grab'; }
-    g.addEventListener('pointerup', stop); g.addEventListener('pointercancel', stop);
+    // a team named after a colour ("Squadra blu", "Blue team") takes the name of its new bibs
+    document.querySelectorAll('.keytxt[data-team="' + team + '"], .selname[data-team="' + team + '"]')
+      .forEach(function (t) {
+        if (t.dataset.t === undefined) t.dataset.t = t.textContent;
+        var orig = t.dataset.t, low = orig.toLowerCase(), txt = orig;
+        if (c) DATA.known.forEach(function (n) {
+          if (txt === orig && low.indexOf(n.toLowerCase()) === 0) txt = DATA.teams[key] + orig.slice(n.length);
+        });
+        t.textContent = txt;
+      });
+  }
+  svg.querySelectorAll('.dot,.key,.lab').forEach(function (n) {
+    n.dataset.f = n.getAttribute('fill'); n.dataset.s = n.getAttribute('stroke') || '';
+  });
+  var sels = Array.prototype.slice.call(document.querySelectorAll('select[data-team]'));
+  function checkColours() {
+    var v = sels.map(function (s) { return s.value; });
+    var warn = v.indexOf('red') >= 0 && v.indexOf('green') >= 0;
+    var same = v.some(function (x, i) { return x && v.indexOf(x) !== i; });
+    document.getElementById('cb-warn').style.display = warn ? '' : 'none';
+    document.getElementById('same-warn').style.display = same ? '' : 'none';
+  }
+  sels.forEach(function (s) {
+    s.addEventListener('change', function () { paint(s.dataset.team, s.value); checkColours(); });
   });
   var arrows = Array.prototype.slice.call(svg.querySelectorAll('#arrows .arrow'));
   var balls = svg.querySelector('#balls');
@@ -269,7 +379,8 @@
   function reset() {
     if (busy) return;
     timers.forEach(clearTimeout); timers = [];
-    players.forEach(function (g) { g.dx = 0; g.dy = 0; g.removeAttribute('transform'); });
+    players.forEach(function (g) { setPos(g, 0, 0); });
+    history = [];
     mball.style.display = 'none'; balls.style.display = '';
     arrows.forEach(function (a) { a.style.opacity = ''; });
     next = 0;
@@ -300,6 +411,7 @@
     img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(source());
   }
   document.getElementById('b-play').onclick = play;
+  document.getElementById('b-undo').onclick = undo;
   document.getElementById('b-step').onclick = stepOnce;
   document.getElementById('b-print').onclick = function () { window.print(); };
   document.getElementById('b-reset').onclick = reset;

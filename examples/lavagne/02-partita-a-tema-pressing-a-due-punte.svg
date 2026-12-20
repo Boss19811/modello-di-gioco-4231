@@ -58,71 +58,93 @@
 <circle cx="349.5" cy="560.5" r="9" fill="#1b1b1b"/><text x="349.5" y="565.0" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">3</text>
 </g>
 </g>
-<g class="pl">
-<circle cx="60.0" cy="370.0" r="14.5" fill="#2e2e2e" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="GK">
+<circle class="hit" cx="60.0" cy="370.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="60.0" cy="370.0" r="14.5" fill="#2e2e2e" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="1050.0" cy="370.0" r="14.5" fill="#2e2e2e" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="GK">
+<circle class="hit" cx="1050.0" cy="370.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="1050.0" cy="370.0" r="14.5" fill="#2e2e2e" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="150.0" cy="250.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="150.0" cy="250.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="150.0" cy="250.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="150.0" cy="490.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="150.0" cy="490.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="150.0" cy="490.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="230.0" cy="120.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="230.0" cy="120.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="230.0" cy="120.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="230.0" cy="620.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="230.0" cy="620.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="230.0" cy="620.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="300.0" cy="300.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="300.0" cy="300.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="300.0" cy="300.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="300.0" cy="440.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="300.0" cy="440.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="300.0" cy="440.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="470.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="470.0" cy="370.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="470.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="610.0" cy="80.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="610.0" cy="80.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="610.0" cy="80.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="610.0" cy="660.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="610.0" cy="660.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="610.0" cy="660.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="660.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
+<g class="pl" data-team="A">
+<circle class="hit" cx="660.0" cy="370.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="660.0" cy="370.0" r="14.5" fill="#1f5fbf" stroke="#ffffff" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="220.0" cy="320.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="220.0" cy="320.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="220.0" cy="320.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="220.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="220.0" cy="430.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="220.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="340.0" cy="160.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="340.0" cy="160.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="340.0" cy="160.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="390.0" cy="310.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="390.0" cy="310.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="390.0" cy="310.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="390.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="390.0" cy="430.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="390.0" cy="430.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="350.0" cy="600.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="350.0" cy="600.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="350.0" cy="600.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="560.0" cy="140.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="560.0" cy="140.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="560.0" cy="140.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="590.0" cy="300.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="590.0" cy="300.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="590.0" cy="300.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="590.0" cy="440.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="590.0" cy="440.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="590.0" cy="440.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
-<g class="pl">
-<circle cx="560.0" cy="600.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
+<g class="pl" data-team="B">
+<circle class="hit" cx="560.0" cy="600.0" r="26.0" fill="#000" fill-opacity="0"/>
+<circle class="dot" cx="560.0" cy="600.0" r="14.5" fill="#f2c200" stroke="#1b1b1b" stroke-width="2"/>
 </g>
 <g id="balls">
 <circle cx="71.0" cy="359.0" r="6.5" fill="#ffffff" stroke="#1b1b1b" stroke-width="1.5"/>
@@ -131,15 +153,15 @@
 <rect x="0.0" y="740.0" width="1110.0" height="62" fill="#123b24"/>
 <text x="16.0" y="-32.0" fill="#ffffff" font-size="20" font-weight="700">Partita a tema: uscire dal pressing a due punte</text>
 <text x="16.0" y="-11.0" fill="#cfe8d6" font-size="14">Partita a tema · P + 10 contro 10 + P · 105 × 68 m · 2 × 9′, 2′ rec.</text>
-<circle cx="24.0" cy="760.0" r="8" fill="#1f5fbf" stroke="#ffffff" stroke-width="1.5"/>
-<text x="46.0" y="765.0" fill="#ffffff" font-size="14">Squadra blu (10)</text>
-<circle cx="190.0" cy="760.0" r="8" fill="#f2c200" stroke="#ffffff" stroke-width="1.5"/>
-<text x="212.0" y="765.0" fill="#ffffff" font-size="14">Squadra gialla (10)</text>
-<circle cx="378.5" cy="760.0" r="8" fill="#2e2e2e" stroke="#ffffff" stroke-width="1.5"/>
-<text x="400.5" y="765.0" fill="#ffffff" font-size="14">Portieri</text>
-<line x1="476.5" y1="760.0" x2="500.5" y2="760.0" stroke="#ffffff" stroke-width="2.4"  marker-end="url(#head-pass)"/>
-<text x="506.5" y="765.0" fill="#ffffff" font-size="14">Passaggio (in ordine)</text>
-<line x1="680.0" y1="760.0" x2="704.0" y2="760.0" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#head-run)"/>
-<text x="710.0" y="765.0" fill="#ffffff" font-size="14">Movimento</text>
+<circle class="key" data-team="A" cx="24.0" cy="760.0" r="8" fill="#1f5fbf" stroke="#ffffff" stroke-width="1.5"/>
+<text class="keytxt" data-team="A" x="46.0" y="765.0" fill="#ffffff" font-size="14">Squadra blu (10)</text>
+<circle class="key" data-team="B" cx="227.5" cy="760.0" r="8" fill="#f2c200" stroke="#ffffff" stroke-width="1.5"/>
+<text class="keytxt" data-team="B" x="249.5" y="765.0" fill="#ffffff" font-size="14">Squadra gialla (10)</text>
+<circle class="key" data-team="GK" cx="453.5" cy="760.0" r="8" fill="#2e2e2e" stroke="#ffffff" stroke-width="1.5"/>
+<text class="keytxt" data-team="GK" x="475.5" y="765.0" fill="#ffffff" font-size="14">Portieri</text>
+<line x1="551.5" y1="760.0" x2="575.5" y2="760.0" stroke="#ffffff" stroke-width="2.4"  marker-end="url(#head-pass)"/>
+<text x="581.5" y="765.0" fill="#ffffff" font-size="14">Passaggio (in ordine)</text>
+<line x1="755.0" y1="760.0" x2="779.0" y2="760.0" stroke="#ffffff" stroke-width="2.4" stroke-dasharray="8 6" marker-end="url(#head-run)"/>
+<text x="785.0" y="765.0" fill="#ffffff" font-size="14">Movimento</text>
 <text x="16.0" y="790.0" fill="#cfe8d6" font-size="11.5" font-style="italic">Metodologia tratta dal libro in uscita &quot;Il modello di gioco. Costruire, allenare e verificare l&#x27;1-4-2-3-1 nel calcio moderno&quot; di Andrea Bussone.</text>
 </svg>

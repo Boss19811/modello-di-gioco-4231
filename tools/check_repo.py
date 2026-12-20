@@ -11,7 +11,13 @@ Exit code 0 = all good, 1 = something to fix. Standard library only.
    It does not judge the translation: it catches a section, a table row or a
    file that was changed on one side only.
 3. Example boards: every examples/lavagne/*.json renders with no warnings.
+4. Example answers: every examples/*.md passes tools/check_answer.py (closing line,
+   card fields, numbers only, direction, levers, observations).
+5. Packaging: .claude-plugin/plugin.json and marketplace.json parse, name and version
+   match the skill, CHANGELOG.md has an entry for the current version.
+6. Behaviour tests: every case in evals/ has a prompt.md and at least one grader.
 """
+import json
 import re
 import subprocess
 import sys
@@ -100,12 +106,53 @@ def check_boards():
             problems.append(f"{board.relative_to(ROOT)}:\n    {detail}")
 
 
+def check_answers():
+    script = ROOT / "tools" / "check_answer.py"
+    files = [str(p) for p in sorted((ROOT / "examples").glob("*.md"))]
+    r = subprocess.run([sys.executable, str(script), *files], capture_output=True, text=True)
+    if r.returncode != 0:
+        detail = r.stderr.strip().replace("\n", "\n    ")
+        problems.append(f"example answers break the skill's rules:\n    {detail}")
+
+
+def check_packaging():
+    version = frontmatter((SKILL / "SKILL.md").read_text(encoding="utf-8")).get("version")
+    try:
+        plugin = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
+        market = json.loads((ROOT / ".claude-plugin" / "marketplace.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError) as e:
+        problems.append(f".claude-plugin: {e}")
+        return
+    if plugin.get("name") != SKILL.name:
+        problems.append(f"plugin.json: name '{plugin.get('name')}' differs from '{SKILL.name}'")
+    if plugin.get("version") != version:
+        problems.append(f"plugin.json: version {plugin.get('version')} differs from SKILL.md {version}")
+    if not any(e.get("name") == SKILL.name for e in market.get("plugins", [])):
+        problems.append("marketplace.json: no plugin entry for the skill")
+    changelog = ROOT / "CHANGELOG.md"
+    if not changelog.exists() or f"## [{version}]" not in changelog.read_text(encoding="utf-8"):
+        problems.append(f"CHANGELOG.md: no '## [{version}]' entry")
+
+
+def check_evals():
+    cases = [p.parent for p in (ROOT / "evals").glob("*/prompt.md")]
+    if not cases:
+        problems.append("evals/: no behaviour test cases")
+    for case in cases:
+        if not list((case / "graders").glob("*.md")):
+            problems.append(f"{case.relative_to(ROOT)}: no grader in graders/")
+
+
 check_frontmatter()
 check_italian_copy()
 check_boards()
+check_answers()
+check_packaging()
+check_evals()
 if problems:
     print("Problems found:")
     for p in problems:
         print(" -", p)
     sys.exit(1)
-print("All checks passed: frontmatter, Italian copy aligned, example boards clean.")
+print("All checks passed: frontmatter, Italian copy aligned, example boards clean, "
+      "example answers follow the rules, packaging consistent, behaviour tests present.")

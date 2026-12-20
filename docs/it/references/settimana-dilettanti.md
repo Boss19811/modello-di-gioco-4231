@@ -65,7 +65,7 @@ fatica non è ancora passata. Prima di cominciare ogni giocatore indica come si 
 | Video (spogliatoio) | 10′ | 3-4 spezzoni della gara sulle intenzioni di squadra: parla il giocatore, l'allenatore fa domande |
 | FIFA 11+ | 20-25′ | — |
 | Giochi brevi | ~20′ | 3 contro 3 o 4 contro 4 con porte, serie brevi giocate sul serio, recuperi lunghi (2′30″-3′) |
-| Situazione semplice | ~20′ | L'errore più alto della partita diventa una situazione del suo momento, con poca opposizione: un'intenzione individuale e il suo «come» (posizione, momento, direzione, velocità). Salta se la seduta dura solo 75′: l'errore resta nel video e nella domanda «Cosa volevi fare?» |
+| Situazione semplice | ~20′ | L'errore più alto della partita diventa una situazione del suo momento, con poca opposizione: un'intenzione individuale e il suo «come» (posizione, momento, direzione, velocità). Salta se la seduta deve restare sotto i 75′: l'errore resta nel video e nella domanda «Cosa volevi fare?» |
 | Blocco di tensione | ~15′ | Sotto gli 80 m² a giocatore (portieri compresi), sforzi brevi e intensi, recuperi lunghi. Chi ha giocato più di 60′ fa solo la prima metà, poi defaticamento e mobilità |
 
 Da evitare: partitelle a tutto campo, esercitazioni nuove, carichi alti.
@@ -77,7 +77,7 @@ Da evitare: partitelle a tutto campo, esercitazioni nuove, carichi alti.
 |---|---|---|
 | FIFA 11+ | 20-25′ | — |
 | Situazione della settimana | ~40′ | Una situazione principale, scelta dal ciclo e dal prossimo avversario, molte ripetizioni; 150-300 m² a giocatore; blocchi lunghi con recuperi brevi (es. 4 × 8′) |
-| Partita a tema | ~20′ | La situazione torna in una partita; una squadra può riprodurre il modo di giocare del prossimo avversario |
+| Partita a tema | ~20′ | La situazione torna in una partita; una squadra può giocare con lo schieramento e il modo di pressare o di uscire del prossimo avversario, scritti come regole di quella squadra |
 
 Nelle pause si chiede dell'intenzione di squadra (vedi le domande in `linguaggio-comune.md`).
 Da evitare: esercitazioni nuove, andare oltre gli 85′, chiedere intensità massima (durata vuol

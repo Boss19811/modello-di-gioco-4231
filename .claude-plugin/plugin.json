@@ -1,0 +1,25 @@
+{
+  "name": "modello-di-gioco-4231",
+  "displayName": "Modello di gioco 1-4-2-3-1",
+  "version": "1.6.0",
+  "description": "Football coaching assistant for a positional 1-4-2-3-1 game model: situational drills, sessions, 2/3/5-session weeks, post-match corrective weeks and animated tactical boards. English and Italian.",
+  "author": {
+    "name": "Andrea Bussone",
+    "url": "https://github.com/Boss19811"
+  },
+  "homepage": "https://github.com/Boss19811/modello-di-gioco-4231",
+  "repository": "https://github.com/Boss19811/modello-di-gioco-4231",
+  "license": "CC-BY-NC-ND-4.0",
+  "keywords": [
+    "football",
+    "soccer",
+    "coaching",
+    "tactics",
+    "1-4-2-3-1",
+    "training-session",
+    "tactical-board",
+    "calcio",
+    "allenamento"
+  ],
+  "icon": "./.claude-plugin/icon.png"
+}

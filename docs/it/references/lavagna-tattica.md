@@ -11,8 +11,12 @@ autonomi:
 - `.html`: la lavagna interattiva, per il tablet o lo schermo dello spogliatoio. L'allenatore
   può trascinare i giocatori, guardare l'esempio animato (la palla segue i passaggi e i
   pallini fanno i loro movimenti), mostrarlo un passo alla volta per spiegarlo, nascondere le
-  frecce, rimettere le posizioni di partenza, stampare e salvare la lavagna in PNG o SVG. Non
-  serve la connessione.
+  frecce, annullare l'ultimo spostamento o rimettere tutte le posizioni di partenza, stampare e
+  salvare la lavagna in PNG o SVG. Il trascinamento funziona con il dito su tablet e telefono.
+  Un selettore dà a ogni squadra il colore dei suoi fratini (rosso, blu, giallo fluo, verde,
+  bianco, arancio, nero); una squadra che nella legenda ha il nome di un colore («Squadra blu»)
+  prende il nuovo nome, e la lavagna avvisa se si sceglie rosso con verde, che molti giocatori
+  non distinguono. Non serve la connessione.
 
 Per una seduta o una settimana lo script scrive anche `lavagne/index.html`: tutte le lavagne
 della risposta in una sola pagina, in ordine, pronte da stampare e portare al campo.
