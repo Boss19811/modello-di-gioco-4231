@@ -10,9 +10,9 @@
 *Ask your AI agent for a session: it writes the drill cards and draws each one on an
 animated tactical board.*
 
-**Install** · claude.ai: download `modello-di-gioco-4231-skill.zip` from
-[Releases](https://github.com/Boss19811/modello-di-gioco-4231/releases) and upload it
-([how](#install-claude-ai)) · Claude Code, Copilot, Cursor, Codex, Gemini CLI and more:
+**Install** · claude.ai: download
+[`modello-di-gioco-4231-skill.zip`](https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip)
+and upload it ([how](#install-claude-ai)) · Claude Code, Copilot, Cursor, Codex, Gemini CLI and more:
 `npx skills add Boss19811/modello-di-gioco-4231` · [70-second demo video](docs/media/demo.mp4)
 
 https://github.com/user-attachments/assets/94f901b7-689b-418f-a5c9-ba0b8edc0f50
@@ -117,15 +117,18 @@ modello-di-gioco-4231/
 
 #### claude.ai (web and desktop app): no programming needed
 
-1. Download **`modello-di-gioco-4231-skill.zip`** from the latest
-   [release](https://github.com/Boss19811/modello-di-gioco-4231/releases). Do not unzip it.
+1. Download [**`modello-di-gioco-4231-skill.zip`**](https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip)
+   (direct link to the latest version). Do not unzip it. From the
+   [releases page](https://github.com/Boss19811/modello-di-gioco-4231/releases), the file is at
+   the bottom, under **Assets**: do not take the two "Source code" files.
 2. In claude.ai, turn on code execution: **Settings → Capabilities → "Code execution and file
    creation"** (in the newer layout: "Create and edit files"). On Team and Enterprise plans an
    owner enables skills in **Organization settings → Plugins & skills**.
 3. Click **Plugins** in the sidebar (or go to claude.ai/plugins) → **Add** → **Upload plugin**
    and choose the zip. If your sidebar still shows **Customize**: Customize → Skills → **+** →
-   Create skill → Upload a skill.
-4. Open a new chat and ask for a session. With code execution on, Claude can run the board
+   Create skill → Upload a skill. When it is done, the page of the plugin opens, marked as added,
+   with the skill listed inside.
+4. Use the button on that page to try it in a chat, or open a new chat, and ask for a session. With code execution on, Claude can run the board
    script itself and give you the `.svg` and `.html` files to download.
 
 Available on Free, Pro, Max, Team and Enterprise plans
@@ -394,16 +397,19 @@ La versione italiana della skill e dei file di riferimento, da leggere, è in
 
 #### claude.ai (web e app desktop): non serve programmare
 
-1. Scarica **`modello-di-gioco-4231-skill.zip`** dall'ultima
-   [release](https://github.com/Boss19811/modello-di-gioco-4231/releases). Non scompattarlo.
+1. Scarica [**`modello-di-gioco-4231-skill.zip`**](https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip)
+   (link diretto all'ultima versione). Non scompattarlo. Dalla
+   [pagina delle release](https://github.com/Boss19811/modello-di-gioco-4231/releases) il file è in
+   fondo, sotto **Assets**: non prendere i due file «Source code».
 2. In claude.ai attiva l'esecuzione del codice: **Impostazioni → Funzionalità → «Esecuzione del
    codice e creazione di file»** (nella nuova disposizione: «Crea e modifica file»). Nei piani
    Team ed Enterprise un amministratore abilita le skill in **Impostazioni dell'organizzazione →
    Plugin e skill**.
 3. Clicca **Plugin** nella barra laterale (o vai su claude.ai/plugins) → **Aggiungi** →
    **Carica plugin** e scegli lo zip. Se nella barra laterale vedi ancora **Personalizza**:
-   Personalizza → Skill → **+** → Crea skill → Carica una skill.
-4. Apri una nuova chat e chiedi una seduta. Con l'esecuzione del codice attiva, Claude può
+   Personalizza → Skill → **+** → Crea skill → Carica una skill. Alla fine vedi la pagina del
+   plugin con la scritta **Aggiunto** e la skill elencata dentro.
+4. Clicca **Prova nella chat**, oppure apri una nuova chat, e chiedi una seduta. Con l'esecuzione del codice attiva, Claude può
    lanciare da solo lo script delle lavagne e darti i file `.svg` e `.html` da scaricare.
 
 Disponibile nei piani Free, Pro, Max, Team ed Enterprise
