@@ -103,6 +103,7 @@ modello-di-gioco-4231/
 │     └─ lavagna-tattica.md
 ├─ docs/it/                        Italian version of SKILL.md and references (reading only)
 ├─ docs/media/                     Animated boards, demo video, social preview
+├─ index.html · site/ · sitemap.xml  Web page (GitHub Pages); google*.html proves site ownership
 ├─ examples/                       Outputs generated with the skill
 │  └─ lavagne/                     Boards of example 4 (.json, .svg, .html, index.html)
 ├─ evals/                          Behaviour tests for `claude plugin eval`
