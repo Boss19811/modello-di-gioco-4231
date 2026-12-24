@@ -12,7 +12,8 @@ animated tactical board.*
 
 **Install** · claude.ai: download
 [`modello-di-gioco-4231-skill.zip`](https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip)
-and upload it ([how](#install-claude-ai)) · Claude Code, Copilot, Cursor, Codex, Gemini CLI and more:
+and upload it ([how](#install-claude-ai)) · [Gemini](docs/guides/gemini.md) ·
+[ChatGPT](docs/guides/chatgpt.md) · Claude Code, Copilot, Cursor, Codex, Gemini CLI and more:
 `npx skills add Boss19811/modello-di-gioco-4231` · [70-second demo video](docs/media/demo.mp4)
 
 https://github.com/user-attachments/assets/94f901b7-689b-418f-a5c9-ba0b8edc0f50
@@ -102,6 +103,7 @@ modello-di-gioco-4231/
 │     ├─ mappa-stagione.md
 │     └─ lavagna-tattica.md
 ├─ docs/it/                        Italian version of SKILL.md and references (reading only)
+├─ docs/guides/                    Guides for Gemini and ChatGPT, with the files for ChatGPT
 ├─ docs/media/                     Animated boards, demo video, social preview
 ├─ index.html · site/ · sitemap.xml  Web page (GitHub Pages); google*.html proves site ownership
 ├─ examples/                       Outputs generated with the skill
@@ -109,6 +111,7 @@ modello-di-gioco-4231/
 ├─ evals/                          Behaviour tests for `claude plugin eval`
 ├─ tools/check_repo.py             Maintenance checks (see below)
 ├─ tools/check_answer.py           Checks a saved answer against the skill's rules
+├─ tools/build_chatgpt_pack.py     Rebuilds the files for ChatGPT after a change to the skill
 └─ .github/                        Checks at every push, release on every tag, issue templates
 ```
 
@@ -134,6 +137,12 @@ modello-di-gioco-4231/
 
 Available on Free, Pro, Max, Team and Enterprise plans
 ([Anthropic help page](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
+
+#### Gemini and ChatGPT: no programming needed
+
+- [**Guide for Gemini**](docs/guides/gemini.md): upload the skill from the Gemini website.
+- [**Guide for ChatGPT**](docs/guides/chatgpt.md): upload the skill, or create a project with
+  three files if your account has no skill upload.
 
 #### One line with npx (Claude Code, Copilot, Cursor, Codex, Gemini CLI, OpenCode and more)
 
@@ -416,6 +425,12 @@ La versione italiana della skill e dei file di riferimento, da leggere, è in
 Disponibile nei piani Free, Pro, Max, Team ed Enterprise
 ([pagina di aiuto di Anthropic](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
 I nomi dei menu possono comparire in inglese.
+
+#### Gemini e ChatGPT: non serve programmare
+
+- [**Guida per Gemini**](docs/guides/gemini.md#italiano): carichi la skill dal sito di Gemini.
+- [**Guida per ChatGPT**](docs/guides/chatgpt.md#italiano): carichi la skill, oppure crei un
+  progetto con tre file se il tuo account non permette di caricare le skill.
 
 #### Una riga con npx (Claude Code, Copilot, Cursor, Codex, Gemini CLI, OpenCode e altri)
 
