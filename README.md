@@ -103,7 +103,7 @@ modello-di-gioco-4231/
 │     ├─ mappa-stagione.md
 │     └─ lavagna-tattica.md
 ├─ docs/it/                        Italian version of SKILL.md and references (reading only)
-├─ docs/guides/                    Guides for Gemini and ChatGPT, with the files for ChatGPT
+├─ docs/guides/                    Guides for Gemini and ChatGPT, with the files to upload
 ├─ docs/media/                     Animated boards, demo video, social preview
 ├─ index.html · site/ · sitemap.xml  Web page (GitHub Pages); google*.html proves site ownership
 ├─ examples/                       Outputs generated with the skill
@@ -112,6 +112,7 @@ modello-di-gioco-4231/
 ├─ tools/check_repo.py             Maintenance checks (see below)
 ├─ tools/check_answer.py           Checks a saved answer against the skill's rules
 ├─ tools/build_chatgpt_pack.py     Rebuilds the files for ChatGPT after a change to the skill
+├─ tools/build_gemini_pack.py      Rebuilds the file for Gemini (the skill without the boards)
 └─ .github/                        Checks at every push, release on every tag, issue templates
 ```
 
@@ -140,7 +141,8 @@ Available on Free, Pro, Max, Team and Enterprise plans
 
 #### Gemini and ChatGPT: no programming needed
 
-- [**Guide for Gemini**](docs/guides/gemini.md): upload the skill from the Gemini website.
+- [**Guide for Gemini**](docs/guides/gemini.md): upload its own zip from the Gemini website
+  (sessions, drills and weeks, without the tactical boards).
 - [**Guide for ChatGPT**](docs/guides/chatgpt.md): upload the skill, or create a project with
   three files if your account has no skill upload.
 
@@ -428,7 +430,8 @@ I nomi dei menu possono comparire in inglese.
 
 #### Gemini e ChatGPT: non serve programmare
 
-- [**Guida per Gemini**](docs/guides/gemini.md#italiano): carichi la skill dal sito di Gemini.
+- [**Guida per Gemini**](docs/guides/gemini.md#italiano): carichi uno zip dedicato dal sito di
+  Gemini (sedute, esercitazioni e settimane, senza le lavagne tattiche).
 - [**Guida per ChatGPT**](docs/guides/chatgpt.md#italiano): carichi la skill, oppure crei un
   progetto con tre file se il tuo account non permette di caricare le skill.
 
