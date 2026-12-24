@@ -3,7 +3,7 @@
 All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
-## [Unreleased]
+## [1.6.1] - 2026-12-24
 
 ### Added
 - Guides for Gemini and ChatGPT in `docs/guides/` (English and Italian), with a three-file pack
