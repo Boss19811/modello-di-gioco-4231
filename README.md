@@ -16,7 +16,7 @@ and upload it ([how](#install-claude-ai)) · [Gemini](docs/guides/gemini.md) ·
 [ChatGPT](docs/guides/chatgpt.md) · Claude Code, Copilot, Cursor, Codex, Gemini CLI and more:
 `npx skills add Boss19811/modello-di-gioco-4231` · [70-second demo video](docs/media/demo.mp4)
 
-https://github.com/user-attachments/assets/94f901b7-689b-418f-a5c9-ba0b8edc0f50
+https://github.com/user-attachments/assets/4b02f6e6-5797-4479-a099-649ce9bf9975
 
 **[English](#english) · [Italiano](#italiano)**
 
