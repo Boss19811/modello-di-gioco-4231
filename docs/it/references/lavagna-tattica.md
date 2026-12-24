@@ -85,6 +85,7 @@ Per un'esercitazione in uno spazio ridotto, lo spazio si colloca dove si trova s
 | `credit` | La riga finale obbligatoria, nella lingua dell'utente |
 | `lang` | `"it"` o `"en"` per i pulsanti della lavagna interattiva (predefinito: dedotto da `credit`) |
 | `expect` | Pallini per squadra come nella scheda, es. `{"A": 7, "B": 6, "GK": 1, "S": 1}`: lo script avvisa se la lavagna è diversa. Va sempre messo sulle lavagne delle esercitazioni |
+| `react` | `false` tiene ferma nell'animazione la squadra senza palla (predefinito: reagisce, vedi sotto) |
 
 ## Lavagne delle esercitazioni (`"kind": "drill"`)
 
@@ -112,6 +113,15 @@ numero del passaggio che prepara, così il pallino arriva nello spazio mentre la
 (il `to` del passaggio va alla fine del movimento, circa 1,5 m prima). Senza `step`, il
 movimento parte con il primo passaggio. Un pallino può muoversi due volte: il secondo
 movimento parte da dove è finito il primo. La conduzione sposta la palla insieme al pallino.
+
+**La squadra senza palla si muove da sola.** A ogni passo lo script fa scivolare il suo blocco
+con la palla, manda il pallino più vicino verso chi la riceve e fa rientrare i pallini superati.
+Non si scrive nulla per questo: niente frecce in più, niente sigle e nessun commento su questi
+movimenti nella scheda. Le frecce della lavagna hanno sempre la precedenza (il pallino che deve
+conquistare la palla è al suo posto quando la palla arriva) e i movimenti restano fuori dal
+percorso della palla. Non contano fra i 3 movimenti. Seguono la direzione di gioco, quindi le
+squadre vanno messe come in «Coordinate». La lavagna statica mostra le posizioni di partenza,
+come prima.
 
 Lo script fa rispettare la regola: con `kind` "drill" toglie le sigle dei giocatori (tranne S
 e N) e i numeri di movimenti e conduzioni. La scheda scritta non cambia: dà sempre solo i

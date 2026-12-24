@@ -8,8 +8,13 @@ All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 ### Added
 - Guides for Gemini and ChatGPT in `docs/guides/` (English and Italian), with a three-file pack
   for ChatGPT accounts that cannot upload skills, and a version for Gemini without the tactical
-  boards, because Gemini refuses skills that contain a script. The skill itself is unchanged.
+  boards, because Gemini refuses skills that contain a script.
   Both guides follow a test with a free account; uploading the skill to ChatGPT is still untested.
+
+### Changed
+- Interactive board: the side without the ball no longer stands still. Its block slides with the
+  ball, the closest dot goes towards the ball carrier and the dots left behind run back. No arrows
+  or labels are added, existing JSON boards need no change, and `"react": false` switches it off.
 
 ## [1.6.0] - 2026-12-19
 
