@@ -5,7 +5,7 @@ Run from anywhere after changing the skill:  python3 tools/build_chatgpt_pack.py
 Standard library only. See docs/guides/chatgpt.md for how coaches use the files.
 
 1-rules.md    SKILL.md without the frontmatter
-2-method.md   every reference, plus the team file template, in one file
+2-method.md   every reference, plus the team file template without its example values, in one file
 lavagna.py    the tactical board script, unchanged
 """
 import re
@@ -24,15 +24,25 @@ note = (f"<!-- Andrea Bussone, CC BY-NC-ND 4.0. Built from the skill modello-di-
 rules = note + """\
 > **How the files fit together.** These are the rules to follow. Where they name a file such as
 > `references/principi.md` (or just `principi.md`), read the part with that name in `2-method.md`.
-> `assets/squadra.md` is the last part of `2-method.md`. `scripts/lavagna.py` is the file `lavagna.py`.
+> `assets/squadra.md` is the last part of `2-method.md`: an empty template, not the user's team.
+> `scripts/lavagna.py` is the file `lavagna.py`.
 
 """ + re.sub(r"^---\n.*?\n---\n", "", skill_md, count=1, flags=re.S).lstrip()
 
-parts = sorted((SKILL / "references").glob("*.md")) + [SKILL / "assets" / "squadra.md"]
+# In a project every file is read as the user's own, so ChatGPT took the example values of the
+# template for the real team: keep the field names and leave the values out.
+FIELD = re.compile(r"^(- \*\*.+?:\*\*) .+$", re.M)
+team = (SKILL / "assets" / "squadra.md").read_text(encoding="utf-8")
+team, blanked = FIELD.subn(r"\1", team)
+if not blanked or blanked != team.count("\n- **"):
+    raise SystemExit("assets/squadra.md: some fields still have example values")
+
+parts = [(p.name, p.read_text(encoding="utf-8")) for p in sorted((SKILL / "references").glob("*.md"))]
+parts.append(("squadra.md", team))
 method = note + "# Method: the references of the skill in one file\n\nParts, in order:\n\n"
-method += "".join(f"- PART {p.name}\n" for p in parts)
-for p in parts:
-    method += f"\n---\n\n# PART {p.name}\n\n{p.read_text(encoding='utf-8').strip()}\n"
+method += "".join(f"- PART {name}\n" for name, _ in parts)
+for name, text in parts:
+    method += f"\n---\n\n# PART {name}\n\n{text.strip()}\n"
 
 files = {
     "1-rules.md": rules,

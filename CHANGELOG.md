@@ -9,6 +9,7 @@ All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 - Guides for Gemini and ChatGPT in `docs/guides/` (English and Italian), with a three-file pack
   for ChatGPT accounts that cannot upload skills, and a version for Gemini without the tactical
   boards, because Gemini refuses skills that contain a script. The skill itself is unchanged.
+  Both guides follow a test with a free account; uploading the skill to ChatGPT is still untested.
 
 ## [1.6.0] - 2026-12-19
 
