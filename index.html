@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1-4-2-3-1 training sessions with AI: free football coaching skill</title>
-<meta name="description" content="Free AI skill for football and soccer coaches who play the 4-2-3-1 formation. It plans sessions, drills and weekly microcycles, and draws animated tactical boards.">
+<meta name="description" content="Free skill for football and soccer coaches who play the 4-2-3-1 formation. Add it to ChatGPT, Claude or Gemini to plan sessions, drills and weekly microcycles.">
 <link rel="canonical" href="https://boss19811.github.io/modello-di-gioco-4231/">
 <link rel="icon" type="image/png" href=".claude-plugin/icon.png">
 <meta name="theme-color" content="#123b24">
@@ -79,6 +79,7 @@ figcaption{font-size:15px;margin-top:10px;color:#b9d2c4}
 .ask article{border-top:2px solid #16200f;padding-top:16px;display:flex;flex-direction:column;align-items:flex-start}
 .ask p{margin:10px 0 16px}
 button{font:600 16px system-ui,sans-serif;min-height:44px;padding:8px 18px;border:0;border-radius:6px;background:#16200f;color:#fff;cursor:pointer;margin-top:auto}
+.how div+div h3+p{margin:8px 0 0}.how div+div h3:not(:first-child){margin-top:26px}
 .how{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px clamp(32px,5vw,80px);margin-top:32px}
 ol{margin:16px 0 0;padding-left:1.3em}
 li{margin-bottom:12px;padding-left:4px}
@@ -108,12 +109,12 @@ footer li a{display:inline-flex;align-items:center;min-height:44px}
   <div class="hero" id="top">
     <div>
       <h1>Plan your <span class="nb">1-4-2-3-1</span> training sessions with AI</h1>
-      <p>A free skill for football and soccer coaches. Tell your AI assistant who you coach and what went wrong on Sunday. It writes the session, drill by drill, and draws each drill on a tactical board.</p>
+      <p><strong>It is not an app: it is a free method you add to ChatGPT, Claude or Gemini.</strong> Tell your AI assistant who you coach and what went wrong on Sunday. It writes the session, drill by drill, and can draw each drill on a tactical board.</p>
       <div class="btns">
-        <a class="btn" href="https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip">Download for claude.ai</a>
+        <a class="btn" href="#install">Add it to your assistant</a>
         <a class="btn two" href="site/board-two-striker-press.html">Try a tactical board</a>
       </div>
-      <p class="small">Installs in a few clicks, with no programming. <a href="#install">See the steps</a></p>
+      <p class="small">Step-by-step guides, no programming: <a href="https://github.com/Boss19811/modello-di-gioco-4231/blob/main/docs/guides/chatgpt.md#english">ChatGPT</a>, <a href="https://github.com/Boss19811/modello-di-gioco-4231#install-claude-ai">Claude</a>, <a href="https://github.com/Boss19811/modello-di-gioco-4231/blob/main/docs/guides/gemini.md#english">Gemini</a>.<br><span lang="it">Non è un'app: <a href="https://github.com/Boss19811/modello-di-gioco-4231#italiano">leggi in italiano</a>.</span></p>
     </div>
     <figure>
       <video id="clip" src="site/board-animated.mp4" poster="site/board-two-striker-press.svg" width="1000" height="1064" autoplay muted loop playsinline aria-label="Animated tactical board: a team builds up from the goalkeeper against a press with two strikers, in three numbered passes"></video>
@@ -146,10 +147,11 @@ footer li a{display:inline-flex;align-items:center;min-height:44px}
 </div></section>
 
 <section class="band" id="install"><div class="in">
-  <h2>Install it</h2>
+  <h2>Add it to your assistant</h2>
+  <p class="lead">Use a computer for the set-up. You do not need to know how to program.</p>
   <div class="how">
     <div>
-      <h3>In claude.ai, no programming</h3>
+      <h3>In Claude</h3>
       <ol>
         <li><a href="https://github.com/Boss19811/modello-di-gioco-4231/releases/latest/download/modello-di-gioco-4231-skill.zip">Download the zip file</a>. Do not unzip it.</li>
         <li>In claude.ai, open Settings, then Capabilities, and turn on code execution and file creation.</li>
@@ -159,17 +161,22 @@ footer li a{display:inline-flex;align-items:center;min-height:44px}
       <p><a href="https://github.com/Boss19811/modello-di-gioco-4231#install-claude-ai">Detailed steps on GitHub</a></p>
     </div>
     <div>
+      <h3>In ChatGPT</h3>
+      <p>With a free account you create a project and add three files. It can also draw the tactical boards. <a href="https://github.com/Boss19811/modello-di-gioco-4231/blob/main/docs/guides/chatgpt.md#english">Follow the ChatGPT guide</a></p>
+      <h3>In Gemini</h3>
+      <p>You upload a dedicated zip file, also with a free account. It writes sessions, drills and weeks, without the tactical boards. <a href="https://github.com/Boss19811/modello-di-gioco-4231/blob/main/docs/guides/gemini.md#english">Follow the Gemini guide</a></p>
       <h3>In coding tools</h3>
-      <p style="margin-top:16px">For Claude Code, GitHub Copilot, Cursor, Codex, Gemini CLI and others, with Node.js installed:</p>
+      <p>For Claude Code, GitHub Copilot, Cursor, Codex, Gemini CLI and others, with Node.js installed:</p>
       <pre><code>npx skills add Boss19811/modello-di-gioco-4231</code></pre>
-      <p>The skill has been tested with Claude. The other tools read the same format, and feedback on them is welcome.</p>
+      <p>These tools read the same skill format. Only Claude Code has been tested so far, and feedback on the others is welcome.</p>
     </div>
   </div>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="in">
   <h2>Questions coaches ask</h2>
-  <details><summary>Is it really free?</summary><p>Yes. You can use it and share it unchanged for non-commercial purposes, with credit to the author, under the <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> licence. The sessions it writes for your team are yours to use in training. You need an account with an AI assistant; on claude.ai, skills are also available on the free plan.</p></details>
+  <details><summary>Is it an app?</summary><p>No. There is nothing to download from an app store. It is a set of instructions and files that you add once to an AI assistant such as ChatGPT, Claude or Gemini. Then you ask for a session in the chat, as you would write to a colleague.</p></details>
+  <details><summary>Is it really free?</summary><p>Yes. You can use it and share it unchanged for non-commercial purposes, with credit to the author, under the <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> licence. The sessions it writes for your team are yours to use in training. You need an account with an AI assistant; a free account is enough for ChatGPT, Claude and Gemini.</p></details>
   <details><summary>Does it work for youth teams?</summary><p>Yes. Tell it the age group and it adapts the session with care. It gives no medical advice: for pain, injuries or return to play it refers you to medical staff.</p></details>
   <details><summary>Does it analyse match video?</summary><p>No. It works from the facts you write after the match.</p></details>
   <details><summary>Which languages does it answer in?</summary><p>English and Italian. It replies in the language you write in.</p></details>

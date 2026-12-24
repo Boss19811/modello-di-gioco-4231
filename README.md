@@ -2,6 +2,12 @@
 
 # Modello di gioco 1-4-2-3-1 – Agent Skill for football coaches
 
+> **It is not an app: it is a free method you add to ChatGPT, Claude or Gemini.**
+> Step-by-step guides: [ChatGPT](docs/guides/chatgpt.md#english) · [Claude](#install-claude-ai) · [Gemini](docs/guides/gemini.md#english)
+>
+> 🇮🇹 **Non è un'app: è un metodo gratuito da aggiungere a ChatGPT, Claude o Gemini.**
+> Guide passo passo: [ChatGPT](docs/guides/chatgpt.md#italiano) · [Claude](#installa-claude-ai) · [Gemini](docs/guides/gemini.md#italiano)
+
 > **Free version.** A complete edition will be released together with the book.
 > [Subscribe on Substack](https://substack.com/@boss1981) to be notified.
 
@@ -343,6 +349,9 @@ and drills the skill generates for your team are yours to use in training.
 
 ## Italiano
 
+> **Non è un'app: è un metodo gratuito da aggiungere a ChatGPT, Claude o Gemini.**
+> Guide passo passo: [ChatGPT](docs/guides/chatgpt.md#italiano) · [Claude](#installa-claude-ai) · [Gemini](docs/guides/gemini.md#italiano)
+
 > **Versione gratuita.** Una versione completa uscirà insieme al libro.
 > [Iscriviti su Substack](https://substack.com/@boss1981) per essere avvisato.
 
@@ -406,6 +415,8 @@ La versione italiana della skill e dei file di riferimento, da leggere, è in
 [`docs/it/`](docs/it/SKILL.md).
 
 ### Installazione
+
+<a id="installa-claude-ai"></a>
 
 #### claude.ai (web e app desktop): non serve programmare
 
