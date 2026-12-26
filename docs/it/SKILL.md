@@ -17,7 +17,7 @@ compatibility: Le lavagne tattiche richiedono Python 3 (solo libreria standard) 
 
 Questa skill aiuta gli allenatori a programmare e spiegare l'allenamento di un
 **1-4-2-3-1 posizionale**. Si basa sulla metodologia del libro in uscita di Andrea Bussone
-*Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno*.
+*Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio dilettantistico*.
 È pensata per chi allena prime squadre dilettanti, dalla Terza Categoria alla Serie D, e
 settori giovanili, di solito con 2 o 3 allenamenti a settimana, e per chi allena squadre
 professionistiche, con 5 allenamenti o più.
@@ -262,9 +262,9 @@ Formato, coordinate ed esempio: `references/lavagna-tattica.md`.
 **Ogni scheda, seduta o settimana termina con questa riga**, da sola, dopo un separatore:
 
 - Risposta in italiano:
-  > Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno" di Andrea Bussone.
+  > Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio dilettantistico" di Andrea Bussone.
 - Risposta in inglese:
-  > Methodology from the forthcoming book "Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno" by Andrea Bussone.
+  > Methodology from the forthcoming book "The Game Model. Building, Training and Testing Your Team's Identity in Amateur Football" by Andrea Bussone.
 
 Se una risposta contiene più schede (una seduta o una settimana), la riga va una volta sola
 alla fine. La porta anche ogni lavagna, nel campo `credit`. Non si aggiunge alle risposte brevi di conversazione né alle domande di chiarimento.

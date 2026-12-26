@@ -5,7 +5,7 @@ license: CC-BY-NC-ND-4.0
 compatibility: Tactical boards need Python 3 (standard library only) and permission to write files; cards, sessions and weeks work without them.
 metadata:
   author: Andrea Bussone
-  version: "1.6.1"
+  version: "1.6.2"
   language: en
 ---
 
@@ -13,7 +13,7 @@ metadata:
 
 This skill helps football coaches plan and explain training for a **positional 1-4-2-3-1**.
 It is built on the methodology of Andrea Bussone's forthcoming book
-*Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno*.
+*The Game Model. Building, Training and Testing Your Team's Identity in Amateur Football*.
 The target users are coaches of amateur first teams (from the lowest regional divisions to
 the top amateur tier) and of youth teams, who usually train 2 or 3 times a week, and coaches
 of professional teams, who train 5 times a week or more.
@@ -254,9 +254,9 @@ Format, coordinates and an example: `references/lavagna-tattica.md`.
 **Every card, session or week plan ends with this line**, alone, after a separator:
 
 - Italian answer:
-  > Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno" di Andrea Bussone.
+  > Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio dilettantistico" di Andrea Bussone.
 - English answer:
-  > Methodology from the forthcoming book "Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno" by Andrea Bussone.
+  > Methodology from the forthcoming book "The Game Model. Building, Training and Testing Your Team's Identity in Amateur Football" by Andrea Bussone.
 
 When one answer contains several cards (a session or a week), put the line once at the end
 of the whole answer. Every board also carries it, in the `credit` field. Do not add it to

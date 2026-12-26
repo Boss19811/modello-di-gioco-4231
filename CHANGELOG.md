@@ -3,6 +3,13 @@
 All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [1.6.2] - 2026-12-26
+
+### Changed
+- The book has a new subtitle. The closing line of every card, the example answers, the example
+  boards and the checks now use it; English answers cite the English edition, *The Game Model*.
+- README: the note about the free version announces the book, no longer a complete edition of the skill.
+
 ## [1.6.1] - 2026-12-24
 
 ### Added

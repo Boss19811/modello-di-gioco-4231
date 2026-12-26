@@ -8,7 +8,7 @@
 > 🇮🇹 **Non è un'app: è un metodo gratuito da aggiungere a ChatGPT, Claude o Gemini.**
 > Guide passo passo: [ChatGPT](docs/guides/chatgpt.md#italiano) · [Claude](#installa-claude-ai) · [Gemini](docs/guides/gemini.md#italiano)
 
-> **Free version.** A complete edition will be released together with the book.
+> **Free version.** The book, with the full method and its own drills, is coming in 2027.
 > [Subscribe on Substack](https://substack.com/@boss1981) to be notified.
 
 ![A tactical board drawn by the skill: one example of how the drill develops, with the ball moving along the numbered passes and the players making their runs](docs/media/lavagna-animata-en.gif)
@@ -42,7 +42,7 @@ It is made for coaches of amateur first teams, from the lowest regional division
 **professional teams** (Serie C, B, A) that train **five times a week with a double session**.
 
 The methodology comes from the forthcoming book by UEFA A coach Andrea Bussone,
-*Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno*.
+*The Game Model. Building, Training and Testing Your Team's Identity in Amateur Football*.
 
 ### What the skill does
 
@@ -352,7 +352,7 @@ and drills the skill generates for your team are yours to use in training.
 > **Non è un'app: è un metodo gratuito da aggiungere a ChatGPT, Claude o Gemini.**
 > Guide passo passo: [ChatGPT](docs/guides/chatgpt.md#italiano) · [Claude](#installa-claude-ai) · [Gemini](docs/guides/gemini.md#italiano)
 
-> **Versione gratuita.** Una versione completa uscirà insieme al libro.
+> **Versione gratuita.** Il libro, con il metodo completo e le sue esercitazioni, esce nel 2027.
 > [Iscriviti su Substack](https://substack.com/@boss1981) per essere avvisato.
 
 ![Una lavagna tattica disegnata dalla skill: un esempio di sviluppo dell'esercitazione, con la palla che segue i passaggi numerati e i giocatori che fanno i loro movimenti](docs/media/lavagna-animata-it.gif)
@@ -371,7 +371,7 @@ settimana**, poco tempo e giocatori che vengono al campo dopo il lavoro. Serve a
 doppia**.
 
 La metodologia è tratta dal libro in uscita dell'allenatore UEFA A Andrea Bussone,
-*Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno*.
+*Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio dilettantistico*.
 
 ### Cosa fa la skill
 

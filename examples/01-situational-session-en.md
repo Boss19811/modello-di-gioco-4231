@@ -63,4 +63,4 @@ Walking, mobility, light stretching. Load stays at medium intensity throughout: 
 
 ---
 
-> Methodology from the forthcoming book "Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno" by Andrea Bussone.
+> Methodology from the forthcoming book "The Game Model. Building, Training and Testing Your Team's Identity in Amateur Football" by Andrea Bussone.

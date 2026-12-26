@@ -96,4 +96,4 @@ Corsa leggera e mobilità.
 
 ---
 
-> Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno" di Andrea Bussone.
+> Metodologia tratta dal libro in uscita "Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio dilettantistico" di Andrea Bussone.

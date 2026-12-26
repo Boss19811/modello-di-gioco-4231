@@ -196,7 +196,7 @@ codice 2 se ci sono avvisi. Poi si controlla ciò che lo script non vede:
  ],
  "expect": {"A": 7, "B": 6, "GK": 1, "S": 1},
  "legend": {"A": "Attacco (7)", "B": "Difesa (6)", "GK": "Portiere", "S": "Allenatore", "mini": "Porticina", "arrows": {"pass": "Percorso palla"}},
- "credit": "Metodologia tratta dal libro in uscita \"Il modello di gioco. Costruire, allenare e verificare l'1-4-2-3-1 nel calcio moderno\" di Andrea Bussone."
+ "credit": "Metodologia tratta dal libro in uscita \"Il modello di gioco. Costruire, allenare e verificare l'identità di gioco nel calcio dilettantistico\" di Andrea Bussone."
 }
 ```
 

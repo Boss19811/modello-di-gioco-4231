@@ -40,4 +40,4 @@ body:
     attributes:
       label: Skill version / Versione della skill
       description: The "version" line in SKILL.md / La riga "version" in SKILL.md
-      placeholder: "1.6.1"
+      placeholder: "1.6.2"

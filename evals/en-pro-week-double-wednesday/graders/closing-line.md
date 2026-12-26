@@ -1,4 +1,4 @@
 ---
 type: 'regex'
-pattern: 'Methodology from the forthcoming book "Il modello di gioco'
+pattern: 'Methodology from the forthcoming book "The Game Model'
 ---
