@@ -33,8 +33,8 @@
 |---|---|---|
 | Costruzione | **2+4** con il portiere uomo in più | Contro due punte: portiere e due centrali fanno 3 contro 2 |
 | Costruzione contro tre punte | **3+2** | Uno dei mediani si inserisce tra i centrali, che si allargano; i terzini si alzano e quello sul lato debole entra vicino al secondo mediano |
-| Attacco nella loro metà | **2-3-5** (3-2-5 contro due punte) | Su ogni fascia uno largo e uno dentro; cinque sull'ultima fila, uno per corridoio (due fasce, due mezzi spazi, centro) |
-| Attacco contro blocco basso | **2-2-6** | Ali larghissime e alte, terzini nei mezzi spazi. Solo con la palla stabile nella loro metà e una sola loro punta rimasta alta |
+| Attacco nella loro metà | **2-3-5** (3-2-5 contro due punte) | Cinque giocatori davanti, uno in ogni corridoio (due fasce, due mezzi spazi, centro); terzino e ala dello stesso lato non stanno mai nello stesso corridoio |
+| Attacco contro blocco basso | **2-2-6** | Ali larghissime e alte; i terzini entrano nei mezzi spazi. Si usa se il possesso è sicuro nella loro metà campo e davanti hanno lasciato un solo attaccante |
 | Perdita palla | **Preventiva 2+2 / 3+2 / 4+2** | Contata sui loro attaccanti alti (vedi `principi.md`) |
 | Difesa organizzata | **4-4-2** blocco medio-alto | Il trequartista affianca la punta; le ali rientrano all'altezza dei mediani |
 | Blocco basso | **4-5-1** | Il trequartista si abbassa tra i mediani |
@@ -45,8 +45,8 @@ dell'area). La (b) richiede un portiere bravo con i piedi, si prova come una pal
 non si usa su campi pesanti o irregolari. Quando la palla cambia lato, i terzini si scambiano
 i compiti.
 
-**Cinque sull'ultima fila**: contro una difesa a quattro uno dei cinque è sempre libero, a
-meno che un loro centrocampista non si abbassi e lasci spazio davanti alla difesa.
+**Cinque sull'ultima fila**: quattro difensori non bastano per cinque attaccanti, quindi uno resta
+libero. Se un loro centrocampista scende ad aiutare, lo spazio si apre davanti alla loro difesa.
 
 ## I compiti dei ruoli
 
@@ -54,11 +54,11 @@ meno che un loro centrocampista non si abbassi e lasci spazio davanti alla difes
 |---|---|---|
 | P | Giocatore aggiunto nell'impostazione; gioca dopo l'uscita della loro punta; sul rinvio capisce se siamo in superiorità o in parità; avvia il gioco diretto quando uscire corti non è sicuro | Fuori dai pali quando la squadra è alta; controlla lo spazio tra porta e linea; parla con il blocco |
 | Centrali | Si allargano per impostare; avanzano palla al piede solo se liberi | Uno anticipa, il compagno copre; dominano i palloni lunghi |
-| Terzini | Sul rinvio a circa 5 m dal centrale; più alti contro tre punte; poi ampiezza o mezzo spazio | Chiudono la fascia con ala e mediano; il lontano stringe |
+| Terzini | Vicini al centrale sul rinvio (circa 5 m); contro tre punte partono più alti; dopo l'uscita danno ampiezza o entrano nel mezzo spazio | Con ala e mediano difendono la fascia; quello lontano dalla palla si accentra |
 | Mediani | Affiancati: uno regge l'uscita, l'altro porta palla oltre la loro linea di centrocampo | Schermo davanti alla difesa; fanno parte della preventiva |
 | Trequartista | Si smarca dietro il loro centrocampo; è spesso il terzo uomo | Affianca la punta e dà il via alla pressione |
-| Ali | Aperte e avanzate per allargare la loro difesa; cercano il palo lontano | Si abbassano sulla linea dei mediani |
-| Punta | Tiene fermi i centrali; viene incontro e attacca la profondità | Prima pressione, schermando il loro mediano |
+| Ali | Aperte e avanzate per allargare la loro difesa; cercano il palo lontano | Tornano all'altezza dei nostri mediani |
+| Punta | Occupa i centrali; alterna il movimento incontro e quello in profondità | È la prima a pressare e copre la linea verso il loro mediano |
 
 **Il portiere nei quattro momenti**: uomo in più in attacco; fuori dai pali e pronto sulla
 palla lunga in transizione difensiva; padrone dello spazio alle spalle della linea in difesa;

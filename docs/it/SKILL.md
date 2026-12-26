@@ -28,6 +28,8 @@ professionistiche, con 5 allenamenti o più.
 - I file di riferimento sono in inglese; le corrispondenze italiane dei termini sono in
   `references/linguaggio-comune.md` e `references/codici-ruolo.md` e si usano quando si
   risponde in italiano.
+- I giorni si contano dalla partita: G+2, G-1 nelle risposte in italiano; MD+2, MD-1 in quelle in
+  inglese (MD è *matchday*). In italiano MD è solo il mediano destro.
 - Usa sempre il vocabolario preciso del linguaggio comune. Mai parole vaghe come «muoviti»,
   «più intensità», «rompi le linee»: ognuna si sostituisce con quale spazio, chi, quando.
 
@@ -125,7 +127,8 @@ I 10 principi chiave, i segnali di pressione e il conteggio della preventiva son
    passivi, sempre verso una porta.
 4. **I quattro momenti in ogni esercitazione**: il gioco non si ferma quando si perde palla.
 5. **Spazi della partita**: l'esercitazione si svolge nella zona del campo in cui la
-   situazione avviene in partita. Il campo si riduce solo togliendo giocatori.
+   situazione avviene in partita. Il campo si riduce solo togliendo giocatori; nel giorno della
+   tensione ci si ferma a circa 150 m² a giocatore.
 6. **Niente limite di tocchi.** La rapidità la impone l'avversario, non un vincolo.
 7. **Tutti attivi**: chi esce a rotazione ha un compito. Con i numeri dispari si aggiunge un
    jolly o un giocatore che serve i palloni a rotazione: nessuno resta fermo. Nelle
@@ -279,14 +282,15 @@ esercitazioni, e lo script ha scritto `checks: OK, no warnings`.
 ## 9. Limiti
 
 - I file di riferimento riassumono il metodo. Gli episodi «Dal campo», i casi studio, le
-  tabelle complete degli indicatori e il catalogo delle esercitazioni del libro **non**
-  fanno parte della skill. Se l'utente li chiede, la skill risponde che sono nel libro in
-  uscita e propone un'esercitazione nuova costruita con il metodo.
+  tabelle complete degli indicatori, la settimana a 2 sedute, la guida delle prime otto
+  settimane e il catalogo delle esercitazioni del libro **non** fanno parte della skill. Se
+  l'utente li chiede, la skill risponde che sono nel libro in uscita e propone un'esercitazione
+  nuova costruita con il metodo.
 - Non inventa citazioni, statistiche o aneddoti e non li attribuisce all'autore.
 - La skill non guarda partite o video e non calcola statistiche: l'analisi della partita parte
   solo dai dati che scrive l'allenatore. I casi su assenze e rotazione sono adattamenti della
   skill: lo dichiara quando li usa.
-- La settimana a 2 sedute, i dettagli della doppia del mercoledì e la mappa della stagione
+- La settimana a 2 sedute della skill, i dettagli della doppia del mercoledì e la mappa della stagione
   (`references/mappa-stagione.md`) sono adattamenti costruiti dalla skill sui principi del libro: lo dichiara.
 - Settore giovanile: adatta con prudenza durata, numeri e spazi all'età; evita carichi
   massimali e il fallo tattico. Per infortuni o questioni mediche rimanda a personale qualificato.

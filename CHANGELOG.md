@@ -3,6 +3,23 @@
 All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [1.6.3] - 2026-12-26
+
+### Fixed
+- Tension day: the space is about 150 m² per player, no longer under 80, as in the book. The drill
+  table, the weeks, the match-analysis module and two example answers follow it.
+- 3-session week: the minutes now include changeovers, water and explanations.
+- 2-session week: speed comes before duration, while the legs are fresh. The note no longer says
+  that the book has no 2-session week.
+
+### Changed
+- English answers count the days from matchday (MD+2, MD-1), as in *The Game Model*; Italian
+  answers keep G+2, G-1.
+- One table and some sentences that were too close to the wording of the book are rewritten.
+
+### Added
+- Behaviour tests on the space of the tension block, in English and Italian.
+
 ## [1.6.2] - 2026-12-26
 
 ### Changed

@@ -15,7 +15,7 @@ lines, and the themed match gives only the shape and rules of each side.
 
 # Thursday session: receiving facing forward behind a 4-4-2 mid block
 
-**Category:** Promozione (senior regional amateur) · **Day:** Thursday (G+4) · **Dominant:** duration · **Total time on the pitch:** 85′
+**Category:** Promozione (senior regional amateur) · **Day:** Thursday (MD+4) · **Dominant:** duration · **Total time on the pitch:** 85′
 **Principle of the day:** whoever plays between the lines scans before receiving and receives half-turned (key principle 3). If the receiver is marked or facing his own goal, the third player is the way forward.
 **Team intention:** use the space behind their midfield line, with a team-mate receiving there facing forward, before choosing the flank. A cross from deep is the last option, not the first.
 

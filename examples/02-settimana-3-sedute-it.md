@@ -4,6 +4,8 @@ Generato con la skill `modello-di-gioco-4231` (versione 1.0.0) il 15 dicembre 20
 dal secondo prompt pronto del README. L'output è riportato così come l'ha scritto l'agente,
 tranne il formato delle schede della versione 1.6.0: ogni scheda ha anche le righe «Materiale» e
 «Con 2 in meno / 2 in più», e la partita a tema dà solo schieramento e regole di ciascuna squadra.
+Con la versione 1.6.3 gli spazi delle partite brevi e del blocco di tensione sono saliti a circa
+150 m² a giocatore.
 
 **Prompt**
 
@@ -45,7 +47,7 @@ Prima di iniziare, ogni giocatore dà il suo valore sulla scala dello sforzo per
 
 - **Video (10′, spogliatoio):** 3-4 clip dei due gol presi, a partire dal momento della palla persa. Il giocatore descrive, l'allenatore chiede: «Quanti eravamo dietro la palla?», «Chi doveva chiudere il centro?». Ipotesi da verificare al video: l'errore più alto nella catena dell'azione è nel «decidere come», cioè preventiva sotto numero o difensori troppo lontani dal loro attaccante per anticiparlo.
 - **FIFA 11+ (20′).**
-- **Partite brevi (20′):** 3 v 3 con porte su 25 × 20 m, serie brevi giocate davvero, recuperi lunghi (2′30″-3′).
+- **Partite brevi (20′):** 3 v 3 con porte su 34 × 27 m, serie brevi giocate davvero, recuperi lunghi (2′30″-3′).
 - **Situazione semplice (20′):** scheda sotto.
 - **Blocco di tensione (15′):** scheda sotto.
 - **Defaticamento e mobilità (5′).**
@@ -65,11 +67,11 @@ Prima di iniziare, ogni giocatore dà il suo valore sulla scala dello sforzo per
 ### 4 v 4 con un attaccante che resta alto
 **Momento e intenzione di squadra:** transizione difensiva: non concedere la ripartenza centrale appena perdiamo palla.
 **Principio allenato:** la preventiva si prepara mentre attacchiamo (scala di piccolo gruppo: uno in più del loro attaccante alto).
-**Spazio e giocatori:** 30 × 25 m, P + 4 v 4 + P (75 m² a giocatore); secondo campo da 28 × 22 m, 4 v 4 con porte piccole (3 m).
+**Spazio e giocatori:** 45 × 34 m, P + 4 v 4 + P (circa 150 m² a giocatore); secondo campo da 40 × 31 m, 4 v 4 con porte piccole (3 m).
 **Materiale:** 2 porte grandi, 4 porte piccole da 3 m, 16 palloni, 16 coni, fratini 8 + 8.
 **Regole e punteggio:** Ogni squadra tiene sempre 1 giocatore nella metà campo in cui attacca, anche quando difende. Gol normale 1 punto. Gol segnato entro 6″ da un recupero palla: 3 punti.
 **Leve:** più facile → nessun obbligo di giocatore alto (numero di giocatori) | più difficile → il gol entro 6″ dal recupero vale 5 (punteggio).
-**Con 2 in meno / 2 in più:** 2 in meno → sul secondo campo 3 v 3 su 24 × 20 m | 2 in più → sul secondo campo 4 v 4 + 2 jolly su 32 × 24 m.
+**Con 2 in meno / 2 in più:** 2 in meno → sul secondo campo 3 v 3 su 34 × 27 m | 2 in più → sul secondo campo 4 v 4 + 2 jolly su 44 × 35 m.
 **Domande nelle pause:** «Cosa hai visto quando abbiamo perso palla?» / «Quanti eravamo dietro la palla?»
 **Cosa osservare:** Mentre attacchiamo, ci sono 2 compagni dietro la palla contro il loro attaccante alto? Il più vicino attacca subito il portatore? Chi è dietro sta tra porta e attaccante, abbastanza vicino da anticipare?
 **Serie e recupero:** 4 × 1′30″, 2′30″ di recupero; 4 giocatori entrano a ogni serie. Chi ha giocato più di 60′ fa solo le prime 2 serie, poi defaticamento.

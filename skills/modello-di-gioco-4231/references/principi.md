@@ -67,9 +67,9 @@ Principles for ball carrier and receivers:
 - **Wait for the press, go on the signal**: moving too early frees the space too early.
   The holding midfielders stay behind their strikers and move when the GK looks at the centre-back.
 - **Follow the presser, on time**: the team-mate moves behind the opponent who stepped out.
-- **In the centre we decide**: while the ball circulates among GK, centre-backs and midfielders
-  we choose the direction; on the full-back the touchline helps the presser. Two diagonal passes
-  cut a block that has shifted to the ball side.
+- **In the centre we decide**: as long as the ball moves between GK, centre-backs and midfielders,
+  every direction is still open; once it reaches the full-back, the touchline works for the
+  presser. Two diagonal passes cut a block that has shifted to the ball side.
 - **Do not force**: if a play risks more than it gains, restart from GK or centre-backs.
 
 After the press is beaten, accelerate: the opponent is long and unbalanced, as in a counter.

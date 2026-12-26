@@ -3,6 +3,7 @@
 > Versione italiana da leggere di `skills/modello-di-gioco-4231/references/settimana-professionisti.md`.
 
 Notazione: **G** è il giorno della gara (domenica); G+2 è il secondo giorno dopo, G-1 la vigilia.
+Nelle risposte in inglese si scrive MD+2, MD-1.
 Dominanti (tensione, durata, velocità), metri quadri a giocatore e regole generali sono in
 `settimana-dilettanti.md` e `progettazione-esercitazioni.md` e valgono anche qui.
 
@@ -30,7 +31,7 @@ tre (mercoledì, giovedì, venerdì); lunedì e martedì servono al recupero, il
 |---|---|---|---|---|
 | Lunedì (G+1) | Riposo | — | — | Recupero a casa |
 | Martedì (G+2) | Recupero attivo (oltre 60′ giocati) / compensazione (gli altri) | 90-110′ | Si riparte dagli errori della gara | Giochi 3 contro 3 / 4 contro 4 da 1′30″-2′ circa, giocati sul serio; pause lunghe riempite con giochi leggeri con la palla (passaggi a coppie, calcio-tennis); campi medi. Chi ha giocato poco o niente: partita medio-grande con porte e quattro momenti, più una breve serie di azioni massimali con recupero completo |
-| Mercoledì (G+3) | Tensione | Doppia: palestra la mattina, 75-85′ in campo il pomeriggio | Sottoprincipi di reparto e di piccolo gruppo, lasciati emergere dal gioco senza correggere; nella parte di acquisizione, il singolo | Spazi ridotti, sotto gli 80 m² circa a giocatore |
+| Mercoledì (G+3) | Tensione | Doppia: palestra la mattina, 75-85′ in campo il pomeriggio | Sottoprincipi di reparto e di piccolo gruppo, lasciati emergere dal gioco senza correggere; nella parte di acquisizione, il singolo | Pochi giocatori, circa 150 m² a testa |
 | Giovedì (G+4) | Durata | 115-120′ | Macroprincipi: tutta la squadra nei quattro momenti | Spazi grandi, tanti giocatori, 150-300 m² circa a giocatore |
 | Venerdì (G-2) | Velocità | ~60′ di lavoro effettivo | Sotto-sottoprincipi: dettagli di coppia e individuali | Campi medio-piccoli, pochi giocatori, opposizione leggera, recupero completo; azioni pulite su 15-20 m senza frenate né cambi di direzione |
 | Sabato (G-1) | Attivazione | 70-75′ | Piano gara, palle inattive | Campi medi, giochi brevi |
@@ -57,7 +58,7 @@ Idee chiave:
 | Seduta | Minuti | Contenuti |
 |---|---|---|
 | Mattina | 45-60′ | Palestra: forza e prevenzione nelle dosi decise dallo staff atletico, più un breve blocco tecnico con la palla (passaggi, ricezioni, conclusioni). Niente tattica |
-| Pomeriggio | 75-85′ | Tensione in campo: giochi ridotti sotto gli 80 m² circa a giocatore, con porte e quattro momenti; sottoprincipi della settimana per reparti e piccoli gruppi, lasciati emergere dal gioco senza correggere; poi un breve blocco di acquisizione individuale (circa un quarto della seduta). Il resto è recupero giocando |
+| Pomeriggio | 75-85′ | Tensione in campo: giochi con pochi giocatori, circa 150 m² a testa, con porte e quattro momenti; sottoprincipi della settimana per reparti e piccoli gruppi, lasciati emergere dal gioco senza correggere; poi un breve blocco di acquisizione individuale (circa un quarto della seduta). Il resto è recupero giocando |
 
 Regole:
 - La forza del mattino completa il gioco; la tensione la producono i giochi del pomeriggio.

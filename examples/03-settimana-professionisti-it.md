@@ -4,6 +4,7 @@ Generato con la skill `modello-di-gioco-4231` (versione 1.1.0) il 15 dicembre 20
 dal terzo prompt pronto del README. L'output è riportato così come l'ha scritto l'agente,
 tranne il formato delle schede della versione 1.6.0: ogni scheda ha anche le righe «Materiale» e
 «Con 2 in meno / 2 in più», e la partita a tema dà solo schieramento e regole di ciascuna squadra.
+Con la versione 1.6.3 gli spazi del mercoledì sono saliti a circa 150 m² a giocatore.
 
 **Prompt**
 
@@ -47,11 +48,11 @@ La divisione della doppia (palestra al mattino, tensione in campo al pomeriggio)
 ### 1. Cinque contro la costruzione a tre (mercoledì pomeriggio, tensione)
 **Momento e intenzione di squadra:** difesa organizzata: chiudere il centro davanti alla nostra prima linea e recuperare palla nella loro zona di costruzione.
 **Principio allenato:** il pressing forte parte su un segnale, con il gruppo corto (sotto-principio di reparto).
-**Spazio e giocatori:** 35 × 25 m nella loro zona di costruzione, porta grande sul fondo, 2 mini-porte da 2 m sul lato opposto; P + 5 c 5 (circa 80 m² a giocatore). Due campi in parallelo.
+**Spazio e giocatori:** 48 × 35 m nella loro zona di costruzione, porta grande sul fondo, 2 mini-porte da 2 m sul lato opposto; P + 5 c 5 (circa 150 m² a giocatore). Due campi in parallelo.
 **Materiale:** per ogni campo 1 porta grande, 2 mini-porte da 2 m, 12 palloni dietro la porta, 8 coni, fratini 5 + 5.
 **Regole e punteggio:** Ogni azione parte dal P con palla a terra, e chi costruisce si dispone a 3+2. Chi costruisce segna nelle mini-porte. Chi difende segna nella porta grande, e il gol vale doppio se arriva entro 6″ dal recupero. Su palla persa si gioca fino al gol o all'uscita.
 **Leve:** più facile → P + 4 c 5 | più difficile → mini-porte da 3 m.
-**Con 2 in meno / 2 in più:** 2 in meno → un campo con P + 4 c 4 su 30 × 24 m | 2 in più → entrano a rotazione a ogni serie, il recupero resta a passaggi in coppia.
+**Con 2 in meno / 2 in più:** 2 in meno → un campo con P + 4 c 4 su 42 × 33 m | 2 in più → entrano a rotazione a ogni serie, il recupero resta a passaggi in coppia.
 **Domande nelle pause:** «Qual era il segnale?» / «Chi era vicino per coprire chi è uscito?»
 **Cosa osservare:** La prima linea aspetta il segnale prima di uscire? Chi esce chiude il passaggio interno con la corsa? I compagni accorciano insieme a chi esce? Dopo il recupero si cerca subito la porta?
 **Serie e recupero:** 6 × 2′30″, con 2′30″ di recupero a passaggi in coppia. Nessuna correzione durante il gioco.
@@ -59,7 +60,7 @@ La divisione della doppia (palestra al mattino, tensione in campo al pomeriggio)
 ### 2. Uscita in curva sul retropassaggio (mercoledì pomeriggio, acquisizione individuale)
 **Momento e intenzione di squadra:** difesa organizzata: impedire che la palla arrivi dentro, al giocatore davanti alla difesa.
 **Principio allenato:** il pressing forte parte su un segnale (dettaglio individuale: tempo e direzione dell'uscita).
-**Spazio e giocatori:** 20 × 16 m, porta piccola sul fondo di chi costruisce, mini-porta da 2 m sul lato opposto; 3 c 1 (chi costruisce mette un giocatore in porta, uno largo e uno davanti). Cinque stazioni.
+**Spazio e giocatori:** 28 × 22 m, porta piccola sul fondo di chi costruisce, mini-porta da 2 m sul lato opposto; 3 c 1 (chi costruisce mette un giocatore in porta, uno largo e uno davanti). Cinque stazioni.
 **Materiale:** per ogni stazione 1 porta piccola, 1 mini-porta da 2 m, 6 palloni, 4 coni.
 **Regole e punteggio:** Il pressatore parte solo quando la palla torna al giocatore in porta. Chi costruisce segna nella mini-porta dopo una ricezione del giocatore davanti. Il pressatore segna nella porta piccola se recupera.
 **Leve:** più facile → mini-porta da 1 m | più difficile → chi costruisce decide quando giocare il retropassaggio.

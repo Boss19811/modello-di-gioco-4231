@@ -57,7 +57,7 @@ Note:
 
 ## Sovraccarico, non comodità
 
-Si cresce solo uscendo dalla zona di comfort: spazi più stretti, tempi più brevi, opposizione più aggressiva. Quando un'esercitazione diventa facile, è il momento della variante più difficile. Il sovraccarico migliore lo producono i giocatori stessi: un attacco che cresce costringe la difesa a crescere, e il contrario.
+Si cresce solo uscendo dalla zona di comfort: avversari più aggressivi, che tolgono spazio e tempo. Quando un'esercitazione diventa facile, è il momento della variante più difficile. Il sovraccarico migliore lo producono i giocatori stessi: un attacco che cresce costringe la difesa a crescere, e il contrario.
 
 ## Dal problema all'esercitazione (procedura)
 
@@ -78,9 +78,15 @@ Le domande seguono la sequenza dell'azione: intesa tra compagni, poi decisione, 
 
 Si contano tutti i giocatori in campo, portieri compresi.
 
+Se si tolgono giocatori, il campo si restringe con loro. In una partita ognuno ha circa 320 m²;
+nel giorno della tensione si punta più o meno alla metà, circa 150 m², e non si scende oltre.
+Pochi giocatori vuol dire molte frenate e cambi di direzione; lo spazio limitato tiene basse le
+velocità massime. È una scelta del metodo, non una legge. Esempio: 5 contro 5, portieri compresi,
+su 45 × 34 m.
+
 | Dominante | Spazio a giocatore (±10% va bene) | Giocatori | Formato |
 |---|---|---|---|
-| Tensione | sotto ~80 m² | Pochi (da 3 contro 3 a 6 contro 6) | Sforzi brevi e intensi, molte frenate e cambi di direzione, recuperi lunghi |
+| Tensione | circa 150 m² o poco più | Pochi (da 3 contro 3 a 6 contro 6) | Sforzi brevi e intensi, molte frenate e cambi di direzione, recuperi lunghi |
 | Durata | ~150-300 m² (11 contro 11 a campo intero ≈ 320 m²) | Molti (da 8 contro 8 a 11 contro 11) | Blocchi lunghi, recuperi brevi (es. 4 × 8′) |
 | Velocità | Campi medio-piccoli, azioni su 15-20 m | Pochi, poca opposizione | Azioni pulite, recupero completo tra le ripetizioni |
 

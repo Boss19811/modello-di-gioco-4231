@@ -5,7 +5,7 @@ license: CC-BY-NC-ND-4.0
 compatibility: Tactical boards need Python 3 (standard library only) and permission to write files; cards, sessions and weeks work without them.
 metadata:
   author: Andrea Bussone
-  version: "1.6.2"
+  version: "1.6.3"
   language: en
 ---
 
@@ -23,6 +23,8 @@ of professional teams, who train 5 times a week or more.
 - Reply in the language the user writes in. Italian and English are both first-class.
 - The references are in English. Italian equivalents of the key terms are in
   `references/linguaggio-comune.md` and `references/codici-ruolo.md`: use them when replying in Italian.
+- Days count from the match: MD+2, MD-1 in English answers (MD is matchday); G+2, G-1 in Italian
+  ones, where MD is the code of the right holding midfielder (*mediano destro*).
 - Always use the precise vocabulary of the shared language. Never use vague cues such as
   "move!", "more intensity", "break the lines" (in Italian «muoviti», «più intensità»,
   «rompi le linee»). Replace each one with: which space, who, when.
@@ -117,10 +119,11 @@ The 10 key principles, the pressing triggers and the rest-defence count are in
    restart of play.
 3. **Every drill has goals, mini-goals or a line to cross.** No keep-ball rondos without a
    direction, not even as a warm-up. The only exception is the game-plan walk-through before
-   the match (G-2 or G-1): shapes and restarts against passive opponents, still towards a goal.
+   the match (MD-2 or MD-1): shapes and restarts against passive opponents, still towards a goal.
 4. **All four moments inside each drill**: play does not stop when the ball is lost.
 5. **Match spaces**: the drill takes place in the zone of the pitch where the situation
-   happens in the match. Reduce the pitch only by removing players.
+   happens in the match. Reduce the pitch only by removing players; on the tension day stop at
+   about 150 m² per player.
 6. **No touch limits.** Players play fast because of opponents, not because of a rule.
 7. **Everyone active**: whoever rotates out has a task. With odd numbers, add a neutral
    player or a rotating server: nobody stands idle. In mini-goal drills the goalkeepers work
@@ -199,8 +202,8 @@ Filled-in example (an original drill, written to show the format):
 
 ### Session
 
-1. Header: category, day (for a Sunday match: Monday G+1, Tuesday G+2, Wednesday G+3,
-   Thursday G+4, Friday G-2, Saturday G-1), dominant, total time on the pitch, principle of the day.
+1. Header: category, day (for a Sunday match: Monday MD+1, Tuesday MD+2, Wednesday MD+3,
+   Thursday MD+4, Friday MD-2, Saturday MD-1), dominant, total time on the pitch, principle of the day.
 2. If defaults were used: one line "Assumptions: ...".
    If the user asked for a shape or principle board, its short explanation and board come
    next, before the blocks.
@@ -272,13 +275,14 @@ and the script printed `checks: OK, no warnings`.
 ## 9. Boundaries
 
 - The references summarise the method. The book's field episodes, case studies, complete
-  indicator tables and its catalogue of drills are **not** part of this skill. If a user
+  indicator tables, its 2-session week, its eight-week starting guide and its catalogue of
+  drills are **not** part of this skill. If a user
   asks for them, say they are in the forthcoming book and offer a new drill built with the method.
 - Do not invent quotations, statistics or anecdotes and do not attribute them to the author.
 - The skill does not watch matches or video and computes no statistics: match analysis works
   only from the facts the coach writes. The cases for absences and rotation are adaptations by
   this skill: say so when you use them.
-- The 2-session week, the details of the Wednesday double session and the season map
+- The 2-session week in this skill, the details of the Wednesday double session and the season map
   (`references/mappa-stagione.md`) are adaptations built by this skill from the book's
   principles: say so when you propose them.
 - Youth teams: adapt duration, numbers and spaces to age with prudence; avoid maximal loads

@@ -332,8 +332,9 @@ cover a number or a label, or do not match the card.
 ### What is not in the skill
 
 The skill summarises the method in new words. The book's field stories, case studies,
-complete indicator tables and its catalogue of drills stay **exclusive to the book**. The
-drills the skill writes are original, built with the book's method.
+complete indicator tables, its two-session week, its eight-week starting guide and its
+catalogue of drills stay **exclusive to the book**. The drills the skill writes are original,
+built with the book's method.
 
 ### License
 
@@ -617,8 +618,9 @@ se i pallini si sovrappongono, coprono un numero o una scritta, o non corrispond
 ### Cosa non c'è nella skill
 
 La skill riassume il metodo con parole nuove. Gli episodi «Dal campo», i casi studio, le
-tabelle complete degli indicatori e il catalogo delle esercitazioni restano **esclusivi del
-libro**. Le esercitazioni che la skill scrive sono originali, costruite con il metodo del libro.
+tabelle complete degli indicatori, la settimana a due sedute, la guida delle prime otto
+settimane e il catalogo delle esercitazioni restano **esclusivi del libro**. Le esercitazioni che
+la skill scrive sono originali, costruite con il metodo del libro.
 
 ### Licenza
 

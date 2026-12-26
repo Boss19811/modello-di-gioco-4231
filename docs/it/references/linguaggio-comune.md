@@ -38,8 +38,8 @@ Il gioco corto ha un solo scopo: aprire una possibilità alle spalle di una loro
 |---|---|
 | Migliorare un'opzione: creare spazio a chi riceve | Peggiorare l'opzione: arrivare su chi riceve |
 | Diventare opzione: offrirsi dove deve arrivare la palla | Negare l'opzione: chiudere la linea di passaggio |
-| Far avanzare la palla: passaggio o conduzione | Impedire l'avanzamento della palla |
-| Migliorare la condizione: far ricevere un compagno girato | Peggiorare la condizione: far ricevere l'avversario di spalle |
+| Far avanzare la palla: con un passaggio o in conduzione | Impedire: togliere a chi ha la palla la strada in avanti |
+| Migliorare la condizione: il compagno riceve già rivolto in avanti | Peggiorare la condizione: l'avversario riceve con le spalle alla nostra porta |
 
 ## I quattro criteri: posizione, momento, direzione, velocità
 
@@ -66,13 +66,13 @@ attira avversari e libera chi è più avanti. La superiorità nella nostra metà
 
 ## Le parole da usare
 
-| Invece di | Si dice | Perché |
+| Invece di | Si dice | Che cosa aggiunge |
 |---|---|---|
-| «Rompi le linee» | «Sfrutta lo spazio dietro la loro linea di centrocampo, con un compagno che riceve lì» | Nomina la linea e chi riceve |
-| «Muoviti» | «Diventa opzione alle spalle del loro mediano» | Dice dove e per fare cosa |
-| «Più intensità» | «Chiudi il centro prima che il loro mediano si giri» | Dice cosa e quando |
-| «Pressa» | «Impedisci l'avanzamento verso l'interno» | Nomina l'intenzione individuale |
-| «Hai sbagliato il passaggio» | «Cosa volevi fare?» | L'errore può nascere prima dell'esecuzione |
+| «Rompi le linee» | «Usa lo spazio dietro i loro centrocampisti: lì riceve un compagno» | Indica la linea e chi riceve |
+| «Muoviti» | «Offriti tra il loro mediano e la loro difesa» | Indica il posto e lo scopo |
+| «Più intensità» | «Chiudi dentro prima che il loro trequartista possa girarsi» | Indica il compito e il momento |
+| «Pressa» | «Togligli la strada verso il centro» | Dice l'intenzione del singolo |
+| «Hai sbagliato il passaggio» | «Cosa volevi fare?» | Spesso l'errore nasce prima del gesto |
 
 Meglio una correzione corta, ripetuta sempre con le stesse parole, che un discorso lungo.
 
