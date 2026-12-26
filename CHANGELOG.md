@@ -3,6 +3,12 @@
 All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
+## [Unreleased]
+
+### Changed
+- README animations, demo video and social preview image: the closing line shows the new subtitle of
+  the book (*The Game Model* in the English animation).
+
 ## [1.6.3] - 2026-12-26
 
 ### Fixed
