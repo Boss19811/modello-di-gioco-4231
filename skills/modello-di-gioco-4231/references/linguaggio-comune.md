@@ -1,5 +1,9 @@
 # A shared coaching language
 
+> The four phases, the intentions and the four criteria are the vocabulary of R. Verheijen, R. Marić
+> and M. Lucassen (*Analysing Football*, 2024; *Designing Training Situations*, 2025). Wording and
+> examples are the author's.
+
 Staff and players read an action the same way only if words mean the same thing to all.
 On the pitch players mostly need three things: **where the space to exploit is** (team
 intention), **what each one does to exploit it** (individual intention) and **how**

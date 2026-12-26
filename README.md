@@ -323,6 +323,14 @@ cover a number or a label, or do not match the card.
 - **From the book** (summarised in new words): the 1-4-2-3-1 model and its shapes, the
   principles of the four moments, the shared coaching language, how a situational drill is
   designed, the 3-session and 5-session weeks.
+- **Whose ideas the book builds on**: the four phases of the action, the team and individual
+  intentions and the four criteria come from R. Verheijen and R. Marić, *Analysing Football*
+  (Football Coach Evolution, 2024), which builds on J. Tamboer's *Football Theory*, and from
+  R. Verheijen and M. Lucassen, *Designing Training Situations* (Football Coach Evolution, 2025).
+  The four advantages are the superiorities described by F. Seirul·lo. The week follows tactical
+  periodisation, as in J. Couto Reis, *La sustentabilidad del Morfociclo Patrón* (MC Sports, 2018).
+  The book lists its sources chapter by chapter. Wording, examples and boards are the author's;
+  none of these authors has reviewed or endorsed the skill.
 - **Adaptations by the skill** (always declared in its answers): the 2-session week, the
   details of the Wednesday double session, the compact match input and the absence cases, the
   season map, the youth adaptations, the equipment line and the 2 fewer / 2 more variant, the
@@ -609,6 +617,14 @@ se i pallini si sovrappongono, coprono un numero o una scritta, o non corrispond
 - **Dal libro** (riassunto con parole nuove): il modello 1-4-2-3-1 e le sue disposizioni, i
   principi dei quattro momenti, il linguaggio comune, come si progetta un'esercitazione
   situazionale, le settimane a 3 e a 5 sedute.
+- **Su quali idee si basa il libro**: le quattro fasi dell'azione, le intenzioni di squadra e
+  individuali e i quattro criteri vengono da R. Verheijen e R. Marić, *Analysing Football*
+  (Football Coach Evolution, 2024), che parte da *Football Theory* di J. Tamboer, e da
+  R. Verheijen e M. Lucassen, *Designing Training Situations* (Football Coach Evolution, 2025).
+  I quattro vantaggi sono le superiorità descritte da F. Seirul·lo. La settimana segue la
+  periodizzazione tattica, come in J. Couto Reis, *La sustentabilidad del Morfociclo Patrón*
+  (MC Sports, 2018). Il libro elenca le sue fonti capitolo per capitolo. Parole, esempi e lavagne
+  sono dell'autore; nessuno di questi autori ha rivisto o approvato la skill.
 - **Adattamenti della skill** (dichiarati sempre nelle risposte): la settimana a 2 sedute, i
   dettagli della doppia del mercoledì, l'input compatto della partita e i casi di assenza, la
   mappa della stagione, gli adattamenti per il settore giovanile, la riga del materiale e la

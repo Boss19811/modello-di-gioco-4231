@@ -3,7 +3,12 @@
 All notable changes to the `modello-di-gioco-4231` skill. Versions follow
 [semantic versioning](https://semver.org/): a new minor version adds features, a patch fixes.
 
-## [Unreleased]
+## [1.6.4] - 2026-12-26
+
+### Added
+- Sources: the README ("Where the method comes from", in English and Italian) and the top of
+  `references/linguaggio-comune.md` name the authors whose vocabulary the method uses:
+  R. Verheijen, R. Marić and M. Lucassen, with J. Tamboer, F. Seirul·lo and J. Couto Reis.
 
 ### Changed
 - README animations, demo video and social preview image: the closing line shows the new subtitle of
