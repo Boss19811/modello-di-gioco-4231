@@ -2,6 +2,8 @@
 
 > Versione italiana da leggere di `skills/modello-di-gioco-4231/references/linguaggio-comune.md`.
 
+> Le quattro fasi, le intenzioni e i quattro criteri sono il vocabolario di R. Verheijen, R. Marić e M. Lucassen (*Analysing Football*, 2024; *Designing Training Situations*, 2025). Parole ed esempi sono dell'autore.
+
 Se una parola significa cose diverse per l'allenatore e per i giocatori, la stessa azione verrà letta in modi diversi. In campo ai giocatori servono soprattutto tre cose: **dove c'è lo
 spazio da sfruttare** (intenzione di squadra), **cosa fa ognuno per sfruttarlo** (intenzione
 individuale) e **come** (posizione, momento, direzione, velocità). Le quattro fasi
